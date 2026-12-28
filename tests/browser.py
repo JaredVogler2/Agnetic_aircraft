@@ -1,0 +1,46 @@
+"""Optional headless Chromium checks with Playwright."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import shutil
+
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from threading import Thread
+from functools import partial
+handler=partial(SimpleHTTPRequestHandler,directory=str(Path(__file__).resolve().parents[1]/"dashboard"))
+server=ThreadingHTTPServer(("127.0.0.1",0),handler)
+Thread(target=server.serve_forever,daemon=True).start()
+url=f"http://127.0.0.1:{server.server_port}/"
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path=shutil.which('chromium'))
+    for width in (390,1366):
+        page=b.new_page(viewport={'width':width,'height':844})
+        errors=[]
+        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.set_default_timeout(3000)
+        page.goto(url)
+        page.locator('.hero').wait_for()
+        page.screenshot(path=f'/tmp/air-{width}.png')
+        for k in page.evaluate('Object.keys(sections)')+['REV-TEC','REV-SEA','REV-ASM','BRF-0787','INV-0021']:
+            page.evaluate('k=>{location.hash=k;render()}',k)
+            assert page.locator('main').inner_text(),k
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,k)
+        page.locator('#trim').fill('0')
+        assert 'B 6.0' in page.locator('output').first.inner_text()
+        page.locator('button').last.click()
+        assert 'Falling load' in page.locator('output').last.inner_text()
+        page.locator('a[href="#graph/INV-0021"]').click()
+        page.locator('svg a').first.click()
+        page.wait_for_function('location.hash.startsWith("#graph/PRB")')
+        page.locator('#query').fill('Rebound fork')
+        page.locator('#items a[href="#INV-0005"]').click()
+        page.locator('h1').filter(has_text='Rebound fork').wait_for()
+        page.locator('nav a[href="#compare"]').click()
+        page.locator('#c1').select_option('INV-0001')
+        assert 'Twin lag' in page.locator('#v1').inner_text()
+        page.locator('nav a[href="#lab"]').click()
+        page.locator('#f0 input').first.fill('0')
+        assert '-10,000' in page.locator('#f0 output').inner_text()
+        assert not errors,errors
+        print(width,'passed')
+        page.close()
+    b.close()

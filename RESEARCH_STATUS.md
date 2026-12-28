@@ -1,0 +1,7 @@
+# Research state · 2026-12-28
+
+Public initial campaign. 100 ideas across 25 problems. One lead per problem received engineering review. Top ten received detailed US claim comparisons and preliminary claim sketches. One additional battery comparison is a screening exclusion. Five candidates faced eight-role critique and a second decision. No candidate clears the disclosure gate. Three additional reviews address assembly, sealants and electromagnetic inspection. See [program assessment](00_Executive_Summary/787.md).
+
+Verified historical production battery removals and separate regulatory evidence of 787 gap, leak and inspection issues. Current exposure, per-pack replacement price, sealant-specific critical path and savings remain unknown. No employer data requested. Technical calculations and synthetic examples only. No material mixed, aircraft inspected, hardware built, safety case or certification finding.
+
+Patent work is a bounded US public-document screen. No complete international family or legal-status analysis. Drawing captions and selected figure descriptions were reviewed. Original drawing sheets and abandoned files remain outstanding. See [access log](18_References/README.md). Reproducibility checks cover internal links and model behavior, never truth of citations or novelty. The public GitHub release was explicitly authorized after a disclosure warning. No site was deployed.

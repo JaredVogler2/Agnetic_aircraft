@@ -98,7 +98,7 @@ Investigating
 
 https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm
 
-[PRB-0004](../dashboard/index.html#PRB-0004) · [SCI-0004](../dashboard/index.html#SCI-0004) · [DEV-0004](../dashboard/index.html#DEV-0004) · [RTE-0004](../dashboard/index.html#RTE-0004) · [INV-0013](../dashboard/index.html#INV-0013) · [PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [PRB-0007](../dashboard/index.html#PRB-0007) · [SCI-0007](../dashboard/index.html#SCI-0007) · [DEV-0007](../dashboard/index.html#DEV-0007) · [RTE-0007](../dashboard/index.html#RTE-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [PRB-0009](../dashboard/index.html#PRB-0009) · [SCI-0009](../dashboard/index.html#SCI-0009) · [DEV-0009](../dashboard/index.html#DEV-0009) · [RTE-0009](../dashboard/index.html#RTE-0009) · [INV-0033](../dashboard/index.html#INV-0033) · [PRB-0023](../dashboard/index.html#PRB-0023) · [SCI-0023](../dashboard/index.html#SCI-0023) · [DEV-0023](../dashboard/index.html#DEV-0023) · [RTE-0023](../dashboard/index.html#RTE-0023) · [INV-0089](../dashboard/index.html#INV-0089)
+[PRB-0004](../dashboard/index.html#PRB-0004) · [SCI-0004](../dashboard/index.html#SCI-0004) · [DEV-0004](../dashboard/index.html#DEV-0004) · [RTE-0004](../dashboard/index.html#RTE-0004) · [INV-0013](../dashboard/index.html#INV-0013) · [PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [PRB-0007](../dashboard/index.html#PRB-0007) · [SCI-0007](../dashboard/index.html#SCI-0007) · [DEV-0007](../dashboard/index.html#DEV-0007) · [RTE-0007](../dashboard/index.html#RTE-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [PRB-0009](../dashboard/index.html#PRB-0009) · [SCI-0009](../dashboard/index.html#SCI-0009) · [DEV-0009](../dashboard/index.html#DEV-0009) · [RTE-0009](../dashboard/index.html#RTE-0009) · [INV-0033](../dashboard/index.html#INV-0033) · [PRB-0023](../dashboard/index.html#PRB-0023) · [SCI-0023](../dashboard/index.html#SCI-0023) · [DEV-0023](../dashboard/index.html#DEV-0023) · [RTE-0023](../dashboard/index.html#RTE-0023) · [INV-0089](../dashboard/index.html#INV-0089) · [REV-ASM](../dashboard/index.html#REV-ASM)
 
 ## SRC-0011 · Boeing 2025 Form 10-K
 
@@ -118,7 +118,7 @@ Investigating
 
 https://www.hsgac.senate.gov/subcommittees/investigations/hearings/examining-boeings-broken-safety-culture-firsthand-accounts/salehpour-testimony-24-04-17/
 
-[PRB-0004](../dashboard/index.html#PRB-0004) · [SCI-0004](../dashboard/index.html#SCI-0004) · [DEV-0004](../dashboard/index.html#DEV-0004) · [RTE-0004](../dashboard/index.html#RTE-0004) · [INV-0013](../dashboard/index.html#INV-0013) · [PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [PRB-0007](../dashboard/index.html#PRB-0007) · [SCI-0007](../dashboard/index.html#SCI-0007) · [DEV-0007](../dashboard/index.html#DEV-0007) · [RTE-0007](../dashboard/index.html#RTE-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [PRB-0009](../dashboard/index.html#PRB-0009) · [SCI-0009](../dashboard/index.html#SCI-0009) · [DEV-0009](../dashboard/index.html#DEV-0009) · [RTE-0009](../dashboard/index.html#RTE-0009) · [INV-0033](../dashboard/index.html#INV-0033)
+[PRB-0004](../dashboard/index.html#PRB-0004) · [SCI-0004](../dashboard/index.html#SCI-0004) · [DEV-0004](../dashboard/index.html#DEV-0004) · [RTE-0004](../dashboard/index.html#RTE-0004) · [INV-0013](../dashboard/index.html#INV-0013) · [PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [PRB-0007](../dashboard/index.html#PRB-0007) · [SCI-0007](../dashboard/index.html#SCI-0007) · [DEV-0007](../dashboard/index.html#DEV-0007) · [RTE-0007](../dashboard/index.html#RTE-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [PRB-0009](../dashboard/index.html#PRB-0009) · [SCI-0009](../dashboard/index.html#SCI-0009) · [DEV-0009](../dashboard/index.html#DEV-0009) · [RTE-0009](../dashboard/index.html#RTE-0009) · [INV-0033](../dashboard/index.html#INV-0033) · [REV-ASM](../dashboard/index.html#REV-ASM)
 
 ## SRC-0013 · NTSB AIR-25-04
 
@@ -148,7 +148,7 @@ Investigating
 
 https://ntrs.nasa.gov/citations/19670000569
 
-[PRB-0001](../dashboard/index.html#PRB-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [PRB-0016](../dashboard/index.html#PRB-0016) · [SCI-0016](../dashboard/index.html#SCI-0016) · [DEV-0016](../dashboard/index.html#DEV-0016) · [RTE-0016](../dashboard/index.html#RTE-0016) · [INV-0061](../dashboard/index.html#INV-0061)
+[PRB-0001](../dashboard/index.html#PRB-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [PRB-0016](../dashboard/index.html#PRB-0016) · [SCI-0016](../dashboard/index.html#SCI-0016) · [DEV-0016](../dashboard/index.html#DEV-0016) · [RTE-0016](../dashboard/index.html#RTE-0016) · [INV-0061](../dashboard/index.html#INV-0061) · [REV-SEA](../dashboard/index.html#REV-SEA)
 
 ## SRC-0016 · NASA double vacuum bag
 
@@ -188,7 +188,7 @@ Investigating
 
 https://doi.org/10.4271/2005-01-0824
 
-[PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021)
+[PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [REV-ASM](../dashboard/index.html#REV-ASM)
 
 ## SRC-0020 · Single step shimming solution for automated aircraft assembly
 
@@ -228,7 +228,7 @@ Investigating
 
 https://www.govinfo.gov/content/pkg/FR-2025-12-09/pdf/2025-22363.pdf
 
-[PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021)
+[PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [REV-ASM](../dashboard/index.html#REV-ASM)
 
 ## SRC-0024 · FAA AD 2025-09-12
 
@@ -248,4 +248,44 @@ Investigating
 
 https://www.govinfo.gov/content/pkg/FR-2026-11-02/pdf/2026-22318.pdf
 
-[PRB-0001](../dashboard/index.html#PRB-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [INV-0001](../dashboard/index.html#INV-0001)
+[PRB-0001](../dashboard/index.html#PRB-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [REV-SEA](../dashboard/index.html#REV-SEA)
+
+## SRC-0026 · FAA AC 43-4B
+
+Investigating
+
+2018 · §2.4.4 identifies condensation and salt spray as electrolyte sources. Protection context only, no adhesive aging data.
+
+https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-4B.pdf
+
+[PRB-0015](../dashboard/index.html#PRB-0015) · [SCI-0015](../dashboard/index.html#SCI-0015) · [DEV-0015](../dashboard/index.html#DEV-0015) · [RTE-0015](../dashboard/index.html#RTE-0015) · [INV-0057](../dashboard/index.html#INV-0057) · [PRB-0017](../dashboard/index.html#PRB-0017) · [SCI-0017](../dashboard/index.html#SCI-0017) · [DEV-0017](../dashboard/index.html#DEV-0017) · [RTE-0017](../dashboard/index.html#RTE-0017) · [INV-0065](../dashboard/index.html#INV-0065)
+
+## SRC-0027 · NASA Sixty-four-Channel Inline Cable Tester
+
+Investigating
+
+2009 · Abstract reports vibration-related intermittent faults and multichannel monitoring. Broad capture idea already known. Check ordering and timing separately.
+
+https://ntrs.nasa.gov/citations/20090022205
+
+[PRB-0020](../dashboard/index.html#PRB-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [DEV-0020](../dashboard/index.html#DEV-0020) · [RTE-0020](../dashboard/index.html#RTE-0020) · [INV-0077](../dashboard/index.html#INV-0077)
+
+## SRC-0028 · NASA shield chafe reflectometry
+
+Investigating
+
+2011 · Abstract proposes detecting early shield openings through reflectometry. Compare non-invasive measurement to surrogate wear sleeve.
+
+https://ntrs.nasa.gov/citations/20110014342
+
+[PRB-0019](../dashboard/index.html#PRB-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [DEV-0019](../dashboard/index.html#DEV-0019) · [RTE-0019](../dashboard/index.html#RTE-0019) · [INV-0073](../dashboard/index.html#INV-0073)
+
+## SRC-0029 · 14 CFR 25.1703
+
+Investigating
+
+2026 · EWIS mechanical strain and damage considerations. Access year. No evidence of a specific fleet defect.
+
+https://www.law.cornell.edu/cfr/text/14/25.1703
+
+[PRB-0002](../dashboard/index.html#PRB-0002) · [SCI-0002](../dashboard/index.html#SCI-0002) · [DEV-0002](../dashboard/index.html#DEV-0002) · [RTE-0002](../dashboard/index.html#RTE-0002) · [INV-0005](../dashboard/index.html#INV-0005) · [PRB-0019](../dashboard/index.html#PRB-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [DEV-0019](../dashboard/index.html#DEV-0019) · [RTE-0019](../dashboard/index.html#RTE-0019) · [INV-0073](../dashboard/index.html#INV-0073) · [PRB-0020](../dashboard/index.html#PRB-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [DEV-0020](../dashboard/index.html#DEV-0020) · [RTE-0020](../dashboard/index.html#RTE-0020) · [INV-0077](../dashboard/index.html#INV-0077)

@@ -250,29 +250,37 @@
 - [PAT-US10314988](dashboard/index.html#PAT-US10314988) Gas flow indicator
 - [PAT-US10662584](dashboard/index.html#PAT-US10662584) Method, system and a computer program product for condition monitoring of a continuous element moving in a fiber web or paper finishing machine
 - [PAT-US10775162](dashboard/index.html#PAT-US10775162) Pneumatic plug gauge and measuring system
+- [PAT-US10775346](dashboard/index.html#PAT-US10775346) U.S. Patent for Virtual channels for eddy current array probes
 - [PAT-US10843180](dashboard/index.html#PAT-US10843180) Delayed cure micro-encapsulated catalysts
 - [PAT-US11130329](dashboard/index.html#PAT-US11130329) U.S. Patent for Apparatus and method for peeling a liner away from a substrate
+- [PAT-US11214666](dashboard/index.html#PAT-US11214666) Controlling cure rate with wetted filler
 - [PAT-US11241730](dashboard/index.html#PAT-US11241730) Portable test instrument for rivet nut setting tool
 - [PAT-US11264651](dashboard/index.html#PAT-US11264651) Method to detect current leakage from a vehicle battery
+- [PAT-US11505702](dashboard/index.html#PAT-US11505702) Controlled cure rate using polyether-coated synergists
 - [PAT-US11655340](dashboard/index.html#PAT-US11655340) Dual cure sealants
+- [PAT-US11802851](dashboard/index.html#PAT-US11802851) U.S. Patent for Segmented field eddy current sensing for dispersive property measurement and complex structures
 - [PAT-US11828730](dashboard/index.html#PAT-US11828730) Vacuum bag having integral ultrasonic transducers
 - [PAT-US11967842](dashboard/index.html#PAT-US11967842) Smart battery disconnect and protection architecture for airborne high-power modular multi-string battery pack
 - [PAT-US12559593](dashboard/index.html#PAT-US12559593) Dual cure sealants
 - [PAT-US12605759](dashboard/index.html#PAT-US12605759) Autoloading rivet installer with debris collection
 - [PAT-US12611823](dashboard/index.html#PAT-US12611823) In-tool compaction for composite structures
 - [PAT-US12623449](dashboard/index.html#PAT-US12623449) Composite backing layer peel starter
+- [PAT-US12625110](dashboard/index.html#PAT-US12625110) U.S. Patent for Complex part inspection with eddy current sensors
 - [PAT-US12631403](dashboard/index.html#PAT-US12631403) Method of making and a method of using a thermal transfer blanket system
 - [PAT-US12638405](dashboard/index.html#PAT-US12638405) X-ray line scan for foreign object debris detection
 - [PAT-US12670580](dashboard/index.html#PAT-US12670580) Systems, apparatuses, and methods for inspecting inner surfaces of holes using pixel-intensity analysis
 - [PAT-US12679050](dashboard/index.html#PAT-US12679050) Vacuum bag sealing system
 - [PAT-US12681105](dashboard/index.html#PAT-US12681105) Monitoring self-discharge in operating battery cells
+- [PAT-US12686755](dashboard/index.html#PAT-US12686755) Cure promoter compositions and methods for the same
 - [PAT-US12687505](dashboard/index.html#PAT-US12687505) Radiographic inspection of mechanical fasteners
+- [PAT-US12693110](dashboard/index.html#PAT-US12693110) Non-contact automated measurement for interface gaps
 - [PAT-US12695991](dashboard/index.html#PAT-US12695991) Automated foreign object debris detection system using generative AI
 - [PAT-US12703028](dashboard/index.html#PAT-US12703028) Debris collection assembly
 - [PAT-US12711591](dashboard/index.html#PAT-US12711591) Automatic cable wire insertion verification
 - [PAT-US12715181](dashboard/index.html#PAT-US12715181) Scrolls that vacuum secure objects to complex surfaces
 - [PAT-US12723381](dashboard/index.html#PAT-US12723381) Water leak detection systems and methods for an internal cabin of a vehicle
 - [PAT-US12752407](dashboard/index.html#PAT-US12752407) Fastener removal tools and methods
+- [PAT-US12753314](dashboard/index.html#PAT-US12753314) Co-curable and co-cured UV/visible light-resistant lightning strike protection material for composite material assemblies
 - [PAT-US12754006](dashboard/index.html#PAT-US12754006) Measuring apparatus for angularly adjustable support tool indexes and related methods
 - [PAT-US12759101](dashboard/index.html#PAT-US12759101) Systems and methods for removing a cap seal from a fastener
 - [PAT-US12762300](dashboard/index.html#PAT-US12762300) Methods for developing path plans for rollout compaction of composite plies during composite manufacturing
@@ -281,22 +289,28 @@
 - [PAT-US12789269](dashboard/index.html#PAT-US12789269) Reverse countersink cutting assemblies, reverse countersinking assemblies and methods for reverse countersinking a through hole in a workpiece
 - [PAT-US12800422](dashboard/index.html#PAT-US12800422) Active leakage detection
 - [PAT-US12836241](dashboard/index.html#PAT-US12836241) Method and tool system for manufacturing a component from a fiber-reinforced plastic
+- [PAT-US12837981](dashboard/index.html#PAT-US12837981) Laser line scanner alignment utilizing reference points and a common direction vector
 - [PAT-US20110157576](dashboard/index.html#PAT-US20110157576) FLUID GAUGE WITH MULTIPLE REFERENCE GAPS
 - [PAT-US20160099587](dashboard/index.html#PAT-US20160099587) U.S. Patent Application for METHOD FOR CELL BALANCING FOR A PLURALITY OF BATTERY CELLS, AND BATTERY SYSTEM FOR PERFORMING SUCH A METHOD Pate
 - [PAT-US20180186475](dashboard/index.html#PAT-US20180186475) U.S. Patent Application for SYSTEM AND METHOD FOR REFURBISHING AIRCRAFT STRUCTURES Patent
+- [PAT-US20240199911](dashboard/index.html#PAT-US20240199911) HYBRID DUAL CURE COMPOSITIONS
 - [PAT-US20260225055](dashboard/index.html#PAT-US20260225055) FLOW RESTRICTORS FOR INTRODUCING ACCELERATORS INTO SEALANT MIXING CARTRIDGES
 - [PAT-US20260338631](dashboard/index.html#PAT-US20260338631) WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT
 - [PAT-US20260411428](dashboard/index.html#PAT-US20260411428) SYSTEM AND METHOD FOR USING AN OVERLAY TO INSPECT A BULB DIAMETER OF AN INSTALLED ONE-SIDED FASTENER IN A STRUCTURE
 - [PAT-US4059981](dashboard/index.html#PAT-US4059981) U.S. Patent for Blind riveting tools
 - [PAT-US4541886](dashboard/index.html#PAT-US4541886) U.S. Patent for Automatic tape laying apparatus
 - [PAT-US4721593](dashboard/index.html#PAT-US4721593) U.S. Patent for Process for molding and curing a composite skin-stiffeners assembly
+- [PAT-US4837615](dashboard/index.html#PAT-US4837615) U.S. Patent for Gap measuring apparatus
 - [PAT-US5604974](dashboard/index.html#PAT-US5604974) U.S. Patent for Apparatus for positioning a wing panel for riveting
 - [PAT-US5971011](dashboard/index.html#PAT-US5971011) U.S. Patent for Water shut-off valve and leak detection system
 - [PAT-US6618505](dashboard/index.html#PAT-US6618505) U.S. Patent for Method, apparatus and computer program product for determining shim shape
+- [PAT-US8336222](dashboard/index.html#PAT-US8336222) U.S. Patent for Method and apparatus for measuring spaces with limited access
 - [PAT-US8650731](dashboard/index.html#PAT-US8650731) Rivet tool capable of measuring size of blind rivet
 - [PAT-US8760094](dashboard/index.html#PAT-US8760094) U.S. Patent for Power system protection
 - [PAT-US9292726](dashboard/index.html#PAT-US9292726) U.S. Patent for System and method for imaging evidence deposited on curved surfaces
+- [PAT-US9533798](dashboard/index.html#PAT-US9533798) Uses of UV-curable polythioether sealants for sealing fasteners and for smoothing surfaces
 - [PAT-US9833981](dashboard/index.html#PAT-US9833981) U.S. Patent for Vacuum bag sealing system and method for composite parts
+- [PAT-US9988487](dashboard/index.html#PAT-US9988487) Blocked 1,8-diazabicyclo[5.4.0]undec-7-ene bicarbonate catalyst for aerospace sealants
 - [PRB-0001](dashboard/index.html#PRB-0001) Sealant handling delay
 - [PRB-0002](dashboard/index.html#PRB-0002) Connector seating escapes
 - [PRB-0003](dashboard/index.html#PRB-0003) Bag perimeter leaks
@@ -438,6 +452,20 @@
 - [SRC-0023](dashboard/index.html#SRC-0023) FAA AD 2025-23-05
 - [SRC-0024](dashboard/index.html#SRC-0024) FAA AD 2025-09-12
 - [SRC-0025](dashboard/index.html#SRC-0025) FAA AD 2026-22-05
+- [SRC-0026](dashboard/index.html#SRC-0026) FAA AC 43-4B
+- [SRC-0027](dashboard/index.html#SRC-0027) NASA Sixty-four-Channel Inline Cable Tester
+- [SRC-0028](dashboard/index.html#SRC-0028) NASA shield chafe reflectometry
+- [SRC-0029](dashboard/index.html#SRC-0029) 14 CFR 25.1703
+- [TAG-DEBRIS](dashboard/index.html#TAG-DEBRIS) Debris • shared variable
+- [TAG-FLOW](dashboard/index.html#TAG-FLOW) Flow • shared variable
+- [TAG-IDENTITY](dashboard/index.html#TAG-IDENTITY) Identity • shared variable
+- [TAG-MOISTURE](dashboard/index.html#TAG-MOISTURE) Moisture • shared variable
+- [TAG-MOTION](dashboard/index.html#TAG-MOTION) Motion • shared variable
+- [TAG-PRESSURE](dashboard/index.html#TAG-PRESSURE) Pressure • shared variable
+- [TAG-REFERENCE](dashboard/index.html#TAG-REFERENCE) Reference • shared variable
+- [TAG-SURFACE](dashboard/index.html#TAG-SURFACE) Surface • shared variable
+- [TAG-THERMAL](dashboard/index.html#TAG-THERMAL) Thermal • shared variable
+- [TAG-TIME](dashboard/index.html#TAG-TIME) Time • shared variable
 - [X-0001-0009](dashboard/index.html#X-0001-0009) Twin lag bridge × Guard ladder
 - [X-0001-0021](dashboard/index.html#X-0001-0021) Twin lag bridge × Load loop bridge
 - [X-0005-0009](dashboard/index.html#X-0005-0009) Rebound fork × Guard ladder

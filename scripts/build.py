@@ -38,7 +38,7 @@ for no,p in patents.items():
     add(id,p['title'],f"""{p['owner']} · {p['date']} · {'Application' if len(no)==11 else 'Grant'} · status unchecked
 US counterpart {p['related'] or 'unverified'} · citation lead {p['cited'] or 'unverified'}
 
-Claim 1
+Claim {p.get('number',1)}
 {p['claim']}
 
 Figure text
@@ -150,9 +150,16 @@ for line in (ROOT/folder(15)/'README.md').read_text().splitlines():
 add('BRF-0787','787 Dreamliner • program assessment',(ROOT/folder(0)/'787.md').read_text(),[ident('PRB',i) for i in [1,4,5,6,7,9,11,23]],'Investigating')
 for n,file,j in [('ASM','assembly',6),('SEA','sealant',1),('TEC','technology',25)]:
     path=ROOT/folder(6)/(file+'-review.md')
-    add('REV-'+n,path.read_text().splitlines()[0].strip('# '),path.read_text(),['BRF-0787',ident('PRB',j)],'Investigating')
+    refs=['PAT-US'+v for v in re.findall(r'patents.justia.com/patent/(\d+)',path.read_text())]
+    refs+=[i for i in re.findall(r'\b[A-Z]{3}-[0-9]{4}\b',path.read_text()) if i in records]
+    refs+=[i for i,v in records.items() if i.startswith('SRC-') and v['url'] in path.read_text()]
+    add('REV-'+n,path.read_text().splitlines()[0].strip('# '),path.read_text(),['BRF-0787',ident('PRB',j),*refs],'Investigating')
+records['DEV-0008']['links'].append('PAT-US12836241')
+records['REV-ASM']['links'].append('SRC-0023')
 def group(prefix):return [x for x in records.values() if x['id'].startswith(prefix+'-')]
 leads=[x for x in group('INV') if x['primary']]
+for tag in sorted({t for x in leads for t in x["tags"]}):
+    add("TAG-"+tag.upper(),tag.capitalize()+" • shared variable","Mechanism search facet. Similar variables can have different units, calibration and failure modes.",[ident("SCI",x["group"]) for x in leads if tag in x["tags"]],"Investigating")
 pairs=[]
 for a,b in itertools.combinations(leads,2):
     common=set(a['tags'])&set(b['tags'])
@@ -180,6 +187,16 @@ for name,w in rankers.items():
     rankings[name]=[x['id'] for x in sorted(group('INV'),key=key,reverse=True)]
 write('MASTER_INDEX.md','# Research catalog\n\n[Dashboard](dashboard/index.html) · [787 focus](00_Executive_Summary/787.md) · [Rankings](09_Financial_Analysis/README.md)\n\n'+'\n'.join(f"- [{k}](dashboard/index.html#{k}) {x['title']}" for k,x in sorted(records.items())))
 doc(9,'# Scenario economics and independent screens\n\nNo observed savings. Net annual USD = uses × (hours avoided × loaded hourly rate − consumables − expected rework cost per use) − fixed support. Recover study cost only if net positive. At 1000 uses, 0.5 h, $80/h, $15 variable and $10k support, net is $15k. Halving time saved produces a $5k annual loss. Add qualification and deployment separately. Do not add labor and delay without demonstrating independence. Study envelopes are assumptions for bench planning.\n\nScores use '+', '.join(criteria)+' in order. Weights 25/20/15/15/10/5/5/5 percent. Levels and rationale are shown per invention. Scores are conservative ordinal triage only. Low feasibility in exploration lists signals research distance, not evidence of novelty. Ties use weighted screen then ID.\n\n'+'\n\n'.join('## '+n+'\n\nCoefficients '+str(rankers[n])+'\n\n'+' · '.join(map(link,ids)) for n,ids in rankings.items()))
+for j,labels in enumerate(rows("drawings"),1): records[ident("INV",4*j-3)]["diagram"]=labels
 write('data/graph.json',json.dumps(records,indent=2,ensure_ascii=False))
 write('dashboard/data.js','const db='+json.dumps(records,ensure_ascii=False)+', rankings='+json.dumps(rankings)+';')
 print(len(records),'nodes',sum(len(x['links']) for x in records.values())//2,'edges',len(group('PAT')),'patent documents')
+from html import escape
+for j,labels in enumerate(rows('drawings'),1):
+    cells=[(10,85),(195,15),(195,155),(380,15),(380,155),(565,85)]
+    svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 735 235" role="img"><title>'+escape(port[j-1][4].split(':')[0])+'</title><rect width="735" height="235" fill="#f1f6f9"/>'
+    svg+='<path fill="none" stroke="#118397" stroke-width="3" d="M160 115L195 45H380M160 115L195 185H380M530 45L565 115L530 185"/>'
+    for (x,y),label in zip(cells,labels,strict=True):
+        svg+=f'<rect x="{x}" y="{y}" width="150" height="60" rx="12" fill="#153b59"/><text fill="white" font-size="15" font-family="sans-serif" text-anchor="middle" x="{x+75}" y="{y+35}">{escape(label)}</text>'
+    write(folder(8)+'/'+ident('FIG',j)+'.svg',svg+'</svg>')
+doc(8,'# Functional drawings · conceptual only\n\nRead left to right. Branches show coupled observations or controls, never approved process sequences.\n\n'+'\n\n'.join(f"## {link(ident('INV',4*j-3))} · {port[j-1][4].split(':')[0]}\n\n![{ident('FIG',j)}]({ident('FIG',j)}.svg)" for j in range(1,11)))

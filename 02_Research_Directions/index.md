@@ -24,7 +24,7 @@ Decision • retain for falsification only. Unknown incidence and relative perfo
 
 Next • Randomize ambient, fixed blanket and bracket control on thick and thin aluminum and composite coupons across humidity and three lots. Section cores, measure residual heat, Shore A, peel, fuel immersion, aged adhesion and work life. Stop on any early pass or performance loss, require ≥30% median time gain at equivalent endpoint.
 
-[PRB-0001](../dashboard/index.html#PRB-0001) · [HYP-0001](../dashboard/index.html#HYP-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [EXP-0001](../dashboard/index.html#EXP-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [INV-0002](../dashboard/index.html#INV-0002) · [INV-0003](../dashboard/index.html#INV-0003) · [INV-0004](../dashboard/index.html#INV-0004) · [SRC-0014](../dashboard/index.html#SRC-0014) · [SRC-0015](../dashboard/index.html#SRC-0015) · [SRC-0025](../dashboard/index.html#SRC-0025) · [PAT-US12559593](../dashboard/index.html#PAT-US12559593) · [PAT-US10843180](../dashboard/index.html#PAT-US10843180) · [PAT-US12631403](../dashboard/index.html#PAT-US12631403) · [PAT-US11655340](../dashboard/index.html#PAT-US11655340) · [PAT-US20260225055](../dashboard/index.html#PAT-US20260225055) · [CMP-0001](../dashboard/index.html#CMP-0001) · [OPP-0001](../dashboard/index.html#OPP-0001) · [QUE-0001](../dashboard/index.html#QUE-0001)
+[PRB-0001](../dashboard/index.html#PRB-0001) · [HYP-0001](../dashboard/index.html#HYP-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [EXP-0001](../dashboard/index.html#EXP-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [INV-0002](../dashboard/index.html#INV-0002) · [INV-0003](../dashboard/index.html#INV-0003) · [INV-0004](../dashboard/index.html#INV-0004) · [SRC-0014](../dashboard/index.html#SRC-0014) · [SRC-0015](../dashboard/index.html#SRC-0015) · [SRC-0025](../dashboard/index.html#SRC-0025) · [PAT-US12559593](../dashboard/index.html#PAT-US12559593) · [PAT-US10843180](../dashboard/index.html#PAT-US10843180) · [PAT-US12631403](../dashboard/index.html#PAT-US12631403) · [PAT-US11655340](../dashboard/index.html#PAT-US11655340) · [PAT-US20260225055](../dashboard/index.html#PAT-US20260225055) · [CMP-0001](../dashboard/index.html#CMP-0001) · [OPP-0001](../dashboard/index.html#OPP-0001) · [QUE-0001](../dashboard/index.html#QUE-0001) · [REV-SEA](../dashboard/index.html#REV-SEA)
 
 ## RTE-0002 · Connector seating escapes • medical catheter tooling
 
@@ -38,7 +38,7 @@ Principle • Differential displacement and elastic recoil. Unloading return r(t
 
 Method • comparator analysis and dimensional screen. Justia title and claim screen • connector insertion force (term cluster). See collection log for limits.
 
-Evidence • SRC-0021, PAT-US12770241, PAT-US12711591, PAT-US10288410
+Evidence • SRC-0021, SRC-0029, PAT-US12770241, PAT-US12711591, PAT-US10288410
 
 Finding • A standard retention pull plus displacement logging may be enough. Require held-out separation across seal ages before treating two windows as useful
 
@@ -50,7 +50,7 @@ Decision • retain for falsification only. Unknown incidence and relative perfo
 
 Next • Blind seated, partial and damaged latch mockups with new and aged seals, compare camera plus approved reference retention test. Kill on any damaged wire or if slip distributions overlap after seal correction.
 
-[PRB-0002](../dashboard/index.html#PRB-0002) · [HYP-0002](../dashboard/index.html#HYP-0002) · [SCI-0002](../dashboard/index.html#SCI-0002) · [EXP-0002](../dashboard/index.html#EXP-0002) · [DEV-0002](../dashboard/index.html#DEV-0002) · [INV-0005](../dashboard/index.html#INV-0005) · [INV-0006](../dashboard/index.html#INV-0006) · [INV-0007](../dashboard/index.html#INV-0007) · [INV-0008](../dashboard/index.html#INV-0008) · [SRC-0021](../dashboard/index.html#SRC-0021) · [PAT-US12770241](../dashboard/index.html#PAT-US12770241) · [PAT-US12711591](../dashboard/index.html#PAT-US12711591) · [PAT-US10288410](../dashboard/index.html#PAT-US10288410) · [CMP-0002](../dashboard/index.html#CMP-0002) · [OPP-0002](../dashboard/index.html#OPP-0002) · [QUE-0002](../dashboard/index.html#QUE-0002)
+[PRB-0002](../dashboard/index.html#PRB-0002) · [HYP-0002](../dashboard/index.html#HYP-0002) · [SCI-0002](../dashboard/index.html#SCI-0002) · [EXP-0002](../dashboard/index.html#EXP-0002) · [DEV-0002](../dashboard/index.html#DEV-0002) · [INV-0005](../dashboard/index.html#INV-0005) · [INV-0006](../dashboard/index.html#INV-0006) · [INV-0007](../dashboard/index.html#INV-0007) · [INV-0008](../dashboard/index.html#INV-0008) · [SRC-0021](../dashboard/index.html#SRC-0021) · [SRC-0029](../dashboard/index.html#SRC-0029) · [PAT-US12770241](../dashboard/index.html#PAT-US12770241) · [PAT-US12711591](../dashboard/index.html#PAT-US12711591) · [PAT-US10288410](../dashboard/index.html#PAT-US10288410) · [CMP-0002](../dashboard/index.html#CMP-0002) · [OPP-0002](../dashboard/index.html#OPP-0002) · [QUE-0002](../dashboard/index.html#QUE-0002)
 
 ## RTE-0003 · Bag perimeter leaks • vacuum packaging
 
@@ -376,7 +376,7 @@ Principle • Galvanic current and time of wetness. Faraday mass loss m=ItM/(nF)
 
 Method • comparator analysis and dimensional screen. No focused prior-art query yet. Search next for Storage corrosion
 
-Evidence • Analogical reasoning only. No external source verified.
+Evidence • SRC-0026
 
 Finding • Unscreened transfer hypothesis. No program incidence established.
 
@@ -388,7 +388,7 @@ Decision • retain for falsification only. Unknown incidence and relative perfo
 
 Next • Compare salt fog and cyclic dew to weighed controls. Stop if wetness ranking reverses across finishes.
 
-[PRB-0015](../dashboard/index.html#PRB-0015) · [HYP-0015](../dashboard/index.html#HYP-0015) · [SCI-0015](../dashboard/index.html#SCI-0015) · [EXP-0015](../dashboard/index.html#EXP-0015) · [DEV-0015](../dashboard/index.html#DEV-0015) · [INV-0057](../dashboard/index.html#INV-0057) · [INV-0058](../dashboard/index.html#INV-0058) · [INV-0059](../dashboard/index.html#INV-0059) · [INV-0060](../dashboard/index.html#INV-0060) · [OPP-0015](../dashboard/index.html#OPP-0015) · [QUE-0015](../dashboard/index.html#QUE-0015)
+[PRB-0015](../dashboard/index.html#PRB-0015) · [HYP-0015](../dashboard/index.html#HYP-0015) · [SCI-0015](../dashboard/index.html#SCI-0015) · [EXP-0015](../dashboard/index.html#EXP-0015) · [DEV-0015](../dashboard/index.html#DEV-0015) · [INV-0057](../dashboard/index.html#INV-0057) · [INV-0058](../dashboard/index.html#INV-0058) · [INV-0059](../dashboard/index.html#INV-0059) · [INV-0060](../dashboard/index.html#INV-0060) · [SRC-0026](../dashboard/index.html#SRC-0026) · [OPP-0015](../dashboard/index.html#OPP-0015) · [QUE-0015](../dashboard/index.html#QUE-0015)
 
 ## RTE-0016 · Repair heat gradients • electronics cooling
 
@@ -428,7 +428,7 @@ Principle • Photochemistry and peel mechanics. Peel work per area at 90° ≈ 
 
 Method • comparator analysis and dimensional screen. No focused prior-art query yet. Search next for Temporary protection residue
 
-Evidence • Analogical reasoning only. No external source verified.
+Evidence • SRC-0026
 
 Finding • Unscreened transfer hypothesis. No program incidence established.
 
@@ -440,7 +440,7 @@ Decision • retain for falsification only. Unknown incidence and relative perfo
 
 Next • Expose paired coupons to dark heat and UV plus humidity. Reject any paint transfer before warning or backing dominated ranking.
 
-[PRB-0017](../dashboard/index.html#PRB-0017) · [HYP-0017](../dashboard/index.html#HYP-0017) · [SCI-0017](../dashboard/index.html#SCI-0017) · [EXP-0017](../dashboard/index.html#EXP-0017) · [DEV-0017](../dashboard/index.html#DEV-0017) · [INV-0065](../dashboard/index.html#INV-0065) · [INV-0066](../dashboard/index.html#INV-0066) · [INV-0067](../dashboard/index.html#INV-0067) · [INV-0068](../dashboard/index.html#INV-0068) · [OPP-0017](../dashboard/index.html#OPP-0017) · [QUE-0017](../dashboard/index.html#QUE-0017)
+[PRB-0017](../dashboard/index.html#PRB-0017) · [HYP-0017](../dashboard/index.html#HYP-0017) · [SCI-0017](../dashboard/index.html#SCI-0017) · [EXP-0017](../dashboard/index.html#EXP-0017) · [DEV-0017](../dashboard/index.html#DEV-0017) · [INV-0065](../dashboard/index.html#INV-0065) · [INV-0066](../dashboard/index.html#INV-0066) · [INV-0067](../dashboard/index.html#INV-0067) · [INV-0068](../dashboard/index.html#INV-0068) · [SRC-0026](../dashboard/index.html#SRC-0026) · [OPP-0017](../dashboard/index.html#OPP-0017) · [QUE-0017](../dashboard/index.html#QUE-0017)
 
 ## RTE-0018 · Cold chain uncertainty • food logistics
 
@@ -480,7 +480,7 @@ Principle • Frictional work. Friction work μNs. At μ=0.3, 10 N and 100 m sli
 
 Method • comparator analysis and dimensional screen. No focused prior-art query yet. Search next for Harness chafe
 
-Evidence • Analogical reasoning only. No external source verified.
+Evidence • SRC-0028, SRC-0029
 
 Finding • Unscreened transfer hypothesis. No program incidence established.
 
@@ -492,7 +492,7 @@ Decision • retain for falsification only. Unknown incidence and relative perfo
 
 Next • Shake at varied bend radius and preload against bare controls. Reject if sleeve changes wear site or warning follows insulation damage.
 
-[PRB-0019](../dashboard/index.html#PRB-0019) · [HYP-0019](../dashboard/index.html#HYP-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [EXP-0019](../dashboard/index.html#EXP-0019) · [DEV-0019](../dashboard/index.html#DEV-0019) · [INV-0073](../dashboard/index.html#INV-0073) · [INV-0074](../dashboard/index.html#INV-0074) · [INV-0075](../dashboard/index.html#INV-0075) · [INV-0076](../dashboard/index.html#INV-0076) · [OPP-0019](../dashboard/index.html#OPP-0019) · [QUE-0019](../dashboard/index.html#QUE-0019)
+[PRB-0019](../dashboard/index.html#PRB-0019) · [HYP-0019](../dashboard/index.html#HYP-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [EXP-0019](../dashboard/index.html#EXP-0019) · [DEV-0019](../dashboard/index.html#DEV-0019) · [INV-0073](../dashboard/index.html#INV-0073) · [INV-0074](../dashboard/index.html#INV-0074) · [INV-0075](../dashboard/index.html#INV-0075) · [INV-0076](../dashboard/index.html#INV-0076) · [SRC-0028](../dashboard/index.html#SRC-0028) · [SRC-0029](../dashboard/index.html#SRC-0029) · [OPP-0019](../dashboard/index.html#OPP-0019) · [QUE-0019](../dashboard/index.html#QUE-0019)
 
 ## RTE-0020 · Intermittent continuity • network measurement
 
@@ -506,7 +506,7 @@ Principle • Transient capture and propagation. At random phase ideal capture p
 
 Method • comparator analysis and dimensional screen. No focused prior-art query yet. Search next for Intermittent continuity
 
-Evidence • Analogical reasoning only. No external source verified.
+Evidence • SRC-0027, SRC-0029
 
 Finding • Unscreened transfer hypothesis. No program incidence established.
 
@@ -518,7 +518,7 @@ Decision • retain for falsification only. Unknown incidence and relative perfo
 
 Next • Inject calibrated short pulses and simultaneous opens. Stop if temporal order reverses beyond clock resolution or coupling triggers neighbors.
 
-[PRB-0020](../dashboard/index.html#PRB-0020) · [HYP-0020](../dashboard/index.html#HYP-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [EXP-0020](../dashboard/index.html#EXP-0020) · [DEV-0020](../dashboard/index.html#DEV-0020) · [INV-0077](../dashboard/index.html#INV-0077) · [INV-0078](../dashboard/index.html#INV-0078) · [INV-0079](../dashboard/index.html#INV-0079) · [INV-0080](../dashboard/index.html#INV-0080) · [OPP-0020](../dashboard/index.html#OPP-0020) · [QUE-0020](../dashboard/index.html#QUE-0020)
+[PRB-0020](../dashboard/index.html#PRB-0020) · [HYP-0020](../dashboard/index.html#HYP-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [EXP-0020](../dashboard/index.html#EXP-0020) · [DEV-0020](../dashboard/index.html#DEV-0020) · [INV-0077](../dashboard/index.html#INV-0077) · [INV-0078](../dashboard/index.html#INV-0078) · [INV-0079](../dashboard/index.html#INV-0079) · [INV-0080](../dashboard/index.html#INV-0080) · [SRC-0027](../dashboard/index.html#SRC-0027) · [SRC-0029](../dashboard/index.html#SRC-0029) · [OPP-0020](../dashboard/index.html#OPP-0020) · [QUE-0020](../dashboard/index.html#QUE-0020)
 
 ## RTE-0021 · Paint masking labor • additive tooling
 

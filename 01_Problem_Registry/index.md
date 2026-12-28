@@ -20,9 +20,9 @@ Rear seals and friction mask incomplete latch travel.
 
 Comparator • Vision depth check. Visible depth may precede positive retention.
 
-Evidence scope • SRC-0021, PAT-US12770241, PAT-US12711591, PAT-US10288410
+Evidence scope • SRC-0021, SRC-0029, PAT-US12770241, PAT-US12711591, PAT-US10288410
 
-[RTE-0002](../dashboard/index.html#RTE-0002) · [SCI-0002](../dashboard/index.html#SCI-0002) · [INV-0005](../dashboard/index.html#INV-0005) · [INV-0006](../dashboard/index.html#INV-0006) · [INV-0007](../dashboard/index.html#INV-0007) · [INV-0008](../dashboard/index.html#INV-0008) · [SRC-0021](../dashboard/index.html#SRC-0021) · [PAT-US12770241](../dashboard/index.html#PAT-US12770241) · [PAT-US12711591](../dashboard/index.html#PAT-US12711591) · [PAT-US10288410](../dashboard/index.html#PAT-US10288410)
+[RTE-0002](../dashboard/index.html#RTE-0002) · [SCI-0002](../dashboard/index.html#SCI-0002) · [INV-0005](../dashboard/index.html#INV-0005) · [INV-0006](../dashboard/index.html#INV-0006) · [INV-0007](../dashboard/index.html#INV-0007) · [INV-0008](../dashboard/index.html#INV-0008) · [SRC-0021](../dashboard/index.html#SRC-0021) · [SRC-0029](../dashboard/index.html#SRC-0029) · [PAT-US12770241](../dashboard/index.html#PAT-US12770241) · [PAT-US12711591](../dashboard/index.html#PAT-US12711591) · [PAT-US10288410](../dashboard/index.html#PAT-US10288410)
 
 ## PRB-0003 · Bag perimeter leaks
 
@@ -176,9 +176,9 @@ Condensation cycles concentrate salts at crevices.
 
 Comparator • Scheduled visual survey. Dry intervals erase exposure evidence.
 
-Evidence scope • Analogical reasoning only. No external source verified.
+Evidence scope • SRC-0026
 
-[RTE-0015](../dashboard/index.html#RTE-0015) · [SCI-0015](../dashboard/index.html#SCI-0015) · [INV-0057](../dashboard/index.html#INV-0057) · [INV-0058](../dashboard/index.html#INV-0058) · [INV-0059](../dashboard/index.html#INV-0059) · [INV-0060](../dashboard/index.html#INV-0060)
+[RTE-0015](../dashboard/index.html#RTE-0015) · [SCI-0015](../dashboard/index.html#SCI-0015) · [INV-0057](../dashboard/index.html#INV-0057) · [INV-0058](../dashboard/index.html#INV-0058) · [INV-0059](../dashboard/index.html#INV-0059) · [INV-0060](../dashboard/index.html#INV-0060) · [SRC-0026](../dashboard/index.html#SRC-0026)
 
 ## PRB-0016 · Repair heat gradients
 
@@ -200,9 +200,9 @@ UV exposure hardens adhesive during extended storage.
 
 Comparator • Fixed removal calendar. Weather exposure varies.
 
-Evidence scope • Analogical reasoning only. No external source verified.
+Evidence scope • SRC-0026
 
-[RTE-0017](../dashboard/index.html#RTE-0017) · [SCI-0017](../dashboard/index.html#SCI-0017) · [INV-0065](../dashboard/index.html#INV-0065) · [INV-0066](../dashboard/index.html#INV-0066) · [INV-0067](../dashboard/index.html#INV-0067) · [INV-0068](../dashboard/index.html#INV-0068)
+[RTE-0017](../dashboard/index.html#RTE-0017) · [SCI-0017](../dashboard/index.html#SCI-0017) · [INV-0065](../dashboard/index.html#INV-0065) · [INV-0066](../dashboard/index.html#INV-0066) · [INV-0067](../dashboard/index.html#INV-0067) · [INV-0068](../dashboard/index.html#INV-0068) · [SRC-0026](../dashboard/index.html#SRC-0026)
 
 ## PRB-0018 · Cold chain uncertainty
 
@@ -224,9 +224,9 @@ Relative motion accumulates near support exits.
 
 Comparator • Visual wear check. Micro-slip is hidden inside support.
 
-Evidence scope • Analogical reasoning only. No external source verified.
+Evidence scope • SRC-0028, SRC-0029
 
-[RTE-0019](../dashboard/index.html#RTE-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [INV-0073](../dashboard/index.html#INV-0073) · [INV-0074](../dashboard/index.html#INV-0074) · [INV-0075](../dashboard/index.html#INV-0075) · [INV-0076](../dashboard/index.html#INV-0076)
+[RTE-0019](../dashboard/index.html#RTE-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [INV-0073](../dashboard/index.html#INV-0073) · [INV-0074](../dashboard/index.html#INV-0074) · [INV-0075](../dashboard/index.html#INV-0075) · [INV-0076](../dashboard/index.html#INV-0076) · [SRC-0028](../dashboard/index.html#SRC-0028) · [SRC-0029](../dashboard/index.html#SRC-0029)
 
 ## PRB-0020 · Intermittent continuity
 
@@ -236,9 +236,9 @@ Fault evidence disappears when a harness relaxes.
 
 Comparator • Static continuity test. Short openings vanish between samples.
 
-Evidence scope • Analogical reasoning only. No external source verified.
+Evidence scope • SRC-0027, SRC-0029
 
-[RTE-0020](../dashboard/index.html#RTE-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [INV-0077](../dashboard/index.html#INV-0077) · [INV-0078](../dashboard/index.html#INV-0078) · [INV-0079](../dashboard/index.html#INV-0079) · [INV-0080](../dashboard/index.html#INV-0080)
+[RTE-0020](../dashboard/index.html#RTE-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [INV-0077](../dashboard/index.html#INV-0077) · [INV-0078](../dashboard/index.html#INV-0078) · [INV-0079](../dashboard/index.html#INV-0079) · [INV-0080](../dashboard/index.html#INV-0080) · [SRC-0027](../dashboard/index.html#SRC-0027) · [SRC-0029](../dashboard/index.html#SRC-0029)
 
 ## PRB-0021 · Paint masking labor
 

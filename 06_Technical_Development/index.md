@@ -46,7 +46,7 @@ Planning assumption • USD 45k for an exploratory study, sensitivity 0.5–2×.
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0005](../dashboard/index.html#INV-0005) · [SCI-0002](../dashboard/index.html#SCI-0002) · [EXP-0002](../dashboard/index.html#EXP-0002) · [FML-0002](../dashboard/index.html#FML-0002) · [OPP-0002](../dashboard/index.html#OPP-0002) · [SRC-0021](../dashboard/index.html#SRC-0021) · [PAT-US12770241](../dashboard/index.html#PAT-US12770241) · [PAT-US12711591](../dashboard/index.html#PAT-US12711591) · [PAT-US10288410](../dashboard/index.html#PAT-US10288410) · [RTE-0002](../dashboard/index.html#RTE-0002)
+[INV-0005](../dashboard/index.html#INV-0005) · [SCI-0002](../dashboard/index.html#SCI-0002) · [EXP-0002](../dashboard/index.html#EXP-0002) · [FML-0002](../dashboard/index.html#FML-0002) · [OPP-0002](../dashboard/index.html#OPP-0002) · [SRC-0021](../dashboard/index.html#SRC-0021) · [SRC-0029](../dashboard/index.html#SRC-0029) · [PAT-US12770241](../dashboard/index.html#PAT-US12770241) · [PAT-US12711591](../dashboard/index.html#PAT-US12711591) · [PAT-US10288410](../dashboard/index.html#PAT-US10288410) · [RTE-0002](../dashboard/index.html#RTE-0002)
 
 ## DEV-0003 · Guard ladder • technical review
 
@@ -190,7 +190,7 @@ Planning assumption • USD 100k for an exploratory study, sensitivity 0.5–2×
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0029](../dashboard/index.html#INV-0029) · [SCI-0008](../dashboard/index.html#SCI-0008) · [EXP-0008](../dashboard/index.html#EXP-0008) · [FML-0008](../dashboard/index.html#FML-0008) · [OPP-0008](../dashboard/index.html#OPP-0008) · [SRC-0014](../dashboard/index.html#SRC-0014) · [SRC-0016](../dashboard/index.html#SRC-0016) · [SRC-0022](../dashboard/index.html#SRC-0022) · [PAT-US12762300](../dashboard/index.html#PAT-US12762300) · [PAT-US10662584](../dashboard/index.html#PAT-US10662584) · [PAT-US12611823](../dashboard/index.html#PAT-US12611823) · [PAT-US11130329](../dashboard/index.html#PAT-US11130329) · [RTE-0008](../dashboard/index.html#RTE-0008)
+[INV-0029](../dashboard/index.html#INV-0029) · [SCI-0008](../dashboard/index.html#SCI-0008) · [EXP-0008](../dashboard/index.html#EXP-0008) · [FML-0008](../dashboard/index.html#FML-0008) · [OPP-0008](../dashboard/index.html#OPP-0008) · [SRC-0014](../dashboard/index.html#SRC-0014) · [SRC-0016](../dashboard/index.html#SRC-0016) · [SRC-0022](../dashboard/index.html#SRC-0022) · [PAT-US12762300](../dashboard/index.html#PAT-US12762300) · [PAT-US10662584](../dashboard/index.html#PAT-US10662584) · [PAT-US12611823](../dashboard/index.html#PAT-US12611823) · [PAT-US11130329](../dashboard/index.html#PAT-US11130329) · [PAT-US12836241](../dashboard/index.html#PAT-US12836241) · [RTE-0008](../dashboard/index.html#RTE-0008)
 
 ## DEV-0009 · Return work collar • technical review
 
@@ -358,7 +358,7 @@ Planning assumption • USD 35k for an exploratory study, sensitivity 0.5–2×.
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0057](../dashboard/index.html#INV-0057) · [SCI-0015](../dashboard/index.html#SCI-0015) · [EXP-0015](../dashboard/index.html#EXP-0015) · [FML-0015](../dashboard/index.html#FML-0015) · [OPP-0015](../dashboard/index.html#OPP-0015) · [RTE-0015](../dashboard/index.html#RTE-0015)
+[INV-0057](../dashboard/index.html#INV-0057) · [SCI-0015](../dashboard/index.html#SCI-0015) · [EXP-0015](../dashboard/index.html#EXP-0015) · [FML-0015](../dashboard/index.html#FML-0015) · [OPP-0015](../dashboard/index.html#OPP-0015) · [SRC-0026](../dashboard/index.html#SRC-0026) · [RTE-0015](../dashboard/index.html#RTE-0015)
 
 ## DEV-0016 · Thermal fingerprint blanket • technical review
 
@@ -406,7 +406,7 @@ Planning assumption • USD 16k for an exploratory study, sensitivity 0.5–2×.
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0065](../dashboard/index.html#INV-0065) · [SCI-0017](../dashboard/index.html#SCI-0017) · [EXP-0017](../dashboard/index.html#EXP-0017) · [FML-0017](../dashboard/index.html#FML-0017) · [OPP-0017](../dashboard/index.html#OPP-0017) · [RTE-0017](../dashboard/index.html#RTE-0017)
+[INV-0065](../dashboard/index.html#INV-0065) · [SCI-0017](../dashboard/index.html#SCI-0017) · [EXP-0017](../dashboard/index.html#EXP-0017) · [FML-0017](../dashboard/index.html#FML-0017) · [OPP-0017](../dashboard/index.html#OPP-0017) · [SRC-0026](../dashboard/index.html#SRC-0026) · [RTE-0017](../dashboard/index.html#RTE-0017)
 
 ## DEV-0018 · Core proxy spool • technical review
 
@@ -454,7 +454,7 @@ Planning assumption • USD 25k for an exploratory study, sensitivity 0.5–2×.
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0073](../dashboard/index.html#INV-0073) · [SCI-0019](../dashboard/index.html#SCI-0019) · [EXP-0019](../dashboard/index.html#EXP-0019) · [FML-0019](../dashboard/index.html#FML-0019) · [OPP-0019](../dashboard/index.html#OPP-0019) · [RTE-0019](../dashboard/index.html#RTE-0019)
+[INV-0073](../dashboard/index.html#INV-0073) · [SCI-0019](../dashboard/index.html#SCI-0019) · [EXP-0019](../dashboard/index.html#EXP-0019) · [FML-0019](../dashboard/index.html#FML-0019) · [OPP-0019](../dashboard/index.html#OPP-0019) · [SRC-0028](../dashboard/index.html#SRC-0028) · [SRC-0029](../dashboard/index.html#SRC-0029) · [RTE-0019](../dashboard/index.html#RTE-0019)
 
 ## DEV-0020 · Event latch comb • technical review
 
@@ -478,7 +478,7 @@ Planning assumption • USD 32k for an exploratory study, sensitivity 0.5–2×.
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0077](../dashboard/index.html#INV-0077) · [SCI-0020](../dashboard/index.html#SCI-0020) · [EXP-0020](../dashboard/index.html#EXP-0020) · [FML-0020](../dashboard/index.html#FML-0020) · [OPP-0020](../dashboard/index.html#OPP-0020) · [RTE-0020](../dashboard/index.html#RTE-0020)
+[INV-0077](../dashboard/index.html#INV-0077) · [SCI-0020](../dashboard/index.html#SCI-0020) · [EXP-0020](../dashboard/index.html#EXP-0020) · [FML-0020](../dashboard/index.html#FML-0020) · [OPP-0020](../dashboard/index.html#OPP-0020) · [SRC-0027](../dashboard/index.html#SRC-0027) · [SRC-0029](../dashboard/index.html#SRC-0029) · [RTE-0020](../dashboard/index.html#RTE-0020)
 
 ## DEV-0021 · Conformal mask shoe • technical review
 

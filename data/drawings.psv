@@ -1,0 +1,10 @@
+Same dispense|Light backing|Heavy backing|Hot veto|Cold dose|Hold or review
+Shell datum|First return|Late return|Seal decay|Residual shift|Check fiducial
+Selector pulse|Guard cell|Blind cell|Decay slope|Reference drift|Reverse order
+Pickup flow|Chip throat|Clean bypass|Pressure tap|Reference tap|Flag and reset
+Saddle|Joint wick|Shielded wick|Active front|Ambient front|Read both
+Load bridge|Rising load|Falling load|Gap slope|Return error|Check datum
+Ring outlets|Feed A to B|Feed B to A|Forward delta|Reverse delta|Half difference
+Tool path|Inner ring|Outer ring|Travel A|Travel B|Subtract yaw
+Floating nose|Late pull|Unload|Input work|Return work|Grip ratio
+Shoe and liner|Drum|Fragment trap|Slip clutch|Capture check|Stop and inspect
