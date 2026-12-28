@@ -1,0 +1,1655 @@
+73/38 1 11680887 Determining rock properties
+73/38 1 11712666 Method and system for filter device integrity testing
+73/38 1 11726231 Hypergravity experimental apparatus and experimental method for interaction between brittle deformation and ductile deformation
+73/38 1 11733145 High-pressure helium shale porosity testing device and method
+73/38 1 11740381 Determination of estimated maximum recoverable (EMR) hydrocarbons in unconventional reservoirs
+73/38 1 11747247 Membrane structure suitable for a sand production test
+73/38 1 11761864 Thick-wall cylinder experiment setup for wellbore stability analysis
+73/38 1 11774436 Method for determining foam stability in a core plug
+73/38 1 11788754 Environmental monitoring system
+73/38 1 11846623 Core holder and prediction method for starting pressure gradient of shale oil based on core holder
+73/38 1 11940366 Centrifugal testing device and method for simulating ground subsidence induced by buried pipeline leakage and infiltration
+73/38 1 11953489 Evaluating spontaneous hydraulic fracturing fluid imbibition and oil displacement method and apparatus
+73/38 1 11959696 Vacuum insulated appliance with pressure monitoring
+73/38 1 11992810 Method of detecting defects in separation membrane element and apparatus for detecting defects in separation membrane element
+73/38 1 12061066 Reflector sight for a portable firearm
+73/38 1 12092592 Device and method for measuring the relative permeability of propped fractures in shale considering probability distribution
+73/38 1 12117407 Determining geologic properties of a rock sample
+73/38 1 12146774 Apparatus and method for measuring flow-permeable surface area of porous powders using volume flow rate
+73/38 1 12152972 Filter determining system for evaluation of dissolution quality of binder solution for secondary battery electrode and determining method thereof
+73/38 1 12152977 Method for combined characterization of pore structure
+73/38 1 12158279 Environmental monitoring system
+73/38 1 12196725 Evaluation apparatus for seal integrity of wellbores in full life cycle and evaluation methods thereof
+73/38 1 12253509 Multiphase flow cylindrical model test system and test method
+73/38 1 12320723 Apparatus for measurement of capillary pressure in a porous sample
+73/38 1 12326435 Evaluating spontaneous hydraulic fracturing fluid imbibition and oil displacement method and apparatus
+73/38 1 12345657 Method for inspecting damage in reverse osmosis membrane
+73/38 1 12372449 Experimental apparatus and method for shale supercritical synergistic penetration and imbibition based on damping vibration
+73/38 1 12405207 System and method for testing durability of gas diffusion layer (GDL)
+73/38 1 12411071 Test system and method for achieving three-directional multiphase seepage in true triaxial loading process
+73/38 1 12435890 Indoor air pollution prevention system
+73/38 1 12480854 Device and method for determining gas diffusion coefficient in rocks
+73/38 1 12504420 Device for measuring fineness and maturity of cotton fibers
+73/38 1 12508551 Assay for filtration of suspended particles in microporous membranes
+73/38 1 12510456 Method and device for making physical fault model and empirically evaluating sealing performance
+73/38 1 12528054 Integrity test for a double filter capsule
+73/38 1 12551852 Secondary statistical cutoff methodology for gas-liquid diffusion integrity testing
+73/38 1 12560558 Sampling apparatus and method
+73/38 1 12566100 Method and equipment for leakage testing of electrostatic chuck
+73/38 1 12611633 Filter evaluating device, purifying device, and filter evaluating method
+73/38 1 12617000 System and method for estimating damage to a shaker table screen using computer vision
+73/38 1 12618762 Forced oxidation test system
+73/38 1 12618763 Experimental device and method for characterization of particle packing gradation
+73/38 1 12636617 Compact spiral-wound filter elements, modules and systems
+73/38 1 12644815 Device and method for representing the foam porosity state of foamed lightweight soil with self-adjusting beams
+73/38 1 12672669 Adaptor devices for use in emissions testing of smoking or vaping products and methods of use
+73/38 1 12693202 Test apparatus for the dynamic measurement of moisture transport and storage properties of porous materials
+73/38 1 12710185 HVAC airflow measurement with in-situ calibration
+73/38 1 12723965 Seepage erosion test system
+73/38 1 12731508 Apparatus and method for simulating dynamics of hydrocarbon generation and expulsion in geological process
+73/38 1 12823709 Breathability measurement device
+73/38 2 10704998 Rock mechanics response test system for simulated complex deep earth environment
+73/38 2 10712252 Reservoir depletion/injection simulation under true triaxial stress conditions
+73/38 2 10725198 Determining permeability variation
+73/38 2 10739242 Infiltrometer apparatus and related methods of use
+73/38 2 10801943 Apparatus and method for measuring apparent permeability of tight rock core
+73/38 2 10816452 Evaluation method for different types of pore evolution in shale
+73/38 2 10821388 Clip-on monitor for detecting clogged air-filters
+73/38 2 10823651 Supercritical carbon dioxide fracturing core holder under the influence of pore pressure saturation
+73/38 2 10837893 Methods for measurement of ultra-low permeability and porosity
+73/38 2 10845291 Radial core flooding apparatus and method for analysis of static and/or dynamic properties of reservoir rock
+73/38 2 10845292 Method for correcting low permeability laboratory measurements for leaks
+73/38 2 10859465 Method and apparatus for the measurement of the refraction index of a hydrogel contact lens
+73/38 2 10900945 Tri-axial centrifuge apparatus with electrical sensor, acoustic sensor, and X-ray instrument
+73/38 2 10935453 Leak detection with oxygen
+73/38 2 10942105 Experimental device for carbon dioxide imbition, diffusion and oil discharge in tight oil reservoir
+73/38 2 10948431 Visible test system and rock mass heating method
+73/38 2 10952460 Composition for a tobacco-free chew and method of manufacturing same
+73/38 2 10954903 Air velocity apparatus and system
+73/38 2 10955328 Mixed gas integrity testing of porous materials without permeate side access
+73/38 2 10983036 Apparatus and method for dynamic acousto-elasticity technique measurements at simulated subsurface pressures
+73/38 2 10983038 Applying triaxial stresses to a core sample during perforation and flow testing
+73/38 2 10996158 Method and arrangement for determining at least one pore-related parameter of a porous structure
+73/38 2 11047789 Irregular rock sample high-pressure permeation device with adjustable flow direction and test method thereof
+73/38 2 11065568 Smart filter module analysis system and associated methods
+73/38 2 11085867 Kit, apparatus, and method for detecting permeation of contaminants through protective materials
+73/38 2 11092586 Evaluating spontaneous hydraulic fracturing fluid imbibition and oil displacement method and apparatus
+73/38 2 11092588 Measurement cell and associated measurement method
+73/38 2 11099114 Test device and test method for rotary pressurized filter and method for designing filter
+73/38 2 11099115 System and dynamic volumetric method for surface characterization of porous solids and powder materials using flowing gas
+73/38 2 11119023 Apparatus for evaluating gas barrier properties and method of evaluating gas barrier properties
+73/38 2 11119545 Filter mesh with incorporated strain gauge
+73/38 2 11137334 Systems and methods for fracture face formation permeability measurements
+73/38 2 11187609 Test device and calibrating method
+73/38 2 11192070 Enhanced stability filter integrity test
+73/38 2 11203928 Wellbore pressure surge simulation systems, methods to perform surge simulations, and methods to configure pressure surge simulation systems
+73/38 2 11215729 Determining permeability variation
+73/38 2 11280713 Testing cement shear bond strength at reservoir conditions
+73/38 2 11307134 Measuring apparatus and method of operating a measuring apparatus for membrane fouling index
+73/38 2 11326988 Sensor module for detecting a component in a sample fluid and method for detecting a component in a sample fluid
+73/38 2 11340208 Method and apparatus for analyzing a rock sample
+73/38 2 11402314 Method for inspecting separation membrane structure, method for manufacturing separation membrane module, and method for manufacturing separation membrane structure
+73/38 2 11453904 Evaluation method for permeability of porous membrane, cell evaluation method, and drug evaluation method
+73/38 2 11467080 Estimating permeability of reservoir rocks using mercury injection capillary pressure
+73/38 2 11480506 Soft rock shear rheological test system with simulation of coupled rainfall seepage and blasting vibrations
+73/38 2 11487045 Method for recovering porosity evolution process of sequence stratigraphy of carbonate rocks
+73/38 2 11513052 Characterization of porous materials using gas expansion induced water intrusion porosimetry
+73/38 2 11513071 Sensing device for detecting analyte containing non-metallic element, and method thereof
+73/38 2 11549879 Membrane integrity monitoring in water treatment
+73/38 2 11644402 Simulation device for preferential flow of fissured-porous dual-permeability media and experimental method
+73/38 2 11668693 Loading station for micronaire testing
+73/38 3 10024839 Measuring device for measuring the fineness and maturity of cotton fibers
+73/38 3 10060844 Pressure response method for determining properties of species-dependent leakages in gas processing equipment
+73/38 3 10077642 Gas compression system for wellbore injection, and method for optimizing gas injection
+73/38 3 10078044 Method and arrangement for determining at least one pore-related parameter of a porous material
+73/38 3 10126199 Determining displacement from air filtration media
+73/38 3 10139355 Method for high precision imaging for three-dimensional topography of cracks in hydraulic fracturing test of rocks
+73/38 3 10151678 Evaluating solid particle separation in wellbore fluids
+73/38 3 10174613 Effective porosity determination for tight gas formations
+73/38 3 10190958 Probe permeametry on unconsolidated formations
+73/38 3 10197490 Apparatus, method, and system for measuring relative permeability of immiscible fluids
+73/38 3 10226726 Intake air filter device, filter replacement method of intake air filter device, and gas turbine
+73/38 3 10261050 Method for measuring characteristics of a particle and device for measuring characteristics of a particle
+73/38 3 10274411 Methods for measurement of ultra-low permeability and porosity
+73/38 3 10281304 Device and method for estimating a flow of gas in an enclosure maintained at reduced pressure in relation to the gas
+73/38 3 10295453 Gas-phase hydrogen permeation test device and method of protecting gas-phase hydrogen permeation test device
+73/38 3 10309890 Method to measure a molecular diffusion coefficient in a porous powder
+73/38 3 10359358 Methods for non-intrusively determining indications of wholesomeness of items of packaged aliment
+73/38 3 10363510 Climate control filter monitoring system and method of monitoring the useful life of a climate control system filter
+73/38 3 10371619 Porosimetry transition region adjustment
+73/38 3 10408728 Experimental device and method for studying relationship between sediment yield behavior and radial deformation of porous media during exploitation of natural gas hydrates
+73/38 3 10436696 Methods and systems for determining gas permeability of a subsurface formation
+73/38 3 10443363 Method and system for core flood testing for reservoir souring studies
+73/38 3 10466153 Coreflood testing system and methods for simultaneous measurement of key core properties
+73/38 3 10488318 Target-analyte permeation testing instrument with sensor feed line conditioning system
+73/38 3 10488319 Testing apparatus for gas permeability in concrete and testing method therefor
+73/38 3 10502673 Apparatus and methodology for measuring properties of microporous material at multiple scales
+73/38 3 10509976 Heterogeneous fluid sample characterization
+73/38 3 10571382 Dynamic moisture permeability evaluation apparatus
+73/38 3 10591399 Methods for analyzing natural gas flow in subterranean reservoirs
+73/38 3 10592619 Simulating micro-proppant flow through microfractures
+73/38 3 10598580 Viscometers and methods of measuring liquid viscosity
+73/38 3 10600626 Mass calibration device for a mass spectrometer
+73/38 3 10613014 Method for automating control systems for performing a complex transient permeability test
+73/38 3 10613018 Measuring apparatus and method of operating a measuring apparatus for membrane fouling index
+73/38 3 10620181 Method of analysing a drill core sample
+73/38 3 10620182 Target composite core apparatus for radial flow geometry
+73/38 3 10656046 Aseptic filter vent valve and port for integrity testing
+73/38 3 10663389 Spectroscopic membrane permeation cell for simultaneous measurements of gas permeation rates and infrared reflection absorption spectroscopic analysis of membrane surfaces
+73/38 3 10704798 Environmental monitoring system
+73/38 3 9746410 System and methodology for determining properties of a substance
+73/38 3 9746411 Apparatus and method for evaluating gas barrier properties
+73/38 3 9784637 Adsorption characteristic measuring apparatus
+73/38 3 9810564 Method of determining an internal volume of a filter or bag device, computer program product and a testing apparatus for performing the method
+73/38 3 9810644 Method and apparatus for inspecting a component having a cellular structure
+73/38 3 9835762 Petrophysical rock characterization
+73/38 3 9851351 Posterior segment drug delivery
+73/38 3 9863300 Holding jig and pressure loss measuring device
+73/38 3 9869627 Device for measuring impermeability of the sealing means of a filter cartridge and process thereof
+73/38 3 9927344 Apparatus and methodology for measuring properties of microporous material at multiple scales
+73/38 3 9996147 High temperature and high humidity testing device and high temperature and high humidity testing system
+73/38 4 20140352407 CANISTER STATUS DETERMINATION
+73/38 4 20140373601 Permeability Determination
+73/38 4 20150000377 Process for Characterization of Micro and Meso Porous Materials
+73/38 4 20150000378 MONITORING A HYDRAULIC FLUID FILTER
+73/38 4 20150000379 METHOD OF MODELING PERMEATION TO ESSENCES OF A MULTILAYER POLYMER STRUCTURE
+73/38 4 20150013434 DEVICE FOR MEASURING POLLUTION INDEX OF FILTRATION MEMBRANE
+73/38 4 20150020504 EXHAUST FLOW ESTIMATION
+73/38 4 20150020507 PARTICULATE FILTER PERFORMANCE MONITORING
+73/38 4 20150033828 Automated test apparatus for testing risk and integrity of pharmaceutical filtration membranes and method thereof
+73/38 4 20150033829 APPARATUS AND PROCESS FOR TESTING FILTERS
+73/38 4 20150047418 DETERMINATION OF PORE STRUCTURE CHARACTERISTICS OF ABSORBENT MATERIALS UNDER COMPRESSION
+73/38 4 20150052978 Filtration Monitoring System
+73/38 4 20150068285 APPARATUS AND METHOD OF MEASURING EFFECTIVE POROSITY USING RADON
+73/38 4 20150107339 METHOD FOR DETERMINING THE PROPERTIES OF POROUS MATERIALS
+73/38 4 8920029 Sample containment apparatus, systems, and methods
+73/38 4 8939014 Identification and use of an isomorphously substituted molecular sieve material for gas separation
+73/38 4 8939015 Testing imbibition of fluid
+73/38 4 8966959 Filter inspection method and filter inspection apparatus
+73/38 4 8968568 Water filtration system
+73/38 4 8978447 Porous medium sensor
+73/38 4 8991235 Method of testing membranes and membrane-based systems
+73/38 4 9021865 Apparatus and method for measuring permeation of contaminants through protective materials
+73/38 4 9038439 Apparatus and methods for testing a honeycomb filter
+73/38 4 9038450 Method and apparatus for characterizing fluid channeling through a cement formation interface of a subterranian wellbore
+73/38 4 9051800 Multi-fluid injector core holder
+73/38 4 9108138 Accelerated mixed gas integrity testing of porous materials
+73/38 4 9114349 Controlled moisture vapor transmission filter assembly for electronic enclosures
+73/38 4 9128021 Holder for measuring permeability of unconsolidated sediment
+73/38 4 9189572 Simulation device, simulation system, method of simulation and program
+73/38 4 9206681 Wellbore fluid testing assembly
+73/38 4 9261451 Device and method for determining the permeation rate of barrier elements and ultra-barrier elements
+73/38 4 9316572 Device for measuring the activity of a liquid in a complex medium and associated method
+73/38 4 9329154 Devices and methods to detect and quantify trace gases
+73/38 4 9332365 Stereo device testing method and stereo device testing system
+73/38 4 9335245 Method of reducing uncertainty in pressure pulse-decay measurement
+73/38 4 9417225 Test systems and processes for equipment vis-a-vis contaminated fuel
+73/38 4 9417238 Posterior segment drug delivery
+73/38 4 9422853 Trapped soot measurement
+73/38 4 9435260 Method and system for testing filter element performance
+73/38 4 9500608 Examination of porosity by NMR and intrusion porosimetry
+73/38 4 9562824 Measuring moisture leakage through liquid-carrying hardware
+73/38 4 9595696 Operating platform
+73/38 4 9696251 Apparatus and method for evaluating gas barrier properties
+73/38 4 9696453 Predicting mineralogy properties from elemental compositions
+73/38 4 9707521 Automated test apparatus for testing risk and integrity of pharmaceutical filtration membranes and method thereof
+73/38 4 9709477 Apparatus and methodology for measuring properties of microporous material at multiple scales
+73/38 4 9709478 Apparatus and methodology for measuring properties of microporous material at multiple scales
+73/38 4 9714896 System and methodology for determining properties of a substance
+73/38 4 9719909 Apparatus and method to measure a molecular diffusion coefficient in a porous powder
+73/38 4 9733148 Measuring moisture leakage through liquid-carrying hardware
+73/38 5 20140026643 DEVICE FOR MEASURING IMPERMEABILITY OF THE SEALING MEANS OF A FILTER CARTRIDGE AND PROCESS THEREOF
+73/38 5 20140033800 METHODS AND APPARATUS TO DETERMINE DIFFUSION PROPERTIES OF POROUS STRUCTURES FOR DRUG DELIVERY
+73/38 5 20140053633 POROUS MEDIUM SENSOR
+73/38 5 20140053634 ALTERNATE INLET FIELD TESTING APPARATUS
+73/38 5 20140060156 PERMEABILITY FLOW CELL AND HYDRAULIC CONDUCTANCE SYSTEM
+73/38 5 20140060157 PERMEABILITY FLOW CELL AND HYDRAULIC CONDUCTANCE SYSTEM
+73/38 5 20140060158 PERMEABILITY FLOW CELL AND HYDRAULIC CONDUCTANCE SYSTEM
+73/38 5 20140060159 PERMEABILITY FLOW CELL AND HYDRAULIC CONDUCTANCE SYSTEM
+73/38 5 20140076030 In SItu Membrane Monitoring
+73/38 5 20140090835 SYSTEMS AND METHODS FOR THE DETERMINATION OF GAS PERMEABILITY
+73/38 5 20140096594 METHOD OF NON-DESTRUCTIVE INSPECTION OF FLAT MEMBRANE
+73/38 5 20140102177 MINIATURIZED FLOW-THROUGH CELL
+73/38 5 20140102178 METHOD FOR DETERMINING A BUFFER EFFECT OF AN ACTIVATED CARBON FILTER
+73/38 5 20140109652 METHOD FOR DISPERSION AND ADSORPTION COEFFICIENT ESTIMATION USING AN ANALYSIS OF PRESSURE TRANSITION DURING A VISCOSITY-SWITCH
+73/38 5 20140109653 INTELLIGENT PIPELINE PRESSURE SENSING DEVICE
+73/38 5 20140115852 INTEGRATED CONTAINMENT SYSTEM
+73/38 5 20140116114 PERMEAMETER FOR IN-SITU MEASUREMENT OF SATURATED HYDRAULIC CONDUCTIVITY
+73/38 5 20140123731 Sensing Condition of Fluids
+73/38 5 20140133097 COOLING SYSTEM, METHOD FOR DETECTING CLOGGING OF AIR FILTER AND SIGNAL TRANSMISSION APPARATUS
+73/38 5 20140137637 AIR PERMEABILITY TESTER
+73/38 5 20140144211 METHODS OF TESTING A HONEYCOMB FILTER
+73/38 5 20140144212 METHODS FOR TESTING A HONEYCOMB FILTER
+73/38 5 20140144213 APPARATUS AND METHODS FOR TESTING A HONEYCOMB FILTER
+73/38 5 20140157874 System and Method for Monitoring Environmental Weakening of Components by Monitoring Atomic Hydrogen Permeation
+73/38 5 20140174156 DEVICE, A SYSTEM AND A METHOD FOR MEASURING PERMEABILITY, IN PARTICULAR PERMEABILITY OF A FIBRIN CLOT
+73/38 5 20140174157 POROSITY MEASURING DEVICE AND POROSITY MEASURING METHOD
+73/38 5 20140182359 Warehouse System and Method for Detecting Air Particles
+73/38 5 20140190240 METHOD AND DEVICE FOR DETECTING CLOGGING OF A FILTER
+73/38 5 20140202235 CARTRIDGE FILTER ROBUSTNESS TESTING
+73/38 5 20140202690 METHOD AND APPARATUS FOR CHARACTERIZING FLUID CHANNELING THROUGH A CEMENT FORMATION INTERFACE OF A SUBTERRANIAN WELLBORE
+73/38 5 20140216138 INSPECTION METHOD OF HOLLOW FIBER MEMBRANE MODULE
+73/38 5 20140223998 PARTICULATE COLLECTION FILTER STATE DETECTION DEVICE
+73/38 5 20140223999 METHOD AND APPARATUS FOR DETERMINING THE PERMEATION RATE OF BARRIER MATERIALS
+73/38 5 20140298892 AIR PERMEABILITY APPARATUS
+73/38 5 20140298893 METHOD FOR TESTING THE INTEGRITY OF A HYDROPHOBIC POROUS DIAPHRAGM FILTER
+73/38 5 20140318219 Method for Accelerated Testing of a Membrane Module
+73/38 5 20140345365 HEADSPACE SAMPLE
+73/38 5 8631662 Testing system and method for AC system in a vehicle
+73/38 5 8683858 Recirculating, constant backpressure core flooding apparatus and method
+73/38 5 8685749 Methods and systems for processing samples on porous substrates
+73/38 5 8689610 Integrity test method for porous filters
+73/38 5 8720252 Quality control apparatus for gas diffusion layer for fuel cells
+73/38 5 8770011 Air velocity apparatus and system
+73/38 5 8783091 Cement testing
+73/38 5 8783092 Oil migration system
+73/38 5 8813582 Dilution and sampling system
+73/38 5 8821614 Constant pressure high throughput membrane permeation testing system
+73/38 5 8834954 Vessel inspection apparatus and methods
+73/38 5 8857243 Methods of measuring porosity on unconventional rock samples
+73/38 5 8872187 Membrane having means for state monitoring
+73/40 10 20110000282 PASSIVE GLOVEBOX GLOVE LEAK DETECTOR
+73/40 10 20110000283 Method for Manufacturing and Testing Micro Fluidic Chips
+73/40 10 20110040502 METHOD AND DEVICES FOR MONITORING FLOW CIRCUITS
+73/40 10 20110048109 Method And Apparatus For Inspecting Ceramic Wall Flow Filters
+73/40 10 20110048110 AQUEOUS CHEMICAL LEAK DETECTION CABLE
+73/40 10 20110056274 METHOD AND DEVICE FOR TESTING A CONTAINER FOR LEAKS
+73/40 10 20110067486 Leak Detection Apparatus
+73/40 10 20110067487 Method for testing the operability of a tank shutoff valve of a fuel tank system
+73/40 10 20110081562 OPTICAL LEAK DETECTION SENSOR
+73/40 10 20110100095 Passive Glovebox Glove Leak Detector
+73/40 10 20110112814 REFRIGERANT LEAK DETECTION SYSTEM AND METHOD
+73/40 10 20110126613 WATERPROOF ELECTRONIC DEVICE WITH TEST STRUCTURE AND WATER-LEAK TEST FIXTURE AND METHOD THEREOF
+73/40 10 20110132075 TOOL FOR ASSISTING LEAK TESTING OF AN ENCLOSED VOLUME AND METHOD INCORPORATING THE TOOL
+73/40 10 20110138883 INJECTOR FLOW MEASUREMENT FOR FUEL CELL APPLICATIONS
+73/40 10 20110138884 Portable multi-function system for testing protective devices
+73/40 10 20110174058 INTEGRATION MANUFACTURING PROCESS FOR MEMS DEVICE
+73/40 10 20110174059 LEAKAGE DIAGNOSIS APPARATUS, LEAKAGE DIAGNOSIS METHOD, AND REFRIGERATION APPARATUS
+73/40 10 20110185790 Leakage Detection Method and System Using Camera Image
+73/40 10 20110187056 DUCT ASSESSMENT AND LEAK SEALING METHOD FOR DUCTS TRANSPORTING GAS
+73/40 10 20110226043 REFERENCE LEAKAGE DEVICE FOR LEAK CALIBRATION
+73/40 10 20110232371 PRESSURE TESTER FOR PRINTHEAD INTEGRATED CIRCUIT CARRIER
+73/40 10 20110234426 Apparatus and method for pressurising an aircraft cabin structure and measuring the amount of leakage of the aircraft cabin structure
+73/40 10 20110240132 TESTING SYSTEM AND METHOD FOR AC SYSTEM IN A VEHICLE
+73/40 10 7864064 Fugitive emissions detection devices
+73/40 10 7867769 Clog detection in a clinical sampling pipette
+73/40 10 7874201 Leakage search assembly having a sniffing probe
+73/40 10 7875126 Method of supplying gas to medical instruments for water leakage examination
+73/40 10 7879613 System for maintaining hydrogen purity in electrical generators and method thereof
+73/40 10 7881852 Method and device for detecting a leak in an exhaust-gas section of a combustion engine
+73/40 10 7905131 Apparatus and method for detecting resin leak
+73/40 10 7905150 Inspection fixture for the simultaneous admission of a disk-shaped test specimen with a search gas and a mechanical load as well as pertinent testing method
+73/40 10 7918126 Intelligent underwater leak detection system
+73/40 10 7920983 System and method for monitoring resources in a water utility network
+73/40 10 7921694 Leak detector and detection method using radiation transmitted through a fluid line
+73/40 10 7934415 Hydrostatic testing tool and methods of use
+73/40 10 7944363 Apparatus and method of sensing leakage of chemical liquid
+73/40 10 7945414 Method for detecting abnormality in fluid supply line using fluid control apparatus with pressure sensor
+73/40 10 7962295 Leakage detection and fluid level prognostics for aircraft hydraulic systems
+73/40 10 7963149 Method and device for determining hydraulic leakage rate in liquid-conveying sections, in particular, injection valves of internal combustion engines
+73/40 10 7971471 Quartz window gas sensor with heated membrane
+73/40 10 7971472 Leak tester for a carrier for printhead integrated circuitry
+73/40 10 7972515 In situ membrane integrity test
+73/40 10 7975528 Fueling system vapor recovery and containment performance monitor and method of operation thereof
+73/40 10 7975529 Method of discovering leakage in a heat exchanger
+73/40 10 7984639 Liquid leak sensing structure
+73/40 10 7984640 Pressure-based tester for a platform assembly
+73/40 10 7987697 Curing bladder leak detection system for a tire press
+73/40 10 7988452 Test head for protective mask testing and test head system
+73/40 10 8011226 Leakage detection method using micromachined-thermal-convection accelerometer
+73/40 10 8011368 Respirator fit-testing apparatus and method
+73/40 15 20070144233 Flow measurement apparatus and method for checking accuracy of the same
+73/40 15 7040142 Method and apparatus for leak detection in blood circuits combining external fluid detection and air infiltration detection
+73/40 15 7043965 Double-walled containment enclosure
+73/40 15 7043966 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/40 15 7047801 Portable guidance assembly test station
+73/40 15 7051579 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/40 15 7057507 Flood detection and alarm system
+73/40 15 7076994 Power head secondary containment leak prevention and detection system and method
+73/40 15 7080551 Fluid volume measuring apparatus with bubble in fluid
+73/40 15 7086275 Means for detecting a leak
+73/40 15 7104114 Electronic equipment and fuel cell for the same
+73/40 15 7107820 Integrated gas supply and leak detection system
+73/40 15 7107821 Leak indicator with test leak and test leak for integration into a leak indicator
+73/40 15 7107822 Apparatus and method for on-line detection of leaky valve seals and defective flow diverters
+73/40 15 7111497 Leak detection apparatus for lined vessels and method of use
+73/40 15 7111498 Radiator inlet adapter
+73/40 15 7117720 Method for measuring a permeation rate, a test and an apparatus for measuring and testing
+73/40 15 7119698 Consumptive leak detection system
+73/40 15 7130751 Method and device for detecting leaks in reciprocating machinery
+73/40 15 7131316 Method and apparatus for testing air permeable waterproof gloves
+73/40 15 7135142 Filter assembly for a reprocessor
+73/40 15 7140234 Portable multi-function system for testing protective devices
+73/40 15 7140235 Leak detection system for a vehicle fuel tank
+73/40 15 7142425 Liquid cooling system including a liquid absorption and a leak detection device
+73/40 15 7143633 Portable testing apparatus for electrical insulating gloves
+73/40 15 7143634 Portable fuel storage tank leak detection system
+73/40 15 7143635 Portable fuel storage tank leak detection system
+73/40 15 7146849 Leakage drain
+73/40 15 7150180 Detection of leaks in heat exchangers
+73/40 15 7165442 Method of detecting a water leak in a locomotive
+73/40 15 7165446 Failure diagnostic apparatus for fuel vapor purge system and fuel vapor purge apparatus and combustion engine having failure diagnostic apparatus
+73/40 15 7168287 Reference leakage device for leak sniffer detector
+73/40 15 7179553 Method for detecting electrical defects in membrane electrode assemblies
+73/40 15 7182423 Leakage detection apparatus and method for multi-channel inkjet cartridge
+73/40 15 7185529 Shower station testing assembly for pressure testing plumbing
+73/40 15 7186286 Filter housing assembly with leak testable aerosol injection port
+73/40 15 7192459 Addition of odorants to gases for leak detection
+73/40 15 7203322 Acoustic detector with noise cancellation
+73/40 15 7204127 Method and apparatus for large leak testing
+73/40 15 7210336 Gas link leak evacuation and monitoring system
+73/40 15 7210363 Scan testable filter housing assembly for exhaust applications
+73/40 15 7216529 Method for controlling the integrity of a nanofiltration or reverse osmosis module, or module system
+73/40 15 7224288 Link module for a downhole drilling network
+73/40 15 7225056 Method for checking valves in a program-controlled water-carrying household appliance
+73/40 15 7226281 Vane pump having vanes slanted relative to rotational axis
+73/40 15 7228726 System and method for utility metering and leak detection
+73/40 15 7231811 Adaptive leak testing method
+73/40 15 7239246 System and method for detecting water leakage
+73/40 15 7240536 Test-gas leak detector
+73/40 15 7241115 Methods and apparatus for determining the presence or absence of a fluid leak
+73/40 2 11725373 Drain system for bathtub
+73/40 2 11732910 Humidifier arrangements and control systems
+73/40 2 11754461 Water leak detector device and leak detection procedure
+73/40 2 11772017 Separation of cells based on size and affinity using paper microfluidic device
+73/40 2 11788486 Module for detecting a leakage of an arrangement
+73/40 2 11790754 Maintenance-free cooling device
+73/40 2 11828744 In situ rapid testing for assessing quality of concrete
+73/40 2 11846567 Method and apparatus for determining the sensitivity of an acoustic detector device
+73/40 2 11847311 Characterization of a venting state or other system parameter that affects the characterization of a force applied to a device
+73/40 2 11877155 Method of performing integrity verification on downlink data of DRB and reporting information, user equipment and computer readable storage medium
+73/40 2 11879813 Leak detection device
+73/40 2 11892374 Device for monitoring the tightness of sealing components
+73/40 2 11906418 Device and method for measuring condensation and/or advance of corrosion
+73/40 2 11918837 Fit-test method for respirator with sensing system
+73/40 2 11919411 Leak detection in a cable assembly
+73/40 2 11946819 Transient pressure event detection system and method
+73/40 2 11958020 Assay for filtration of suspended particles in microporous membranes
+73/40 2 11972374 Method, internet of things system and medium for smart gas maintenance management order dispatch warning
+73/40 2 11982478 Refrigeration cycle apparatus
+73/40 2 11982497 Heat exchanger and leak detection system
+73/40 2 11983469 Computer-implemented method of modelling a hydraulic network
+73/40 2 11994448 Leakage oil detection device and leakage oil detection method
+73/40 2 12023529 Virtual operator for respirator fit testing
+73/40 2 12038200 Humidifier arrangements and control systems
+73/40 2 12040941 Methods and systems for configuring a mobile router
+73/40 2 12044364 Methods and systems for assessing pipeline failures based on smart gas internet of things
+73/40 2 12050155 Method for estimating flux using handheld gas sensors and an inertial measurement unit
+73/40 2 12085479 Leak detector with clamp for enclosing a section of pipe
+73/40 2 12085482 Method and apparatus for recognizing the presence of leakages from sealed containers
+73/40 2 12092058 Failure diagnosis apparatus and failure diagnosis method for fuel-evaporation-gas purging system
+73/40 2 12117328 Method and system of risk prevention based on energy of natural gas in a full cycle
+73/40 2 12140570 Method and system to analyse pipeline condition
+73/40 2 12161276 Fluid supply system of docking station for moving device and method for controlling same
+73/40 2 12163864 Leak detection system and method of communication
+73/40 2 12188848 Fluid management system and method
+73/40 2 12190704 Moisture sensor including volume sensing
+73/40 2 12235190 Gas detection systems and methods using survey area indicators
+73/40 2 12244460 Methods and systems for configuring a mobile router
+73/40 2 12255513 Air cooled generator collector terminal dust migration bushing
+73/40 2 12259269 Airtight-level sensor and electronic device including the same
+73/40 2 12264992 Systems and methods for detecting conditions of a fluid conduit
+73/40 2 12281965 Monitoring of an aspirating detection system
+73/40 2 12290622 Closed circulation system test apparatus for blood purification device using whole blood
+73/40 2 12293653 Visual indication of tank level and performance
+73/40 2 12295817 Method of manufacturing a diaper with moisture sensors
+73/40 2 12297717 Systems and methods for temperature tracking and detection of leaks
+73/40 2 12298202 Method for detecting ingress of a viscous medium in an electronic assembly for a vehicle
+73/40 2 12320728 Water intrusion detection
+73/40 2 12339196 Apparatus for determining oil leakage and robot using the apparatus
+73/40 2 12352661 Leak detection and control system
+73/40 25 5303576 Method of testing for leaks in a closed fluid filled system and system tested by such method
+73/40 25 5307669 Method for testing a waterproof casing
+73/40 25 5313823 Electrical cable leak detection system
+73/40 25 5323640 Automated testing of vehicle fuel caps
+73/40 25 5325707 Air filter condition indicator
+73/40 25 5327775 Condom tester and applicator
+73/40 25 5329807 Centrifuge test apparatus for footwear and apparel
+73/40 25 5330720 System for detecting fugitive emissions
+73/40 25 5336053 Method of testing for leakage in a solution pumping system
+73/40 25 5337262 Apparatus for and method of testing hydraulic/pneumatic apparatus using computer controlled test equipment
+73/40 25 5339676 Water leak detection, collection and support device
+73/40 25 5341128 Sensor element for detection of hydrocarbons
+73/40 25 5343736 Optical leak sensor and position detector
+73/40 25 5345224 Leak detection and management apparatus including a programmable message device for a hot water heater
+73/40 25 5347848 Apparatus for measuring a hydraulic fluid flow rate and/or leakage rate through an object to be tested
+73/40 25 5349846 Portable leak/flow test equipment for night vision equipment
+73/40 25 5351008 Portable and disposable device for detecting holes or leaks in a surgical or examination glove
+73/40 25 5351526 Apparatus for monitoring leakage into exhaust lines
+73/40 25 5355720 Corrosion resistant cable
+73/40 25 5357241 Fail-safe leak detector
+73/40 25 5363093 Method and apparatus for continuous tank monitoring
+73/40 25 5363693 Recovery boiler leak detection system and method
+73/40 25 5367797 Process for testing a vessel
+73/40 25 5369982 Leak detector
+73/40 25 5372031 Device for vacuum testing of closed systems
+73/40 25 5373454 Problem diagnosis system in pressure device control apparatus
+73/40 25 5375457 Apparatus and method for detecting leaks in piping
+73/40 25 5376927 Programmable fluid detector with pressure probe discriminator
+73/40 25 5377529 Leak detecting device, and method of constructing and utilizing same
+73/40 25 5378995 Low molecular weight organic liquid detection sensor in the shape of a wire and detector using this sensor
+73/40 25 5379632 Method of testing a gas cooled electrical generator
+73/40 25 5381097 Liquid leakage detector line
+73/40 25 5382856 Generator rotor collector terminal stud hydrogen seal
+73/40 25 5383351 Pump seal test apparatus and method
+73/40 25 5385139 Method and apparatus for testing anethesia machine valves
+73/40 25 5390530 Leak detection method for gas, steam or the like based, in part, on the measurement of wind direction and velocity
+73/40 25 5390531 Leak testing
+73/40 25 5390533 Pressurizing with and recovering helium
+73/40 25 5392636 Apparatus and method for leak testing pressure regulated LPG systems
+73/40 25 5392637 Method of testing for leaks in a closed fluid filled system and system tested by such method
+73/40 25 5404747 Portable vacuum test tool for detection of leaks in sealed gaps
+73/40 25 5404748 Method and apparatus for minimizing hydrodynamic pressure noise interference with a valve leakage test
+73/40 25 5408866 Leak diagnosis system for evaporative emission control system
+73/40 25 5412977 Turbo machine with an axial dry gas seal
+73/40 25 5412978 Leak detection system
+73/40 25 5417101 Method and apparatus for testing the integrity of filter elements
+73/40 25 5419181 Method and apparatus for inspection of open face honeycomb structures
+73/40 25 5428988 Leak detector for gas air bag inflator
+73/40 25 5429143 Device and method for determining hole integrity in surgical applications
+73/40 25 5431041 Apparatus for testing the seal of wheel rims for cars and the like
+73/40 5 20150013435 METHOD OF DETECTING DEFECTS IN HONEYCOMB STRUCTURAL BODY
+73/40 5 20150020578 APPARATUS FOR INSPECTING LEAK OF BATTERY AND METHOD OF INSPECTING LEAK OF BATTERY USING THE APPARATUS
+73/40 5 20150032357 BAROMETRIC PRESSURE INFERENCE BASED ON TIRE PRESSURE
+73/40 5 20150041000 SYSTEM TO MONITOR PERFORMANCE OF PACKING MATERIAL IN A SEAL
+73/40 5 20150075259 AUTOMATIC DETECTION OF LEAKS WITHIN AN IRRIGATION SYSTEM
+73/40 5 20150075260 FUELING SYSTEM VAPOR RECOVERY AND CONTAINMENT PERFORMANCE MONITOR AND METHOD OF OPERATION THEREOF
+73/40 5 20150082866 SERVO CONTROLLED EVAP LEAK DETECTION SYSTEM
+73/40 5 20150082867 PERITONEAL DIALYSIS MACHINE
+73/40 5 20150090005 Leak Detection in Composite Structures
+73/40 5 20150114089 FUEL SYSTEM LEAK CHECK BASED ON FUEL REID VAPOR PRESSURE
+73/40 5 20150114090 MOBILE DEVICE AND WATERPROOF TEST METHOD
+73/40 5 20150135803 MANIFOLD ASSEMBLY FOR A PORTABLE LEAK TESTER
+73/40 5 20150135804 APPARATUS AND METHOD TO CHECK EXTRACORPOREAL CIRCUIT
+73/40 5 20150135805 FUEL VAPOR LEAKAGE DETECTION DEVICE
+73/40 5 20150141909 METHOD FOR CHECKING AND/OR MONITORING THE LEAK TIGHTNESS OF A PLURALITY OF PNEUMATICALLY OR HYDRAULICALLY ACTUATED ACTUATORS AND MACHINE, IN PARTICULAR MEDICAL TREATMENT MACHINE
+73/40 5 20150143876 LEAKAGE DETECTION DEVICE AND FLUID CONTROLLER INCLUDING SAME
+73/40 5 8931329 System and method for detecting a leak in an air bed
+73/40 5 8944099 Valve arrangement and method for operating a valve
+73/40 5 8947242 Gas valve with valve leakage test
+73/40 5 8950241 Method for checking and/or monitoring the tightness of a plurality of pneumatically or hydraulically actuated actuators, and machine, especially medical treatment machine
+73/40 5 8950242 Testing hoses at increased pressure vessels
+73/40 5 8950837 Sealing sheet, and liquid ejection head and inkjet apparatus using same
+73/40 5 8968568 Water filtration system
+73/40 5 8973424 Method for detecting leaks, system and medical treating device
+73/40 5 8973425 Seal integrity evaluation device and method of use thereof
+73/40 5 8975576 Method and apparatus for leak testing containers
+73/40 5 8991236 Reconfigurable leak testing system
+73/40 5 9010175 Die coolant system with an integral and automatic leak test
+73/40 5 9016109 Packing leak detection system
+73/40 5 9018961 Diagnosing injector failure via stack voltage response analysis
+73/40 5 9021865 Apparatus and method for measuring permeation of contaminants through protective materials
+73/40 5 9027389 Fluid control system for a medical device
+73/40 5 9027390 System and method of determining sources of water infiltration/inflow into a sewer system
+73/40 5 9038440 Speaker leak test system and method
+73/40 5 9091227 Leak detection based on fuel level
+73/40 5 9097607 Leakage tester for pipettes utilizing pressure
+73/40 5 9119019 Wireless mesh network and method for remote seismic recording
+73/40 5 9127926 Repair-pipe/designed-pipe measuring system
+73/40 5 9151691 Method and apparatus for detecting airtight state of machine-tool window
+73/40 5 9179824 Endoscopic sheath assembly
+73/40 5 9181906 Fuel vapor processing systems
+73/40 5 9217659 Guided wave radar probe with leak detection
+73/40 5 9272893 Multi-valve liquid flow control for liquid supply
+73/40 5 9284924 Vehicle refueling detection method utilizing hydrocarbon sensor
+73/40 5 9285291 Test system and method for flexible containers
+73/40 5 9310271 System and method for measuring a leakage area for constructing a smoke-ventilation apparatus
+73/40 5 9315002 Process and machine for membrane lamination and article produced with same
+73/40 5 9321411 Interior part for vehicle
+73/40 5 9387563 Machine tool
+73/40 5 9409263 Method for detecting an error in the installation of a seal in a master cylinder
+73/49.2 2 20130180318 SYSTEMS AND METHODS FOR DETECTING AND COMMUNICATING MOISTURE LEAKS IN FLUID CONDUITS
+73/49.2 2 20130186182 LEAK INSPECTION DEVICE AND LEAK INSPECTION METHOD
+73/49.2 2 20130263648 VALVE DEVICE AND FUEL-VAPOR LEAK DETECTION DEVICE USING THE SAME
+73/49.2 2 20130312495 METHOD AND SYSTEM FOR QUICKLY DETECTING AN ABSENCE OF A LEAK IN A FUEL SYSTEM
+73/49.2 2 20130312496 System and Method of Implementing a Low Pressure Charcoal Canister
+73/49.2 2 20140083169 TEST SYSTEM AND METHOD FOR FLEXIBLE CONTAINERS
+73/49.2 2 20140083170 TEST SYSTEM AND METHOD FOR FLEXIBLE CONTAINERS
+73/49.2 2 20140116115 METHOD AND DEVICE FOR INSPECTING FLEXIBLE CONTAINER
+73/49.2 2 20140130578 METHOD AND APPARATUS FOR CONTINUOUSLY MONITORING INTERSTITUAL REGIONS IN GASOLINE STORAGE FACILITIES AND PIPELINES
+73/49.2 2 20140165707 TEST METHOD AND APPARATUS FOR BIOREACTOR CONTAINERS AND USE
+73/49.2 2 20140193897 BIOREACTOR CONTAINER AND INTEGRITY CHECK METHOD FOR BIOREACTOR CONTAINERS
+73/49.2 2 20140260556 SYSTEM, METHOD, AND APPARATUS FOR UTILIZING A PUMPING CASSETTE
+73/49.2 2 20140338428 WATER LEAK EARLY DETECTION SYSTEM AND METHOD
+73/49.2 2 20150017063 ISOLATOR
+73/49.2 2 20150059445 CONTAINER COVER TO CLOSE A TRANSPORTER AND/OR STORAGE CONTAINER
+73/49.2 2 8408047 Universal adapter for a fuel tank filler neck to test a fuel tank for lakes
+73/49.2 2 8418531 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.2 2 8459099 Method for leak testing and leak testing apparatus
+73/49.2 2 8464574 Hydrostatic testing tool and methods of use
+73/49.2 2 8468876 Method and apparatus for leak detection in horizontal cylindrical storage tanks
+73/49.2 2 8534120 Test system and method for flexible containers
+73/49.2 2 8584511 Hydrostatic test tool and method of use
+73/49.2 2 8601858 Method for testing a mechanical integrity of an insulating layer covering a conductor in a cable
+73/49.2 2 8631684 Water leakage checking apparatus
+73/49.2 2 8695404 Refrigerant leak detection system
+73/49.2 2 8713994 Methods for checking leaks from fuel vapor treating apparatuses
+73/49.2 2 8751174 Method for determining the size of a leak
+73/49.2 2 8770012 Fuel leakage detection system and detection method
+73/49.2 2 8783093 Device for placing a stopper while simultaneously checking that the stopper is correctly positioned
+73/49.2 2 8836524 Detecting device and battery box using the same
+73/49.2 2 8881576 Test device for performing leak detection at a plurality of test sites
+73/49.2 2 8881925 Protective steel membrane system and method of erection for secondary containment for an above ground storage tank
+73/49.2 2 8899100 Testing protocol for a double walled tank
+73/49.2 2 8973425 Seal integrity evaluation device and method of use thereof
+73/49.2 2 8973449 Device for an endoscope washing machine
+73/49.2 2 9052365 Method for testing leakage current of electric compressor
+73/49.2 2 9096934 Load lock with variable conductance valve
+73/49.2 2 9097608 Method for detecting high-pressure sealing performance of gas system after impact test of compressed natural gas vehicle
+73/49.2 2 9131996 Dental scaler
+73/49.2 2 9228932 Method and apparatus for extending the time between out-of-service, in-tank inspections
+73/49.2 2 9242552 Insert for a capless fuel tank filler neck to test a fuel tank for leaks
+73/49.2 2 9261054 Fuel system diagnostics
+73/49.2 2 9279737 Test system and method for flexible containers
+73/49.2 2 9302802 Method and apparatus for operating a plant for the treatment of containers with controlled parameter selection
+73/49.2 2 9304020 Device for maintaining and analyzing an aerodynamic probe
+73/49.2 2 9422146 System, method and apparatus for monitoring fluid storage and dispensing systems
+73/49.2 2 9528905 Test system and method for flexible containers
+73/49.2 2 9534980 Test method and apparatus for bioreactor containers having reception sheet clamped between bioreactor container and bioreactor container compartment
+73/49.2 2 9606044 Depressurization test method using pressure vessel
+73/49.2 2 9616916 Electric power steering device
+73/49.2 3 20100058838 Sensor for Detecting Surface Cracks in an Article
+73/49.2 3 20100095747 Method and Device for Testing the Tightness of a Fuel Tank of an Internal Combustion Engine
+73/49.2 3 20100132437 METHOD FOR CONTROLLING A HOMOGENEOUS BATCH OF PRESSURISED FLUID CYLINDERS
+73/49.2 3 20100231438 RADAR LEVEL GAUGE SYSTEM WITH LEAKAGE DETECTION
+73/49.2 3 20110061449 ELECTRONIC DEVICE
+73/49.2 3 20110239742 APPARATUS FOR TREATING A MEDICAL LIQUID, AND METHOD FOR CHECKING THE LEAKTIGHTNESS OF THE APPARATUS
+73/49.2 3 20120024045 SYSTEM AND METHOD FOR TESTING FUEL TANK INTEGRITY
+73/49.2 3 20120111095 Heat Exchanger Integrity Testing
+73/49.2 3 20130031961 RECONFIGURABLE LEAK TESTING SYSTEM
+73/49.2 3 20130031962 RECONFIGURABLE LEAK TESTING SYSTEM
+73/49.2 3 7685867 Leak diagnostic apparatus for a vaporized fuel processing system
+73/49.2 3 7686761 Method of detecting proper connection of an endoscope to an endoscope processor
+73/49.2 3 7707870 Method and apparatus for oil leak testing
+73/49.2 3 7707871 Leak detection system with controlled differential pressure
+73/49.2 3 7712352 Method and apparatus for storage tank leak detection
+73/49.2 3 7739901 System and method for detecting and quantifying changes in the mass content of liquid storage containers
+73/49.2 3 7752891 Method for testing containers, use of the method, and a testing device
+73/49.2 3 7752892 Leak characterization apparatuses and methods for fluid storage containers
+73/49.2 3 7762122 System and method of detecting air leakage in a VARTM process
+73/49.2 3 7788967 Method and apparatus for leak detection
+73/49.2 3 7841229 Leak detecting apparatus
+73/49.2 3 7875126 Method of supplying gas to medical instruments for water leakage examination
+73/49.2 3 7899629 Method for determining the total leak rate of systems impinged upon by pressure, and control apparatus for carrying out said method
+73/49.2 3 7905132 Leak testing using tracer gas permeable membrane
+73/49.2 3 7934415 Hydrostatic testing tool and methods of use
+73/49.2 3 7946439 Protective steel membrane system and method of erection for secondary containment for an above ground storage tank
+73/49.2 3 7954361 Method and apparatus for detecting tank leaks
+73/49.2 3 7963150 Method to test for a leak in a fuel tank system
+73/49.2 3 7984639 Liquid leak sensing structure
+73/49.2 3 8011226 Leakage detection method using micromachined-thermal-convection accelerometer
+73/49.2 3 8056397 System and method for testing fuel tank integrity
+73/49.2 3 8069705 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.2 3 8104327 Leak detection method for a primary containment system
+73/49.2 3 8104328 Apparatus and methods for leak detection in bioprocessing bags
+73/49.2 3 8117900 Systems and methods for monitoring the integrity of a tank
+73/49.2 3 8127596 Method for verifying the tightness of a tank bleeding system without using a pressure sensor
+73/49.2 3 8147025 Image forming apparatus and storage medium storing diagnostic program used therewith
+73/49.2 3 8159358 Apparatus and method for storage tank hatch monitoring in an inventory management system
+73/49.2 3 8181507 Wind condition based vapor leak detection test
+73/49.2 3 8201438 Detection of gas leakage
+73/49.2 3 8234911 Method and apparatus for detecting a leak in a double pipe
+73/49.2 3 8249829 Online condition-based monitoring for tank farms
+73/49.2 3 8264347 Seal system in situ lifetime measurement
+73/49.2 3 8316697 Fixture to hermetically isolate a capped opening on a container for gas transmission testing
+73/49.2 3 8327688 Gas permeation testing system
+73/49.2 3 8327691 Vacuum decay testing method
+73/49.2 3 8393197 Method and apparatus for the measurement of atmospheric leaks in the presence of chamber outgassing
+73/49.2 3 8397552 Large leak diagnostic tool for a sealed fuel system in a vehicle
+73/49.2 3 8402817 Method and apparatus for monitoring for leaks in a stage II fuel vapor recovery system
+73/49.2 3 H2243 Method and apparatus for providing leak-before-burst failure of a pressurized component
+73/49.2 4 20080060421 LEAK CHARACTERIZATION APPARATUSES AND METHODS FOR FLUID STORAGE CONTAINERS
+73/49.2 4 20080072659 LEAK DETECTION METHOD FOR A PRIMARY CONTAINMENT SYSTEM
+73/49.2 4 20080115565 Device for Detecting Leakage of Liquid in Tank
+73/49.2 4 20080121022 Device For Detecting Leakage of Liquid In Tank
+73/49.2 4 20080178661 Systems and Methods for Monitoring the Integrity of a Tank
+73/49.2 4 20080196482 Method and Apparatus For Detecting Tank Leaks
+73/49.2 4 20090018381 CONTAINER FOR ACCOMADATING MEDIA, AND METHOD FOR THE PRODUCTION AND VERIFICATION OF THE LEAKPROOFNESS OF SAID CONTAINER
+73/49.2 4 20090025455 Leak Characterization Apparatuses and Methods for Fluid Storage Containers
+73/49.2 4 20090025456 Leak Characterization Apparatuses and Methods for Fluid Storage Containers
+73/49.2 4 20090100910 ADDITIONAL CONTAINMENT SYSTEM FOR STORAGE TANK
+73/49.2 4 20090173827 METHOD AND APPARATUS FOR MONITORING THE INTEGRITY OF COMPONENTS AND STRUCTURES
+73/49.2 4 20090293599 WIND CONDITION BASED VAPOR LEAK DETECTION TEST
+73/49.2 4 20090320565 Method and apparatus for providing leak-before-burst failure of a pressurized component
+73/49.2 4 20090320566 Systems and Methods for Monitoring the Integrity of a Tank
+73/49.2 4 20100013646 METHOD AND APPARATUS FOR CONTINUOUSLY MONITORING INTERSTITIAL REGIONS IN GASOLINE STORAGE FACILITIES AND PIPELINES
+73/49.2 4 7337652 Fuel system with leak location diagnostic features and component for same
+73/49.2 4 7340943 Method of detecting connection of test port on an endoscope
+73/49.2 4 7343904 Canister close valve device
+73/49.2 4 7347082 Method and apparatus for testing vehicle fuel system integrity
+73/49.2 4 7347083 System and method for detecting a leak in a hydraulic fluid system
+73/49.2 4 7350512 Method of validating a diagnostic purge valve leak detection test
+73/49.2 4 7353692 Leakage tester
+73/49.2 4 7387012 Leak detection sensor system and method for double carcass hose
+73/49.2 4 7392690 Systems and methods for monitoring the integrity of a tank
+73/49.2 4 7409852 System and method for testing fuel tank integrity
+73/49.2 4 7430896 Liquid leak sensing structure
+73/49.2 4 7430897 Method and apparatus for detecting and locating gas leaks
+73/49.2 4 7448256 System and method for determining the leakproofness of an object
+73/49.2 4 7448402 Leak containment apparatus for reactive gases
+73/49.2 4 7454956 Heat exchanger leak detection using mass gas flow metering
+73/49.2 4 7454957 Method for leak testing and leak testing apparatus
+73/49.2 4 7461541 Leak detection method for a primary containment system
+73/49.2 4 7472581 Vacuum apparatus
+73/49.2 4 7472582 Leak diagnosis system and leak diagnosis method
+73/49.2 4 7472583 Evaporated fuel leakage detector for use in automotive vehicle
+73/49.2 4 7500381 Systems and methods for trace gas leak detection of large leaks at relatively high test pressures
+73/49.2 4 7500382 Detection of leaks in heat exchangers
+73/49.2 4 7500383 Method and apparatus for monitoring the integrity of components and structures
+73/49.2 4 7500384 Method for controlling the sealing of a tank on an aircraft
+73/49.2 4 7503205 Redundant vacuum source for secondary containment monitoring and leak detection system and method
+73/49.2 4 7509841 Flexible leak detection system and method for double carcass hose
+73/49.2 4 7536900 Leak detector and leak detecting system using the same
+73/49.2 4 7555935 End-of-line zone integrity detection for a piping network in a secondary containment monitoring and leak detection system
+73/49.2 4 7555936 Hydraulic hose with integral life-sensing capability and method therefor
+73/49.2 4 7574897 Device for detecting leakage of liquid in tank
+73/49.2 4 7578169 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.2 4 7581432 Systems and methods for monitoring the integrity of a tank
+73/49.2 4 7613584 Methods, systems and computer program products for automatically detecting leaks in a hydrant fuel piping system
+73/49.2 4 7647820 Device for detecting leakage of liquid in tank
+73/49.2 4 7654131 Instrument for accurately measuring mass flow rate of a fluid pumped from a hermetically sealed container
+73/49.2 5 20070163331 LINE LEAK DETECTOR
+73/49.2 5 20070220956 APPARATUS AND METHODS FOR LEAK DETECTION IN BIOPROCESSING BAGS
+73/49.2 5 20070256669 CANISTER CLOSE VALVE DEVICE
+73/49.2 5 20070284000 HEATING DEVICE HAVING A THERMAL CUT-OFF CIRCUIT FOR A FUEL LINE AND METHOD OF OPERATING THE SAME
+73/49.2 5 6935162 Apparatus for detecting leakage in an evaporated fuel processing system
+73/49.2 5 6948355 In-use rate based calculation for a fuel vapor pressure management apparatus
+73/49.2 5 6953027 Flow-through diaphragm for a fuel vapor pressure management apparatus
+73/49.2 5 6955076 Foil leak detection chamber
+73/49.2 5 6966214 Leakage diagnosis apparatus for fuel vapor purge system and method thereof
+73/49.2 5 6966215 Failure diagnosis method and failure diagnosis device of evaporated fuel treating unit
+73/49.2 5 6966216 Leakage detecting device for sealed packages
+73/49.2 5 6978660 Power head secondary containment leak prevention and detection system and method
+73/49.2 5 6978661 Secondary containment leak prevention and detection system and method in fuel dispenser
+73/49.2 5 6997042 Secondary containment leak prevention and detection system and method
+73/49.2 5 7000456 Method for leak testing and leak testing apparatus
+73/49.2 5 7000467 Method, system and program product for monitoring rate of volume change of coolant within a cooling system
+73/49.2 5 7004014 Apparatus, system and method of establishing a test threshold for a fuel vapor leak detection system
+73/49.2 5 7010961 Power head secondary containment leak prevention and detection system and method
+73/49.2 5 7011077 Fuel system and method for managing fuel vapor pressure with a flow-through diaphragm
+73/49.2 5 7013710 Open package test fixture
+73/49.2 5 7013712 Method for testing containers, use of the method, and a testing device
+73/49.2 5 7043965 Double-walled containment enclosure
+73/49.2 5 7043966 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/49.2 5 7051579 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.2 5 7076993 Leakage detection method for a pressurised medical appliance
+73/49.2 5 7076994 Power head secondary containment leak prevention and detection system and method
+73/49.2 5 7104278 Leak container for fuel dispenser
+73/49.2 5 7107823 Package seal inspecting apparatus, and method for inspecting package seals
+73/49.2 5 7111497 Leak detection apparatus for lined vessels and method of use
+73/49.2 5 7143634 Portable fuel storage tank leak detection system
+73/49.2 5 7143635 Portable fuel storage tank leak detection system
+73/49.2 5 7168297 System and method for testing fuel tank integrity
+73/49.2 5 7174772 System and method for leak detection
+73/49.2 5 7174773 Leak-testing technique for differential pressure sensor array
+73/49.2 5 7189066 Light gas vacuum pumping system
+73/49.2 5 7210336 Gas link leak evacuation and monitoring system
+73/49.2 5 7216530 Fluid containment element leak detection apparatus and method
+73/49.2 5 7219535 Leakage diagnosis apparatus for fuel vapor purge system and method thereof
+73/49.2 5 7229233 Double walled containment sumps
+73/49.2 5 7260981 Method for leak testing and leak testing apparatus
+73/49.2 5 7266993 Container leak detection apparatus and method
+73/49.2 5 7275417 Fueling system vapor recovery and containment performance monitor and method of operation thereof
+73/49.2 5 7281413 Acoustic method for determining the viscosity and/or surface tension of a liquid
+73/49.2 5 7290440 Leak tester
+73/49.2 5 7299681 Method and system for detecting leak in electronic devices
+73/49.2 5 7322225 Adhesion promotion vacuum monitoring system for photo resist coaters
+73/49.2 5 7322227 Tank container with electronic monitoring device
+73/49.2 5 7322228 Evaluating the leaktightness of a device for storing fuel gas under high pressure
+73/49.2 5 7334455 Leak detector of liquid in tank
+73/49.2 5 7334456 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.2 6 20040007050 APPARATUS AND METHOD FOR LEAK DETECTION
+73/49.2 6 20040011117 METHOD OF SENSING AIR LEAKS IN TIRES AND TIRE TESTING MACHINES
+73/49.2 6 20040030487 Method and device for energy-saving leak testing of a fuel tank system, in particular of a motor vehicle
+73/49.2 6 20040035188 Method of testing the pressure integrity of a tank
+73/49.2 6 20040055365 Differential pressure signaling device and method employing a magnetoresistive sensor
+73/49.2 6 20040079140 Method for testing containers, use of the method, and a testing device
+73/49.2 6 20040099048 Fluid leakage detection apparatus and fluid leakage detection method
+73/49.2 6 20040118186 Leak detecting device
+73/49.2 6 20040139789 Leak tester for an endoscope and associated method
+73/49.2 6 20040149017 Secondary containment leak prevention and detection system and method
+73/49.2 6 20040154380 Method and apparatus for leak detection and location
+73/49.2 6 20040154381 Double-walled containment enclosure
+73/49.2 6 20040182136 FUEL STORAGE TANK LEAK PREVENTION AND DETECTION SYSTEM AND METHOD
+73/49.2 6 20040211245 System for testing liners
+73/49.2 6 20040226347 Apparatus and method for fuel vapor leak detection
+73/49.2 6 20040237630 Temperature correction method and subsystem for automotive evaporative leak detection systems
+73/49.2 6 20040250604 Leakage diagnosis apparatus for fuel vapor purge system and method thereof
+73/49.2 6 20040261503 Power head secondary containment leak prevention and detection system and method
+73/49.2 6 20040261504 Secondary containment leak prevention and detection system and method in fuel dispenser
+73/49.2 6 6681615 Portable digital oxygen leak detector
+73/49.2 6 6687622 Leak detection apparatus for blister packs
+73/49.2 6 6701776 Apparatus and method for leak detection
+73/49.2 6 6718818 Method of sensing air leaks in tires and tire testing machines
+73/49.2 6 6722185 Fugitive emissions detection system and components thereof
+73/49.2 6 6722186 Method and apparatus for locomotive fuel tank repair
+73/49.2 6 6729797 Testable sump apparatus
+73/49.2 6 6769288 Method and assembly for detecting a leak in a plasma system
+73/49.2 6 6769289 Method of testing vacuum packages for seal-tightness
+73/49.2 6 6782332 Ultrasound transducer temperature compensation methods, apparatus and programs
+73/49.2 6 6786079 Apparatus and method for testing a recuperator core for leakage
+73/49.2 6 6807846 Mobile pneumatic apparatus and method for testing a container seal
+73/49.2 6 6820466 Method and device for conducting a leakage test of a tank system of a vehicle
+73/49.2 6 6820467 Method and arrangement for checking the tightness of a vessel
+73/49.2 6 6823886 Dispenser containment
+73/49.2 6 6834534 Fuel storage tank leak prevention and detection system and method
+73/49.2 6 6836217 Carbon dioxide fire extinguishing device
+73/49.2 6 6843107 System and process for detecting leaks in sealed articles
+73/49.2 6 6845652 Method and device for diagnosing tank leaks using a reference measuring method
+73/49.2 6 6848298 Apparatus and method for failure diagnosis of fuel vapor purge system
+73/49.2 6 6854320 Method and apparatus for storage tank leak detection
+73/49.2 6 6857307 Method and device for the determination of the gas permeability of a container
+73/49.2 6 6877356 Method for testing containers, use of the method, and a testing device
+73/49.2 6 6880383 Apparatus and method for fuel vapor leak detection
+73/49.2 6 6885967 Spacecraft depressurization analyzer
+73/49.2 6 6886388 Contiguous double containment underground storage tank fueling system and methods for detecting leaks therein
+73/49.2 6 6886389 Systems and methods for detecting and locating leaks in internal pressure vessels
+73/49.2 6 6886390 Double-walled containment enclosure
+73/49.2 6 6901787 Method of testing the pressure integrity of a tank
+73/49.2 6 6920778 Device for detecting leakage of liquid in tank
+73/49.2 6 6925855 Fuel filling detection
+73/49.2 7 20020053234 Mobile Pneumatic Apparatus and Method for Testing a Container Seal
+73/49.2 7 20020078735 Apparatus and method for detecting a leak in a swimming pool
+73/49.2 7 20020100314 Fuel tank tester
+73/49.2 7 20020112527 Detection of fluid leak sites in fluid containers
+73/49.2 7 20020129643 Leak determining apparatus, leak determining method, and engine control unit for an evaporated fuel treatment system
+73/49.2 7 20020170340 Chamber for a high vacuum system
+73/49.2 7 20020174711 Mobile pneumatic apparatus and method for testing a container seal
+73/49.2 7 20020178791 Malfunction diagnostic apparatus for evaporated fuel purge system
+73/49.2 7 20030019281 Method for testing containers, use of the method, and a testing device
+73/49.2 7 20030033855 Testable sump apparatus
+73/49.2 7 20030037598 Device for testing sealed integrity of a chamber
+73/49.2 7 20030037599 Method and arrangement for monitoring the emissions during operation of a supply vessel for supplying a volatile medium including a fuel supply tank of a motor vehicle
+73/49.2 7 20030043057 Software architecture of an integrated host system for sensed vehicle data
+73/49.2 7 20030110839 Apparatus and method for testing a recuperator core for leakage
+73/49.2 7 20030126912 Leakage detection method for a pressurised medical appliance
+73/49.2 7 20030136182 Method and device for conducting a leakage test of a tank system of a vehicle
+73/49.2 7 20030177818 Gas Water Heater Shut Off Apparatus
+73/49.2 7 20030230135 METHOD AND APPARATUS FOR LEAK TESTING PLASTIC CONTAINERS
+73/49.2 7 20040000187 Evaporative emission leak detection system with brushless motor
+73/49.2 7 6374663 Method and device for leakage testing in a tank system
+73/49.2 7 6389882 Apparatus and method for diagnosing leakage in fuel vapor treatment apparatus
+73/49.2 7 6408682 Leak detection method for endoscopes
+73/49.2 7 6412334 Leak detector for endoscopes
+73/49.2 7 6415651 Mobile pneumatic apparatus and method for testing a container seal
+73/49.2 7 6425283 Device for monitoring leakage for long durations, especially for use in flat tank structures
+73/49.2 7 6427523 Method and apparatus for detecting leaks in vehicles
+73/49.2 7 6435010 Leak detection system
+73/49.2 7 6446492 Method and system for aggressive cycling of leak detection pump to ascertain vapor leak size
+73/49.2 7 6446493 Container tightness tester
+73/49.2 7 6450010 Apparatus and method for testing perviousness
+73/49.2 7 6487892 Fault detection apparatus and method for fuel vapor purge system
+73/49.2 7 6526810 Mobile apparatus and method for testing a container seal
+73/49.2 7 6551024 System and method for detecting leaks in underground storage tank
+73/49.2 7 6564614 Method and apparatus for vacuum testing water resistant and watertight risers and lids
+73/49.2 7 6564617 Water cutoff tester for grommets
+73/49.2 7 6568247 Bag testing machine
+73/49.2 7 6577959 Fluid level measuring system for machines
+73/49.2 7 6584828 Method and apparatus of nondestructive testing a sealed product for leaks
+73/49.2 7 6584829 Method for operating a film leak detector and film leak detector suitable for carrying out this method
+73/49.2 7 6626027 Method and apparatus for detecting a gas leak using nuclear magnetic resonance
+73/49.2 7 6626028 Leakage metering system for test stands
+73/49.2 7 6634215 Method for integrally detecting leaks in test pieces with relatively thin walls
+73/49.2 7 6637258 Leak detector apparatus and method
+73/49.2 7 6640615 System for determining the integrity of a package or packaging material based on its transmission of a test gas
+73/49.2 7 6651491 Failure diagnostic system of evaporated fuel processing system
+73/49.2 7 6662122 Method for the controlled proportioning of liquids while dislocating a gas cushion
+73/49.2 7 6662632 Lined tank equipped with leak detection and monitoring system
+73/49.2 7 6662634 Method for testing containers, use of the method, and a testing device
+73/49.2 7 6666071 Method and apparatus for leak testing plastic containers
+73/49.2 7 6675634 Branch pipe/tank nozzle test plug and method of use
+73/49.2 8 20010013246 VACUUM TESTING OF ACCESS CHAMBER SYSTEM INSTALLATION THROUGH MONITORING OF VACUUM DECAY
+73/49.2 8 20010022105 Hazardous liquid underground storage and dispensing systems and method of installation
+73/49.2 8 20010025523 Method and system for aggressive cycling of leak detection pump to ascertain vapor leak size
+73/49.2 8 20010027680 Leak detection in a closed vapor handling system using a pressure switch, temperature and statistics
+73/49.2 8 20010029776 Method and arrangement for checking the tightness of a vessel
+73/49.2 8 20010037672 Method for testing containers, use of the method, and a testing device
+73/49.2 8 20020011094 TEMPERATURE CORRECTION METHOD AND SUBSYSTEM FOR AUTOMOTIVE EVAPORATIVE LEAK DETECTION SYSTEMS
+73/49.2 8 20020029614 Method and apparatus for monitoring the integrity of components and structures
+73/49.2 8 6182501 Leak test method and apparatus
+73/49.2 8 6182502 Diagnostic module for testing the tightness of a container
+73/49.2 8 6205847 Method of testing for a leak with the inner vessel of a double blow molded bottle
+73/49.2 8 6220082 Leakage check system for liquid enclosed in vessel
+73/49.2 8 6227037 Diagnosis for evaporative emission control system
+73/49.2 8 6230735 Valve jacket
+73/49.2 8 6240769 Method for testing sealed containers
+73/49.2 8 6279382 Sealed vessel and method of testing the same
+73/49.2 8 6289722 Helium leak tester for vehicle fuel tanks
+73/49.2 8 6308119 Preset diagnostic leak detection method for an automotive evaporative emission system
+73/49.2 8 6311547 Sensor for detecting leaks in a liquid hydrocarbon dispenser
+73/49.2 8 6311548 Method of validating a diagnostic leak detection test for a fuel tank
+73/49.2 8 6314796 Method and device for nondestructively testing fluid-filled containers for leaktightness
+73/49.2 8 6314797 Evaporative emission control for very small leak detection
+73/49.2 8 6327898 Fuel system leakage detector
+73/49.2 8 6343505 Automotive evaporative leak detection system
+73/49.2 8 6345527 Container tightness tester
+73/49.2 8 6347545 Closure pressure testing apparatus and method for testing closures
+73/49.2 8 6349589 Diagnosis process of vacuum failure in a vacuum chamber
+73/49.2 8 6351984 Inspection method and device for non-destructive analysis of a container material
+73/49.2 8 6357288 Failure diagnosis system for evaporation control system
+73/49.2 8 6363775 Double wall flume containment system with pressurized leak testing
+73/49.2 8 6367312 Apparatus for inspecting container for leakage of liquid
+73/49.2 8 6374187 Underground storage tank monitoring system and method
+73/49.3 2 10031042 System and method for detecting leaks
+73/49.3 2 10139305 Apparatus and method for making canister and for detecting leaks for quality assurance
+73/49.3 2 10302523 Method for testing a seal of a sealed bearing cavity
+73/49.3 2 10309863 Protecting body for a flexible pouch, system for containing a biopharmaceutical fluid and methods for using such a system
+73/49.3 2 10330561 Method for testing for fluid leaks
+73/49.3 2 10408703 Method and apparatus for checking sealing state of housing
+73/49.3 2 10421565 Apparatus and method for the detection of leaks in a sealed capsule
+73/49.3 2 10578509 Systems and methods for verifying sealing integrity in portable electronic devices
+73/49.3 2 10690564 Container leak detection
+73/49.3 2 10697850 Method for testing a container for tightness
+73/49.3 2 10859463 Method for forming and/or testing a bag in the interior space of a container
+73/49.3 2 10900862 Gross leak measurement in an incompressible test item in a film chamber
+73/49.3 2 20140165708 METHOD FOR LEAK TESTING A HOUSING
+73/49.3 2 20140170446 Sensor Module and Battery Elements
+73/49.3 2 20140174159 PRESSURE-RESISTANT-CONTAINER GAS LEAKAGE DETECTING DEVICE FOR A VEHICLE TO WHICH A DISCHARGE TUBE CASING IS ATTACHED
+73/49.3 2 20140216139 TEST APPARATUS FOR RECHARGEABLE BATTERY
+73/49.3 2 20140230525 ELECTRONIC DEVICE PROVIDED WITH AUTOMATIC LEAK DETECTION MEANS
+73/49.3 2 20140230526 ELECTRONIC DEVICE PROVIDED WITH AUTOMATIC LEAK DETECTION MEANS
+73/49.3 2 20140257721 LEAK VERIFICATION AND DETECTION FOR VEHICLE FUEL CONTAINMENT SYSTEMS
+73/49.3 2 20140290344 METHOD AND APPARATUS FOR CHECKING SYRINGE BODIES
+73/49.3 2 20140326053 METHOD FOR TESTING THE HERMETIC SEALING OF PACKING
+73/49.3 2 20140352409 DEVICE FOR DETECTING LEAKS IN PACKAGES
+73/49.3 2 20140360251 AIRTIGHT TEST APPARATUS AND AIRTIGHT TEST METHOD USING THE SAME
+73/49.3 2 20150090009 METHOD AND DEVICE FOR LOCALIZING A DEFECT IN AN ELECTROCHEMICAL STORE AND DEFECT LOCALIZATION SYSTEM
+73/49.3 2 20150107340 METHOD FOR LEAK TESTING AND LEAK TESTING APPARATUS
+73/49.3 2 8713994 Methods for checking leaks from fuel vapor treating apparatuses
+73/49.3 2 8756978 Leak detector with optical tracer gas detection
+73/49.3 2 8760278 Transmission device for transmitting tire information and tire information monitoring system
+73/49.3 2 8836524 Detecting device and battery box using the same
+73/49.3 2 8899100 Testing protocol for a double walled tank
+73/49.3 2 8910509 Apparatus and method for the integrity testing of flexible containers
+73/49.3 2 8921128 Method of manufacturing MEMS devices with reliable hermetic seal
+73/49.3 2 8931329 System and method for detecting a leak in an air bed
+73/49.3 2 8955370 Detection of gas leakage
+73/49.3 2 8973425 Seal integrity evaluation device and method of use thereof
+73/49.3 2 9055863 Portable endoscope
+73/49.3 2 9146224 Low dead-volume core-degassing apparatus
+73/49.3 2 9176021 Leak detection device using hydrogen as tracer gas
+73/49.3 2 9310272 Electronic device provided with automatic leak detection means
+73/49.3 2 9413015 Non-destructive method for testing the seal of an electrolyte of an electrochemical cell
+73/49.3 2 9606018 Device for detecting leaks in packages
+73/49.3 2 9632001 Testing device having a test gas container
+73/49.3 2 9734280 Plastic packaging materials testing system based on internet of things and cloud technology
+73/49.3 2 9734281 Plastic packaging materials testing system based on internet of things and cloud technology
+73/49.3 2 9772252 Leakage detection in a medical device
+73/49.3 2 9810600 Method for detecting a leak on a non-rigid test specimen
+73/49.3 2 9835517 Airtight test apparatus and airtight test method using the same
+73/49.3 2 9863834 Indicator for proving tightness of seals in a packaging consisting of at least partially light permeable thermoplastic film
+73/49.3 2 9915679 Method of detecting whether microelectromechanical system device is hermetic
+73/49.3 2 9977404 Method for testing the water resistance of a timepiece
+73/49.3 3 20120036823 METHODS AND SYSTEMS FOR MONITORING A SEAL ASSEMBLY
+73/49.3 3 20120079873 LARGE LEAK DIAGNOSTIC TOOL FOR A SEALED FUEL SYSTEM IN A VEHICLE
+73/49.3 3 20120111096 INTEGRATION MANUFACTURING PROCESS FOR MEMS DEVICE
+73/49.3 3 20120144899 Testing Protocol for a Double Walled Tank
+73/49.3 3 20120160014 Method for leak testing closed, at least partially gas filled containers
+73/49.3 3 20120210773 METHOD OF TESTING AIR TIGHTNESS OF SEALED LASH ADJUSTER
+73/49.3 3 20130031961 RECONFIGURABLE LEAK TESTING SYSTEM
+73/49.3 3 20130031962 RECONFIGURABLE LEAK TESTING SYSTEM
+73/49.3 3 20130118233 SEAL INTEGRITY EVALUATION DEVICE AND METHOD OF USE THEREOF
+73/49.3 3 20130186183 LEAK DETECTION APPLIANCE
+73/49.3 3 20130192346 APPARATUS AND METHOD FOR DETERMINING PACKAGE INTEGRITY FOR POROUS AND NON-POROUS PACKAGES
+73/49.3 3 20130291625 METHOD FOR LEAK TESTING AND LEAK TESTING APPARATUS
+73/49.3 3 20130314720 APPARATUS FOR MEASURING THE DEGREE OF VACUUM OF A MULTISTAGE VACUUM HEAT-INSULATING MEMBER, AND MEASUREMENT METHOD USING SAME
+73/49.3 3 20130318917 METHOD AND ARRANGEMENT FOR LEAK DETECTION
+73/49.3 3 20130330832 METHOD AND SYSTEM FOR LEAK DETECTION IN VACUUM BAGGING
+73/49.3 3 20140007656 SYSTEM AND METHOD FOR DETECTING A LEAK IN AN AIR BED
+73/49.3 3 8056397 System and method for testing fuel tank integrity
+73/49.3 3 8069705 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.3 3 8087286 Method for checking the permeability rate of a closed container
+73/49.3 3 8096168 Container for accommodating media, and method for the production and verification of the leakproofness of said container
+73/49.3 3 8104327 Leak detection method for a primary containment system
+73/49.3 3 8104328 Apparatus and methods for leak detection in bioprocessing bags
+73/49.3 3 8104363 Sealing status inspecting apparatus and sealing status inspecting method
+73/49.3 3 8117900 Systems and methods for monitoring the integrity of a tank
+73/49.3 3 8127596 Method for verifying the tightness of a tank bleeding system without using a pressure sensor
+73/49.3 3 8147025 Image forming apparatus and storage medium storing diagnostic program used therewith
+73/49.3 3 8151631 Methods for manufacturing unleaky closed containers and leak testing apparatus
+73/49.3 3 8201438 Detection of gas leakage
+73/49.3 3 8211559 Method and system for detecting leakage of energy storage structure liquid
+73/49.3 3 8230722 Residual gas analysis device
+73/49.3 3 8234911 Method and apparatus for detecting a leak in a double pipe
+73/49.3 3 8261594 Leak detection system
+73/49.3 3 8267486 Apparatus and method of detecting microchip hermeticity
+73/49.3 3 8327690 Method and machine for checking the condition of containers
+73/49.3 3 8327691 Vacuum decay testing method
+73/49.3 3 8336369 System and method for detecting a leak in an air bed
+73/49.3 3 8397552 Large leak diagnostic tool for a sealed fuel system in a vehicle
+73/49.3 3 8429990 Top cover screw floating checker system for hard disk
+73/49.3 3 8438909 Device and method for detecting an air leak in a tool
+73/49.3 3 8448498 Hermetic seal leak detection apparatus
+73/49.3 3 8459099 Method for leak testing and leak testing apparatus
+73/49.3 3 8480763 Sealed battery and method for manufacturing the same
+73/49.3 3 8485022 Package leak detection
+73/49.3 3 8505361 Leak detection in vacuum bags
+73/49.3 3 8549825 Case packer
+73/49.3 3 8578760 Container inspection utilizing linear force actuator
+73/49.3 3 8631684 Water leakage checking apparatus
+73/49.3 3 8646315 Method and device for tightness testing
+73/49.3 3 8707766 Leak detection in vacuum bags
+73/49.3 3 8713993 Method and apparatus for inspecting pinhole in synthetic resin bottle
+73/49.3 4 20080195296 Method for Determining the Injection Correction When Checking the Tightness of a Tank Ventilation System
+73/49.3 4 20080202213 SYSTEM AND METHOD FOR SELF-VERIFICATION OF SAFE STORAGE WITHIN HERMETICALLY SEALED CONTAINERS
+73/49.3 4 20080276693 METHOD FOR LEAK TESTING AND LEAK TESTING APPARATUS
+73/49.3 4 20080282775 CHAMBER SEALING VALVE
+73/49.3 4 20090000355 Device for Measuring the Permeation of a Hollow Body Such as a Container
+73/49.3 4 20090025457 METHOD FOR LEAK TESTING AND LEAK TESTING APPARTUS
+73/49.3 4 20090133672 Natural vacuum leak detection device using diaphragm-seal mechanism
+73/49.3 4 20090241644 STERILE SYRINGE LEAK TESTING METHOD AND MACHINE
+73/49.3 4 20090249865 MECHANICAL SEAL DEVICE
+73/49.3 4 20090266148 SEAL CHECKER
+73/49.3 4 20090272177 Seal Section Assembly Mechanical Face Seal Integrity Verification Tool
+73/49.3 4 20090288478 METHODS FOR MANUFACTURING UNLEAKY CLOSED CONTAINERS AND LEAK TESTING APPARATUS
+73/49.3 4 20100064779 METHOD OF CHECKING THE HERMETICITY OF A CLOSED CAVITY OF A MICROMETRIC COMPONENT AND MICROMETRIC COMPONENT FOR THE IMPLEMENTATION OF THE SAME
+73/49.3 4 20100095748 NON-DESTRUCTIVE TEST APPARATUS
+73/49.3 4 20100107569 Plastic tube sealing and test system
+73/49.3 4 20100154517 Apparatus and Method of Detecting Microchip Hermeticity
+73/49.3 4 20100170326 LEAK DETECTION IN COMPOSITE TOOLS
+73/49.3 4 20100180670 Device for testing the performance of a sealant for SOFC stacks
+73/49.3 4 20100251805 METHOD FOR LEAK TESTING AND LEAK TESTING APPARATUS
+73/49.3 4 20100257919 METHOD AND APPARATUS FOR INSPECTING PINHOLE IN SYNTHETIC RESIN BOTTLE
+73/49.3 4 20100326173 METHOD AND APPARATUS FOR TESTING FILLED AND SEALED CONTAINERS
+73/49.3 4 20110061450 METHOD FOR LOCATING PRESSURE LOSSES IN VACUUM BAGS
+73/49.3 4 20110146386 Package Leak Detection
+73/49.3 4 20110233216 LEAK TESTING OF A PRESSURE VESSEL
+73/49.3 4 7441468 Squeeze force measuring system
+73/49.3 4 7448402 Leak containment apparatus for reactive gases
+73/49.3 4 7451635 Sensor assembly with insert molded bead
+73/49.3 4 7454956 Heat exchanger leak detection using mass gas flow metering
+73/49.3 4 7454957 Method for leak testing and leak testing apparatus
+73/49.3 4 7461541 Leak detection method for a primary containment system
+73/49.3 4 7500381 Systems and methods for trace gas leak detection of large leaks at relatively high test pressures
+73/49.3 4 7523644 Method and apparatus for verifying the integrity of a joint seal
+73/49.3 4 7570769 Air leak self-diagnosis for a communication device
+73/49.3 4 7571636 Detecting and reporting the location of a leak in hermetically sealed packaging
+73/49.3 4 7578170 Instrument and method for detecting and reporting the size of leaks in hermetically sealed packaging
+73/49.3 4 7584650 Methods for manufacturing unleaky closed containers and leak testing apparatus
+73/49.3 4 7601537 Method of checking the hermeticity of a closed cavity of a micrometric component and micrometric component for the implementation of same
+73/49.3 4 7614282 Apparatus and method for testing flexible packages for defects
+73/49.3 4 7624623 Instrument and method for detecting leaks in hermetically sealed packaging
+73/49.3 4 7654131 Instrument for accurately measuring mass flow rate of a fluid pumped from a hermetically sealed container
+73/49.3 4 7665346 Method and apparatus for detecting leaks in blister packs using vacuum and vision testing
+73/49.3 4 7716964 Leak detector for a pressurized cylinder
+73/49.3 4 7739900 Method for testing the leakage rate of vacuum encapsulated devices
+73/49.3 4 7748098 Method of testing a seal
+73/49.3 4 7788968 System and method for self-verification of safe storage within hermetically sealed containers
+73/49.3 4 7849729 Leak detection in vacuum bags
+73/49.3 4 7892839 Method of checking the hermeticity of a closed cavity of a micrometric component and micrometric component for the implementation of the same
+73/49.3 4 7900502 Seal checker
+73/49.3 4 7921625 Method for impermanent sealed perforation of thin-walled packaging
+73/49.3 4 8047058 Method and device for determining the gas pressure in evacuated bodies
+73/49.3 5 20040139790 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/49.3 5 20040154382 Indirect contact container measurement
+73/49.3 5 20040159144 Method and device for performing a leak test on a gas generator
+73/49.3 5 20080110245 Methods Relating to Molding Optical Lenses
+73/49.3 5 20080115566 Determination of the Seal Quality of Packages
+73/49.3 5 20080163668 Leak detector for a pressurized cylinder
+73/49.3 5 20080163677 Detecting And Reporting The Location OF A Leak In Hermetically Sealed Packaging
+73/49.3 5 6766681 Malfunction detection device of a bellows type accumulator for pressurized fluid
+73/49.3 5 6769288 Method and assembly for detecting a leak in a plasma system
+73/49.3 5 6769289 Method of testing vacuum packages for seal-tightness
+73/49.3 5 6807846 Mobile pneumatic apparatus and method for testing a container seal
+73/49.3 5 6840087 Method and apparatus for leak testing closed containers
+73/49.3 5 6842955 Method of fabricating and testing a storage tank
+73/49.3 5 6843107 System and process for detecting leaks in sealed articles
+73/49.3 5 6854319 Methods and apparatus for providing a gas tight enclosure
+73/49.3 5 6857307 Method and device for the determination of the gas permeability of a container
+73/49.3 5 6886389 Systems and methods for detecting and locating leaks in internal pressure vessels
+73/49.3 5 6886390 Double-walled containment enclosure
+73/49.3 5 6918285 Indirect contact container measurement
+73/49.3 5 6941796 Package handling apparatus detecting package height
+73/49.3 5 6946844 Surface and abrasive testing device
+73/49.3 5 6955076 Foil leak detection chamber
+73/49.3 5 6955256 Conveyor
+73/49.3 5 6964191 Apparatus and technique for measuring permeability and permeant sorption
+73/49.3 5 6966216 Leakage detecting device for sealed packages
+73/49.3 5 6986278 Capped microsensor
+73/49.3 5 6997043 Integration of atmospheric intrusion sensors in electronic component packages
+73/49.3 5 7000456 Method for leak testing and leak testing apparatus
+73/49.3 5 7040143 Method and apparatus for testing surface characteristics of a material
+73/49.3 5 7043965 Double-walled containment enclosure
+73/49.3 5 7043966 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/49.3 5 7061249 Sealed condition inspecting device
+73/49.3 5 7107823 Package seal inspecting apparatus, and method for inspecting package seals
+73/49.3 5 7111497 Leak detection apparatus for lined vessels and method of use
+73/49.3 5 7114371 Integration of atmospheric intrusion sensors in electronic component packages
+73/49.3 5 7156238 Apparatus for inspecting sealed packages
+73/49.3 5 7156976 Method for detecting and localizing leaks and suitable device for carrying out the method
+73/49.3 5 7174773 Leak-testing technique for differential pressure sensor array
+73/49.3 5 7185529 Shower station testing assembly for pressure testing plumbing
+73/49.3 5 7210337 MEMS sensor package leak test
+73/49.3 5 7252014 Instrument and method for measuring the volume of a hermetically sealed variable volume and pressure conforming container
+73/49.3 5 7260981 Method for leak testing and leak testing apparatus
+73/49.3 5 7313944 Method and apparatus for leak testing closed containers
+73/49.3 5 7322228 Evaluating the leaktightness of a device for storing fuel gas under high pressure
+73/49.3 5 7323881 Process and apparatus for evaluating the degree of vacuum in closed bodies with transparent walls
+73/49.3 5 7334456 Method and apparatus for continuously monitoring interstitial regions in gasoline storage facilities and pipelines
+73/49.3 5 7353692 Leakage tester
+73/49.3 5 7373799 Testing a fuel tank vacuum sensor
+73/49.3 5 7380440 Methods for manufacturing unleaky closed containers and leak testing apparatus
+73/49.3 5 7392690 Systems and methods for monitoring the integrity of a tank
+73/49.3 6 20020029617 Bag testing machine
+73/49.3 6 20020038569 Container seal inspection method
+73/49.3 6 20020053234 Mobile Pneumatic Apparatus and Method for Testing a Container Seal
+73/49.3 6 20020053235 Container tightness tester
+73/49.3 6 20020178792 Method for leak testing and leak testing apparatus
+73/49.3 6 20020178793 Method and apparatus for leak testing closed containers
+73/49.3 6 20030015021 Apparatus for conducting leakage tests on sealed packages
+73/49.3 6 20030015023 Package handling apparatus detecting package height
+73/49.3 6 20030019282 Method for seal testing capacitive sensors
+73/49.3 6 20030033857 Apparatus and method to detect leaks in sealed packages
+73/49.3 6 20030188569 Method and apparatus for leak testing closed containers
+73/49.3 6 20030196478 Method for leak testing and leak testing apparatus
+73/49.3 6 20030200793 Method of Testing Vacuum Packages for Seal-Tightness
+73/49.3 6 20030213286 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/49.3 6 20040020268 Leakage detecting device for sealed packages
+73/49.3 6 20040035189 Conveyor
+73/49.3 6 20040079140 Method for testing containers, use of the method, and a testing device
+73/49.3 6 20040118187 METHOD AND APPARATUS FOR HERMETICITY DETERMINATION AND LEAK DETECTION IN SEMICONDUCTOR PACKAGING
+73/49.3 6 6415651 Mobile pneumatic apparatus and method for testing a container seal
+73/49.3 6 6439032 Method and apparatus for leak testing closed containers
+73/49.3 6 6439033 Method for leak testing and leak testing apparatus
+73/49.3 6 6446493 Container tightness tester
+73/49.3 6 6450010 Apparatus and method for testing perviousness
+73/49.3 6 6450011 Pressure measurement method for gas leakage from sealed packages
+73/49.3 6 6450012 Multi-port gas leakage measurement fixture
+73/49.3 6 6460405 Method for measuring gas leakage from sealed packages
+73/49.3 6 6470733 Automatic testing of package content and integrity
+73/49.3 6 6474141 Seal inspecting machine
+73/49.3 6 6479294 Method for determining container leakage
+73/49.3 6 6484562 Gas analyzer and a method for operating the same
+73/49.3 6 6494083 Method for monitoring closed containers
+73/49.3 6 6513366 Method and apparatus for package leak testing
+73/49.3 6 6526809 Method for identifying leaks in a sealed package having a liquid therein
+73/49.3 6 6550313 Test gas leakage detection apparatus
+73/49.3 6 6557395 Method and apparatus for leak testing closed containers
+73/49.3 6 6564617 Water cutoff tester for grommets
+73/49.3 6 6568247 Bag testing machine
+73/49.3 6 6575016 Method for leak testing and leak testing apparatus
+73/49.3 6 6584829 Method for operating a film leak detector and film leak detector suitable for carrying out this method
+73/49.3 6 6608490 Packaging with continuous leaktight check
+73/49.3 6 6634215 Method for integrally detecting leaks in test pieces with relatively thin walls
+73/49.3 6 6634216 Inspection method for sealed package
+73/49.3 6 6640615 System for determining the integrity of a package or packaging material based on its transmission of a test gas
+73/49.3 6 6675633 Method for seal testing capacitive sensors
+73/49.3 6 6694268 Leakage inspection method for sealed container and apparatus for carrying out the method
+73/49.3 6 6715343 Portable glovebox and filtration system
+73/49.3 6 6718818 Method of sensing air leaks in tires and tire testing machines
+73/49.3 6 6742384 Trace gas management system for leak detection operations
+73/49.3 6 6746630 Oxygen scavengers independent of transition metal catalysts
+73/49.3 6 6763702 Method and apparatus for hermeticity determination and leak detection in semiconductor packaging
+73/49.3 7 20010006003 Method for leak testing and leak testing apparatus
+73/49.3 7 20020000117 Method for identifying leaks in a sealed package having a liquid therein
+73/49.3 7 20020029616 METHOD FOR LEAK TESTING AND LEAK TESTING APPARATUS
+73/49.3 7 6167750 Container tightness test
+73/49.3 7 6167751 Leak analysis
+73/49.3 7 6182501 Leak test method and apparatus
+73/49.3 7 6185987 Method for tightness testing of closed containers, test chamber, test system, and tester therefor
+73/49.3 7 6196056 System for determining integrity of a gas-sealed compartment
+73/49.3 7 6202476 Method of and apparatus for testing for leaks in a package
+73/49.3 7 6202477 Method for leak testing and leak testing apparatus
+73/49.3 7 6220081 Joining area for two parts that are tightly assembled but detachable from each other, in particular on a container for collecting contaminated liquids such as liquid dielectric of a transformer
+73/49.3 7 6220082 Leakage check system for liquid enclosed in vessel
+73/49.3 7 6223586 Micro-electromechanical device inspection
+73/49.3 7 6223587 Device and method for permanently controlling the tightness of closing lids of containers for radioactive materials
+73/49.3 7 6233908 Method of introducing a leak trace material into an airbag inflator
+73/49.3 7 6240769 Method for testing sealed containers
+73/49.3 7 6279384 Method for treating a product and a leak-detection device
+73/49.3 7 6305215 Method for leak testing and leak testing apparatus
+73/49.3 7 6345527 Container tightness tester
+73/49.3 7 6347546 Method of non-destructive testing an evacuated package for a leak
+73/49.3 7 6354138 Validation process for permeation measurements through closed containers
+73/49.3 7 6354142 Process for testing the tightness of packages
+73/49.8 1 10429274 Vertical high speed testing device for spiral seal of cone bit bearing
+73/49.8 1 10620074 Pressure gauge with variable measurement range and display thereof
+73/49.8 1 11118715 Segment isolation of internal pipe wall
+73/49.8 1 11162914 Pressure-resistance inspection apparatus for valves and its inspection method, and hydrogen gas detection unit
+73/49.8 1 11460141 Assembly for engaging the interior of a pipe
+73/49.8 1 11561151 Systems for leak testing a valved conduit
+73/49.8 1 11885217 Apparatus for and method of monitoring a drilling installation
+73/49.8 1 11906481 Grouting and water-plugging device for fractured rock in mine coupling state, and test method
+73/49.8 1 12038353 Seal-testing device for a double-door transfer system
+73/49.8 1 12091232 Retortable self-heating food container with air access structure
+73/49.8 1 12158398 Device for detecting breakages in high-pressure processing bags
+73/49.8 1 12169159 Seal-testing device for a double-door transfer system
+73/49.8 1 12269658 Sealed container comprising a device for releasable connection to an enclosure
+73/49.8 1 12326476 Battery swelling inspection apparatus and method
+73/49.8 1 12571699 Systems and methods for providing a volumetric detection system
+73/49.8 1 12782226 Leakage detection apparatus, substrate processing apparatus, substrate processing method, method of manufacturing semiconductor device and non-transitory computer-readable recording medium
+73/49.8 1 20110296901 Hydrostatic tester
+73/49.8 1 20120000273 FIXTURE FOR EVALUATING A METAL-TO-METAL SEAL BETWEEN TUBULAR COMPONENTS AND METHOD OF USE OF SAME
+73/49.8 1 20120151999 METHOD FOR ASCERTAINING A FLAP POSITION OF AN EXHAUST GAS HEAT EXCHANGER
+73/49.8 1 20120285222 APPARATUS AND METHOD FOR TESTING FLOAT EQUIPMENT
+73/49.8 1 20130160526 Envelope Seal Verification System and Method
+73/49.8 1 20130220599 External Pressure Testing of Gas Lift Valve in Side-Pocket Mandrel
+73/49.8 1 20130233058 REMOTE SEAL PRESSURE MEASUREMENT SYSTEM FOR SUBSEA USE
+73/49.8 1 20140083171 PRESSURE TRANSMITTER WITH FILL TUBE
+73/49.8 1 20140238111 TUBE CLAMPING DEVICE AND HYDRAULIC PRESSURE TESTER TECHNICAL FIELD
+73/49.8 1 20140250981 SEAL TEST FIXTURE FOR A GAS TURBINE FUEL NOZZLE
+73/49.8 1 20140311223 INSPECTION APPARATUS, INSPECTION METHOD, AND BATTERY-INSPECTING CHAMBER
+73/49.8 1 20150040646 METHOD FOR EVALUATING THE SEALING OF A BIPOLAR STRUCTURE FOR AN ELECTROCHEMICAL GENERATOR
+73/49.8 1 20150143879 Vacuum Actuated Duct Test Plug with Pressure Test Tube
+73/49.8 1 8033161 Antenna leak detection device and method
+73/49.8 1 8096169 Seal section assembly mechanical face seal integrity verification tool
+73/49.8 1 8104327 Leak detection method for a primary containment system
+73/49.8 1 8122776 Handheld vacuum test fixture and method of monitoring vacuum cup differential pressure
+73/49.8 1 8205484 Apparatus and method for leak testing
+73/49.8 1 8210029 Pipe pressure testing method and apparatus
+73/49.8 1 8261596 Seal assembly with leak monitoring
+73/49.8 1 8333108 Detection system for localizing defective seals in heat exchangers
+73/49.8 1 8394046 Method and device for checking the correct coupling of a supply device to a therapy device
+73/49.8 1 8402818 Method for assessing the seal of a servomotor housing
+73/49.8 1 8453666 Seal for pressure testing a plumbing installation and method of use thereof
+73/49.8 1 8468877 End cap for a hydraulic fitting
+73/49.8 1 8661877 Apparatus and method for testing float equipment
+73/49.8 1 8746041 Systems and methods for detecting and communicating moisture leaks in fluid conduits
+73/49.8 1 8753452 Method for treating vertical tubes in a chemical reactor
+73/49.8 1 8783093 Device for placing a stopper while simultaneously checking that the stopper is correctly positioned
+73/49.8 1 8783094 Envelope seal verification system and method
+73/49.8 1 8850866 Method for functionally testing a leak detector
+73/49.8 1 8949041 System and method for monitoring health of a fluid seal member
+73/49.8 1 9739686 Tool comprising at least one sealing device for an opening
+73/49.8 1 RE42909 Knock-out pressure test cap with breakaway nipple plug
+73/49.8 2 20080073054 Method And Device For Assessing The Risk Of Fluid Leakage In A Heat Exchanger With Sensor
+73/49.8 2 20080134764 Apparatus And Method For Providing A Test Tee
+73/49.8 2 20080173073 Method and Apparatus for Monitoring Fluid Pressure
+73/49.8 2 20080209986 APPARATUS AND METHOD FOR TESTING OR ISOLATING A PIPE SEGMENT WITH MAGNETICALLY ACTUATED SEALING MEANS
+73/49.8 2 20080223113 Method for Pressure Testing a Threaded Component
+73/49.8 2 20080314126 METHOD FOR TREATING VERTICAL TUBES IN A CHEMICAL REACTOR
+73/49.8 2 20090044602 APPARATUS FOR DETECTING SEALABILITY OF  LITHIUM ION CELL
+73/49.8 2 20090084165 NOZZLE TESTING APPARATUS AND METHOD
+73/49.8 2 20090193877 Pipeline Pressure Tool
+73/49.8 2 20090211341 Leakage Detection Based on Fluid Property Changes
+73/49.8 2 20090229349 TEST TOOL
+73/49.8 2 20090295101 SEAL FOR PRESSURE TESTING A PLUMBING INSTALLATION AND METHOD OF USE THEREOF
+73/49.8 2 20100011840 External Pipe Testing Tool and Testing Method Using Same
+73/49.8 2 20100012211 TEAR OUT TEST PLUG FOR PLUMBING INSTALLATIONS
+73/49.8 2 20100043537 TOOL FOR HYDRO-TESTING A NOZZLE
+73/49.8 2 20100083738 Test Plug and Method for Monitoring Downstream Conditions
+73/49.8 2 20100089130 Method of testing a nozzle connection
+73/49.8 2 20100186484 Apparatus and Method for Isolating or Testing a Pipe Segment with Axial Reinforcement
+73/49.8 2 20100281955 MICROTUBE AND RELATED METHODS THEREFOR
+73/49.8 2 20100326174 EXTERNAL HYDROSTATIC TESTER
+73/49.8 2 20110048112 NOZZLE TESTING APPARATUS AND METHOD
+73/49.8 2 7387012 Leak detection sensor system and method for double carcass hose
+73/49.8 2 7395695 Apparatus for testing lengths of pipe
+73/49.8 2 7426855 Method and apparatus for testing the adhesive strength of overlays of plain bearing bushings
+73/49.8 2 7461541 Leak detection method for a primary containment system
+73/49.8 2 7472912 Tear-out coupling and water line
+73/49.8 2 7481096 Apparatus and method for providing a test tee
+73/49.8 2 7500384 Method for controlling the sealing of a tank on an aircraft
+73/49.8 2 7509841 Flexible leak detection system and method for double carcass hose
+73/49.8 2 7512460 Valve calibration routine
+73/49.8 2 7519508 Method and system for setting and analyzing tubing target pressures for tongs
+73/49.8 2 7523644 Method and apparatus for verifying the integrity of a joint seal
+73/49.8 2 7581426 Test adapter for aircraft static vent
+73/49.8 2 7584751 Adapter for protective mask testing apparatus
+73/49.8 2 7587929 Joint combined aircrew systems tester
+73/49.8 2 7665486 Tear out test plug for plumbing installations
+73/49.8 2 7780248 Glovebox for a double wall containment module
+73/49.8 2 7784328 Nozzle testing apparatus and method
+73/49.8 2 7810523 Duct seepage reduction
+73/49.8 2 7814778 Faceplate connection assembly and method
+73/49.8 2 7827853 Weld testing apparatus and method for nozzles
+73/49.8 2 7841229 Leak detecting apparatus
+73/49.8 2 7845211 Apparatus and method for forming and testing lengths of pipe
+73/49.8 2 7849730 Device for testing the performance of a sealant for SOFC stacks
+73/49.8 2 7861875 Seal for tube
+73/49.8 2 7950272 Apparatus for detecting sealability of lithium ion cell
+73/49.8 2 7997120 Method for pressure testing a threaded component
+73/49.8 2 8015858 Electric radiator cap pressure tester
+73/49.8 2 8015859 Nozzle testing apparatus and method
+73/49.8 2 8028565 Tool for hydro-testing a nozzle
+73/49.8 3 20020178794 Leakage detecting instrument
+73/49.8 3 20030029227 Apparatus for testing or isolating a segment of pipe
+73/49.8 3 20030167827 Branch pipe/tank nozzle test plug and method of use
+73/49.8 3 20040000188 Apparatus and method for hydrostatically testing pipe
+73/49.8 3 20040016290 Method and apparatus to locally test pressure seal
+73/49.8 3 20040074550 Tear out coupling
+73/49.8 3 20080053200 Sealing test method, test specimen and test bench
+73/49.8 3 6502452 Method of testing boiler tube integrity and probe for same
+73/49.8 3 6523394 Leak test fixture
+73/49.8 3 6526810 Mobile apparatus and method for testing a container seal
+73/49.8 3 6564617 Water cutoff tester for grommets
+73/49.8 3 6564823 Method and apparatus for testing plumbing installations
+73/49.8 3 6591662 Device for detecting tightness of the link between a sealed assembly of two chambers insulated from outside environment
+73/49.8 3 6595242 Tear-out coupling with embedded wire
+73/49.8 3 6599144 Sealed testable electrical contact arrangement
+73/49.8 3 6601437 Apparatus for testing or isolating a segment of pipe
+73/49.8 3 6609414 Apparatus for conducting leakage tests on sealed packages
+73/49.8 3 6622748 Tear-out coupling with cantilevered pull tab
+73/49.8 3 6634215 Method for integrally detecting leaks in test pieces with relatively thin walls
+73/49.8 3 6647763 Optical vacuum leak detection device and method
+73/49.8 3 6655193 Leakage detecting device for cylinders of a vehicle engine
+73/49.8 3 6672139 Leak testing device and a coupling therefor
+73/49.8 3 6675634 Branch pipe/tank nozzle test plug and method of use
+73/49.8 3 6755215 Tear-out coupling with puncture means
+73/49.8 3 6763703 Method and device for determining leaks at the seal of a valve
+73/49.8 3 6769291 Knock-out pressure test cap with breakaway nipple plug
+73/49.8 3 6782734 Device for detecting whether the connection between the elements of a device for the sealed connection of two chambers isolated from the external medium is sealed
+73/49.8 3 6799452 Device for testing sealed integrity of a chamber
+73/49.8 3 6802203 Rotary seal testing machine
+73/49.8 3 6823719 Method and apparatus to locally test pressure seal
+73/49.8 3 6840090 Plumbing testing devices
+73/49.8 3 6843108 Hydrostatic test plug for water service line
+73/49.8 3 6886388 Contiguous double containment underground storage tank fueling system and methods for detecting leaks therein
+73/49.8 3 6886391 Redundant metal-metal seal
+73/49.8 3 6915819 Tear out coupling
+73/49.8 3 6976499 Tear-out coupling with cantilevered pull tab
+73/49.8 3 6997041 Dual slide gate valve and method for using same
+73/49.8 3 6997044 Test system for a flexible tube
+73/49.8 3 7007545 Method and measurement probe for the performance of measurements in water supply systems
+73/49.8 3 7013711 Testing device for testing a drainage system for leaks
+73/49.8 3 7043966 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/49.8 3 7089964 Water pipe coupling with off-centered piercing assembly for tear out disk and method of removing disk
+73/49.8 3 7111498 Radiator inlet adapter
+73/49.8 3 7146848 Testing device for seal bodies
+73/49.8 3 7240697 Apparatus and method for isolating and testing a segment of pipelines
+73/49.8 3 7281411 Pipeline leak-testing method
+73/49.8 3 7322227 Tank container with electronic monitoring device
+73/49.8 3 7325442 Leak testing device with a permanent coupling
+73/49.8 3 7331217 Re-usable main drain testing method and apparatus
+73/49.8 3 7343936 Water pipe coupling with off-centered piercing assembly for tear out disk and method of removing disk
+73/49.8 4 20010015092 Leak testing device
+73/49.8 4 20020023482 Leak testing device
+73/49.8 4 20020066303 Mobile Apparatus and Method for Testing a Container Seal
+73/49.8 4 20020152801 Leak test fixture
+73/49.8 4 20020174711 Mobile pneumatic apparatus and method for testing a container seal
+73/49.8 4 6170530 Sealing device
+73/49.8 4 6192531 Tub overflow waste assembly
+73/49.8 4 6209584 Method and apparatus for removal of fluid conduit test baffle
+73/49.8 4 6220081 Joining area for two parts that are tightly assembled but detachable from each other, in particular on a container for collecting contaminated liquids such as liquid dielectric of a transformer
+73/49.8 4 6220082 Leakage check system for liquid enclosed in vessel
+73/49.8 4 6223587 Device and method for permanently controlling the tightness of closing lids of containers for radioactive materials
+73/49.8 4 6234007 Leak testing device
+73/49.8 4 6253599 Pressure vessel testing fixture
+73/49.8 4 6267001 Test plug
+73/49.8 4 6289532 Tub overflow waste assembly
+73/49.8 4 6289723 Detecting seal leaks in installed valves
+73/49.8 4 6295664 Tub overflow waste assembly
+73/49.8 4 6330823 Process and apparatus for testing containers
+73/49.8 4 6332350 Leak tester
+73/49.8 4 6347545 Closure pressure testing apparatus and method for testing closures
+73/49.8 4 6351985 Method and apparatus for detecting the location of a leak in a pipe
+73/49.8 4 6354138 Validation process for permeation measurements through closed containers
+73/49.8 4 6367313 Test plug
+73/49.8 4 6378356 Air test apparatus
+73/49.8 4 6390118 Apparatus and method for testing plumbing system
+73/49.8 4 6397663 Sealing device for the end portions of rod-shaped smokers' products having non-circular cross-sectional outlines
+73/49.8 4 6397664 Method and apparatus for detecting leakage in a flow control valve
+73/49.8 4 6422064 Leak testing device
+73/49.8 4 6427523 Method and apparatus for detecting leaks in vehicles
+73/49.8 4 6463791 Weld testing assembly
+73/49.8 4 6467336 Apparatus for testing or isolating a segment of pipe
+73/52 1 10620168 Method and system for non-destructive testing of composites
+73/52 1 10620169 Acoustic inspection apparatus, audio signal acquisition apparatus, acoustic inspection system, and acoustic inspection method
+73/52 1 10775350 Apparatus and method for monitoring of welding joints with in-situ sensors
+73/52 1 11726009 Method and device for measuring the oxygen content of the headspace gas in a container
+73/52 1 11733140 Apparatus and method for measuring water content profiles, interfacial levels, thicknesses and tensions of multiphase dispersions
+73/52 1 12098795 Monitoring system for cable, pipe or wire transits, and a transit guard unit for use therein
+73/52 1 12241903 System, method, and apparatus for automating specimen testing
+73/52 1 12546751 Ultrasonic method and system for fluid quality measurement, classification, and monitoring
+73/52 1 12571494 System and method for autonomous sewer pipeline assessment
+73/52 1 12650409 Acoustic signature management engine in an object integrity sensing system
+73/52 1 12742711 Systems and methods for material testing and material testpieces
+73/52 1 20100154518 AUTOMATED PACKAGING-FILM TESTING SYSTEMS WITH EFFICIENT LOADING CONFIGURATIONS AND OPERATION AND/OR SERVICE ACCESSIBLE COMPONENTS AND RELATED METHODS AND COMPUTER PROGRAM PRODUCTS
+73/52 1 20130192346 APPARATUS AND METHOD FOR DETERMINING PACKAGE INTEGRITY FOR POROUS AND NON-POROUS PACKAGES
+73/52 1 20140170446 Sensor Module and Battery Elements
+73/52 1 20140260557 Flexible Lid Seal Integrity Sensor
+73/52 1 7739899 Leak detection using structure-borne noise
+73/52 1 7748098 Method of testing a seal
+73/52 1 7891241 Remote fire extinguisher station inspection
+73/52 1 7934415 Hydrostatic testing tool and methods of use
+73/52 1 7980136 Leak and contamination detection micro-submarine
+73/52 1 8009801 Packaging system for detonating cords for X-ray examination and safe shipping
+73/52 1 8011226 Leakage detection method using micromachined-thermal-convection accelerometer
+73/52 1 8047058 Method and device for determining the gas pressure in evacuated bodies
+73/52 1 8056397 System and method for testing fuel tank integrity
+73/52 1 8074491 Monitoring gas leakage rates from hermetically sealed devices
+73/52 1 8104363 Sealing status inspecting apparatus and sealing status inspecting method
+73/52 1 8127628 Gas meter reading system
+73/52 1 8151628 Hydrostatic test tool and method of use
+73/52 1 8174689 Apparatus for inspecting defects of honeycomb structure
+73/52 1 8327690 Method and machine for checking the condition of containers
+73/52 1 8389274 Method and apparatus for the non-invasive monitoring of gas exchange by biological material
+73/52 1 8459099 Method for leak testing and leak testing apparatus
+73/52 1 8549825 Case packer
+73/52 1 8554508 Method and apparatus for inspecting internal pressure of can of canned goods
+73/52 1 8584511 Hydrostatic test tool and method of use
+73/52 1 8640527 Pipeline leakage-sensing device
+73/52 1 8646318 Leak sensor apparatus for sensing moisture
+73/52 1 8678643 Method for non-destructive testing of at least partially open hollow components or system components for tightness in series production
+73/52 1 8713993 Method and apparatus for inspecting pinhole in synthetic resin bottle
+73/52 1 8783094 Envelope seal verification system and method
+73/52 1 8795982 Method and apparatus for the non-invasive monitoring of gas exchange by biological material
+73/52 1 8839680 Methods and apparatus for estimating a condition of a seal of a rotary valve
+73/52 1 8875563 Collecting line for monitoring and locating leakages and device having the collecting line
+73/52 1 8902607 Modular electronic testing apparatus and methods
+73/52 1 9080922 Systems and methods for detecting and communicating moisture leaks in fluid conduits
+73/52 1 9140619 Piezoelectric vacuum gauge and measuring method thereof
+73/52 1 9151688 Apparatus and method for determining package integrity for porous and non-porous packages
+73/52 1 9182434 Fast SAR assessment and certification system for wireless device certification
+73/52 1 9518891 Method and apparatus for quality of seal and package integrity testing
+73/52 1 9618549 Data management with spectrum analyzers
+73/52 3 20020152814 Method and apparatus for sensing a seal on a film
+73/52 3 20020178792 Method for leak testing and leak testing apparatus
+73/52 3 20020178793 Method and apparatus for leak testing closed containers
+73/52 3 20030015023 Package handling apparatus detecting package height
+73/52 3 20030033857 Apparatus and method to detect leaks in sealed packages
+73/52 3 20030037599 Method and arrangement for monitoring the emissions during operation of a supply vessel for supplying a volatile medium including a fuel supply tank of a motor vehicle
+73/52 3 20030172721 Chromotherapy system for a bathtub
+73/52 3 20030188569 Method and apparatus for leak testing closed containers
+73/52 3 20030213286 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/52 3 20040003653 Trace gas management system for leak detection operations
+73/52 3 20040066314 System and method for utilizing a pasteurization sensor
+73/52 3 20040069048 Water sensing wire and power cable using a water sensing wire
+73/52 3 20040079140 Method for testing containers, use of the method, and a testing device
+73/52 3 20040134257 Apparatus and method of testing pressurised containers by non-invasive means
+73/52 3 20040134840 Method and a station for checking the integrity of packages, in particular single-dose packages
+73/52 3 20040139790 Quality control systems for detecting leaks of gaseous or liquid materials from closed containers
+73/52 3 20040154382 Indirect contact container measurement
+73/52 3 6430991 Method for monitoring closed containers
+73/52 3 6435011 Method and apparatus for determining if brush seals are defective
+73/52 3 6439032 Method and apparatus for leak testing closed containers
+73/52 3 6439033 Method for leak testing and leak testing apparatus
+73/52 3 6446493 Container tightness tester
+73/52 3 6450010 Apparatus and method for testing perviousness
+73/52 3 6450011 Pressure measurement method for gas leakage from sealed packages
+73/52 3 6460405 Method for measuring gas leakage from sealed packages
+73/52 3 6474141 Seal inspecting machine
+73/52 3 6474142 Device for testing pressure in a gas reservoir
+73/52 3 6505499 Puncture resistance in ultra-thin aluminum pressure vessels
+73/52 3 6507772 Sensor device
+73/52 3 6526809 Method for identifying leaks in a sealed package having a liquid therein
+73/52 3 6536260 Balloon catheter leak detection method and apparatus
+73/52 3 6550492 Filter vent fitting
+73/52 3 6557395 Method and apparatus for leak testing closed containers
+73/52 3 6568247 Bag testing machine
+73/52 3 6573836 Method and apparatus for detecting the presence of powdered material in envelopes
+73/52 3 6575016 Method for leak testing and leak testing apparatus
+73/52 3 6609414 Apparatus for conducting leakage tests on sealed packages
+73/52 3 6609541 Method for assembling and filling device a fluid dispenser product
+73/52 3 6615672 Apparatus and method for determining residual seal force of sealed containers
+73/52 3 6634216 Inspection method for sealed package
+73/52 3 6645773 Method for measuring effective temperature inside a sealed container
+73/52 3 6675646 Liquid-quantity monitoring apparatus and liquid-consuming apparatus with the same
+73/52 3 6714876 Control system
+73/52 3 6722184 Apparatus and method for pressurized oxygen bulb curing and testing
+73/52 3 6802345 Fueling system vapor recovery and containment performance monitor and method of operation thereof
+73/52 3 6810716 Apparatus and method for analysis of headspace gases of a pouch
+73/52 3 6820463 Apparatus and method of testing pressurised containers by non-invasive means
+73/52 3 6829936 Method for leak testing and leak testing apparatus
+73/52 3 6834529 Method for measuring the atmosphere within an enclosure using a self-drilling sensor well
+73/52 3 6840087 Method and apparatus for leak testing closed containers
+73/52 5 4913986 Battery fill-post seal arrangement for hermeticity leakage testing
+73/52 5 4922746 Leak testing
+73/52 5 4926681 Container content tester
+73/52 5 4930342 Container leak detector
+73/52 5 4930344 Instrument for measuring package seals
+73/52 5 4947352 Temperature compensation in differential pressure leak detection
+73/52 5 4952498 Method and apparatus for detecting microorganism activity
+73/52 5 4955226 Method and apparatus for automatically detecting the presence of holes in filled and sealed packed plastic bags
+73/52 5 5029464 Method and apparatus for leak testing a hollow body
+73/52 5 5033287 Method for inspecting a sealing property of a plastic container
+73/52 5 5042291 Method for reducing test cycle time and for improving measuring accuracy at a leak testing process
+73/52 5 5051360 Method for detecting microorganism activity
+73/52 5 5099679 Measurement of oxygen and residual pressure of a package
+73/52 5 5111684 Method and apparatus for leak testing packages
+73/52 5 5115668 Non-invasive pressure measuring device and method
+73/52 5 5123278 Pressure tester and method
+73/52 5 5128106 Lamp with an oxygen detector
+73/52 5 5150605 Package integrity detection method
+73/52 5 5156329 Seal testable container structure
+73/52 5 5170660 Process and apparatus for volume-testing a hollow body
+73/52 5 5195360 Apparatus and methods for testing double packages
+73/52 5 5199297 Thin walled can temperature and pressure monitoring device and method
+73/52 5 5212993 Gas sampling system and method
+73/52 5 5228330 Hermetic IC package moisture tester
+73/52 5 5235847 Arrangement for detection of leakage or weak points in a package moveable continuously relative to the arrangement
+73/52 5 5249454 Instrument for measurement of vacuum in sealed thin wall packets
+73/52 5 5259237 Method and apparatus for testing a filled and closed flexible package for leakage
+73/52 5 5285678 Container seal testing and pressurization
+73/52 5 5287729 Method of and apparatus for a leakage testing
+73/52 5 5309750 Pouch tester
+73/52 5 5317901 Nondestructive test for coated carbon-carbon composite articles
+73/52 5 5333491 Method for reducing test cycle time and for improving measuring accuracy at a leak testing process
+73/52 5 5333492 Process and apparatus for leak-testing a package
+73/52 5 5345814 Method and apparatus for testing vacuum insulation panel quality
+73/52 5 5347845 Appliance shipping container air sampling system
+73/52 5 5351527 Method and apparatus for testing fluid pressure in a sealed vessel
+73/52 5 5353631 Analyzing internal pressure of a sealed container using frequency spectra
+73/52 5 5359895 Process and device for the ultrasonic testing for welds between plastics packaging and cover foils
+73/52 5 5365774 Method of and apparatus for testing the seal of filled containers
+73/52 5 5367900 Can tester
+73/52 5 5369983 Detection medium and method for use in hermetic seal testing
+73/52 5 5372031 Device for vacuum testing of closed systems
+73/52 5 5390533 Pressurizing with and recovering helium
+73/52 5 5406831 Instrument for measurement of vacuum in sealed thin wall packets
+73/52 5 5426593 Gas content measurement
+73/52 5 5432437 Exposure meter for use with indiction heat sealing of containers
+73/52 5 5497654 Method and apparatus for leak testing a container
+73/52 5 5507177 Method and apparatus for testing the tightness of foil bags
+73/52 5 5513516 Method and apparatus for leak testing a container
+73/52 5 H1045 Air bubble leak detection test device
+inficon-gmbh 1 12540874 Sniffer probe having a bypass opening, for a gas leak detector
+inficon-gmbh 1 12603623 Amplifier device for amplifying small currents
+inficon-gmbh 1 12618739 Test leakage device
+inficon-gmbh 1 12687449 Device for leakage detection via mass spectrometry, having a three-stage turbomolecular pump and a booster pump
+inficon-gmbh 1 12687450 Functionally testing a leak detection device for checking the sealing tightness of an inspection object filled with a liquid
+inficon-gmbh 1 12710330 Evaluation of the measurement signal from a vacuum leak detector
+inficon-gmbh 1 12716803 Leak detectors
+inficon-gmbh 1 12730031 Leak detectors
+inficon-gmbh 1 12754095 Gas leak detection device and gas leak detection method for identifying a gas leak in a test object
+inficon-gmbh 1 12754096 Leak detection device
+inficon-gmbh 1 12761103 Film chamber comprising a carrier gas supply, and method for leak testing
+inficon-gmbh 1 12761105 Leak test using a blocking device
+inficon-gmbh 1 12782225 Vacuum leak detection using multiple vacuum connections and a common pump volume
+inficon-gmbh 1 12791415 Test gas applicator
+inficon-gmbh 1 12814475 Vacuum leak detector having a sprayed-against membrane-test leak, and method
+inficon-gmbh 1 20260168881 CARRIER GAS LEAK DETECTION SYSTEM, AND CARRIER GAS LEAK DETECTION METHOD FOR LEAK DETECTION ON A TEST PIECE
+inficon-gmbh 1 20260251522 METHOD FOR MEASURING THE AMBIENT CONCENTRATION OF A LIGHT GAS WITH A MASS-SPECTROMETRIC COUNTERFLOW LEAK DETECTION DEVICE
+inficon-gmbh 1 20260251523 LEAK-DETECTING DEVICE AND LEAK-DETECTING METHOD FOR DETECTING A GAS LEAK IN A TEST OBJECT
+inficon-gmbh 1 20260276468 HYDROGEN LEAK DETECTOR AND METHOD FOR DETECTING HYDROGEN LEAKS
+inficon-gmbh 1 20260298760 CONNECTION DEVICE FOR A TEST LEAK DEVICE
+inficon-gmbh 2 11841300 Fill probe attachment with elongated gas-guiding element
+inficon-gmbh 2 11852562 Sniffing leak detector with switching valve and buffer chamber
+inficon-gmbh 2 11982651 Method for adapting the concentration of a sample gas in a gas mixture to be analysed by a gas chromatograph assembly, and chromatograph assembly therefore
+inficon-gmbh 2 12044664 Method for adapting the concentration of a sample gas in a gas mixture to be analysed by a gas chromatograph assembly, and chromatograph assembly therefore
+inficon-gmbh 2 12315892 Tightness test of a liquid filled test object
+inficon-gmbh 2 12436058 Sniffer probe with shielding
+inficon-gmbh 2 12455207 Method for detecting test gas exiting a test body using an optical sensor
+inficon-gmbh 2 12492960 Vacuum leak detection system, gas control unit and method for gas leak detection
+inficon-gmbh 2 20240019336 GAS LEAK DETECTION DEVICE AND GAS LEAK DETECTION METHOD FOR IDENTIFYING A GAS LEAK IN A TEST OBJECT
+inficon-gmbh 2 20240044737 DEVICE FOR LEAKAGE DETECTION VIA MASS SPECTROMETRY, HAVING A THREE-STAGE TURBOMOLECULAR PUMP AND A BOOSTER PUMP
+inficon-gmbh 2 20240060848 FILM CHAMBER COMPRISING A CARRIER GAS SUPPLY, AND METHOD FOR LEAK TESTING
+inficon-gmbh 2 20240159616 FUNCTIONALLY TESTING A LEAK DETECTION DEVICE FOR CHECKING THE SEALING TIGHTNESS OF AN INSPECTION OBJECT FILLED WITH A LIQUID
+inficon-gmbh 2 20240264030 LEAK DETECTORS
+inficon-gmbh 2 20240361201 LEAK DETECTION DEVICE
+inficon-gmbh 2 20250020534 Vacuum leak detector with multistage vacuum pump and integrated gas-specific gas sensor and method for producing a vacuum leak detector
+inficon-gmbh 2 20250020535 LEAK TEST USING A BLOCKING DEVICE
+inficon-gmbh 2 20250058284 VACUUM LEAK DETECTOR HAVING A SPRAYED-AGAINST MEMBRANE-TEST LEAK, AND METHOD
+inficon-gmbh 2 20250244191 TEST LEAK DEVICE
+inficon-gmbh 2 20260016360 SNIFFING LEAK-DETECTION DEVICE WITH A SEMICONDUCTOR GAS SENSOR AND METHOD FOR SNIFFING LEAK DETECTION
+inficon-gmbh 2 RE50099 Device and method for distinguishing a test gas escaping from a leak from an interfering gas
+inficon-gmbh 3 10732067 Detecting test gas fluctuations during sniffer leak searching
+inficon-gmbh 3 10837857 Gas leak search using a test gas spray device
+inficon-gmbh 3 10844877 Evacuation of a film chamber
+inficon-gmbh 3 10845266 Quick leak detection on dimensionally stable/slack packaging without the addition of test gas
+inficon-gmbh 3 10852212 Leak detection on a flexible test piece in a film chamber
+inficon-gmbh 3 10900862 Gross leak measurement in an incompressible test item in a film chamber
+inficon-gmbh 3 10935453 Leak detection with oxygen
+inficon-gmbh 3 11009030 Mass-spectrometric leak detector with turbomolecular pump and booster pump on a common shaft
+inficon-gmbh 3 11022515 Sniffer leak detector with distance-dependent control of the carrier gas flow
+inficon-gmbh 3 11143571 Film chamber having double film
+inficon-gmbh 3 11199467 Device and method for distinguishing a test gas escaping from a leak from interfering gas
+inficon-gmbh 3 11199468 Leak-tightness test with carrier gas in foil chamber
+inficon-gmbh 3 11262296 Connecting device for connecting a gas sensor
+inficon-gmbh 3 11320337 Method for leak testing with a foil chamber with vented measurement volume
+inficon-gmbh 3 11441969 Method for determining the relative position of a gas leak
+inficon-gmbh 3 11630024 Method for leak testing using a film chamber with ventilated measuring volume
+inficon-gmbh 3 11754525 Gas detector with an ionizing device
+inficon-gmbh 3 20230204552 METHOD FOR THE TEMPERATURE-DEPENDENT DETECTION OF GAS USING A GAS-SELECTIVE MEMBRANE
+inficon-gmbh 3 D907650 Display screen or a portion thereof with graphical user interface
+inficon-gmbh 3 D907651 Display screen or a portion thereof with graphical user interface
+inficon-gmbh 4 10082436 Method for processing a measurement signal from a pressure measurement cell, and a measurement cell arrangement
+inficon-gmbh 4 10101237 Test leak device having integrated pressure sensor
+inficon-gmbh 4 10107703 Method and process for determining gas content using transient pressure analysis
+inficon-gmbh 4 10119883 Evacuable flexible leakage test chamber
+inficon-gmbh 4 10190932 Method for preventing gases and fluids to penetrate a surface of an object
+inficon-gmbh 4 10247637 Differential pressure measurement with film chamber
+inficon-gmbh 4 10302525 Test device for carrying out load test on a flexible elongated test object
+inficon-gmbh 4 10309859 Carpet probe for leak detection
+inficon-gmbh 4 10309862 Film chamber with measuring volume for gross leak detection
+inficon-gmbh 4 10309943 Infrared gas detector with secondary sensor
+inficon-gmbh 4 10338050 Method and device for discrimination between natural gas and swamp gas
+inficon-gmbh 4 10352815 Leakage testing device for attachment to a flexible wall of an item to be tested
+inficon-gmbh 4 10352848 Gas detection using gas modulation
+inficon-gmbh 4 10365024 Removal device for a fluid
+inficon-gmbh 4 10401251 Film chamber with retaining profile
+inficon-gmbh 4 10436708 Method for quantifying the amount of optically interfering gas impurities
+inficon-gmbh 4 10488290 Sensor unit including a measuring cell, a housing and at least one access channel
+inficon-gmbh 4 10514317 Gas density increase measurement in a film chamber
+inficon-gmbh 4 10670489 Device and method for calibrating a film chamber for leak detection
+inficon-gmbh 4 20180328809 Pressure Measurement at a Test Gas Inlet
+the-boeing-company 110 12138719 End effector and methods of use
+the-boeing-company 110 12138864 Forming apparatus, methods, and systems
+the-boeing-company 110 12138867 System and method for a heating operation process control
+the-boeing-company 110 12138868 Drape forming apparatus and device, and method of forming a composite structure
+the-boeing-company 110 12139264 Hybrid electric hydrogen fuel cell engine
+the-boeing-company 110 12139271 Fuel receptacle and boom tip position and pose estimation for aerial refueling
+the-boeing-company 110 12140458 Monitoring apparatus and method
+the-boeing-company 110 12140535 System, apparatus and method for rapid evaluation of light transmission through opaque coatings and films
+the-boeing-company 110 12141857 System for an aircraft modification user interface marketplace
+the-boeing-company 110 12142152 Systems and methods for tail-specific parameter computation
+the-boeing-company 110 12142706 Solar panel and method for producing the solar panel
+the-boeing-company 110 20240369458 REFERENCE STANDARDS COMPRISING KNOWN DEFECTS AND METHODS FOR MANUFACTURING SUCH REFERENCE STANDARDS
+the-boeing-company 110 20240373668 MULTIFUNCTIONAL COMPOSITE PANELS AND METHODS FOR THE SAME
+the-boeing-company 110 20240375361 TOOLING SETS, SYSTEMS AND METHODS FOR STAMP FORMING A WORKPIECE
+the-boeing-company 110 20240375771 COMPLIANT HELICOPTER ROTOR PITCH LINK
+the-boeing-company 110 20240375776 AIRCRAFT MONUMENT AND A SEAT ASSEMBLY
+the-boeing-company 110 20240376939 COVERING SYSTEM AND METHOD FOR A PITCH LINK OF A HELICOPTER
+the-boeing-company 110 20240377658 DIMMABLE WINDOW SYSTEMS AND METHODS
+the-boeing-company 110 20240378326 METHODS FOR ANALYSIS OF FASTENED STRUCTURES AND SYSTEMS ASSOCIATED THEREWITH
+the-boeing-company 110 20240379889 GROUP-IV SOLAR CELL STRUCTURE USING GROUP-IV HETEROSTRUCTURES
+the-boeing-company 155 11872776 Methods for recovering expanded polymer tooling
+the-boeing-company 155 11872780 Methods and tool for cutting an uncured composite material
+the-boeing-company 155 11873072 Pressure bulkhead assembly methods and systems
+the-boeing-company 155 11873079 Levered landing gear with inner shock strut
+the-boeing-company 155 11873092 Trim actuators for horizontal stabilizers and methods of controlling horizontal stabilizers
+the-boeing-company 155 11873094 Hinge mechanisms for coupling flight control members to aircraft components and associated methods
+the-boeing-company 155 11873669 Single release latching system with multiple independently latching latch assemblies
+the-boeing-company 155 11873852 Adjustable latch systems and methods
+the-boeing-company 155 11874761 Apparatus and method to assign threads to a plurality of processor cores for virtualization of a hardware configuration
+the-boeing-company 155 11875914 Conductive compositions of conductive polymer and metal coated fiber
+the-boeing-company 155 11876388 Beamed power system and method
+the-boeing-company 155 11876790 Authenticating computing devices based on a dynamic port punching sequence
+the-boeing-company 155 20240017101 FIRE SEALS FOR HIGH TEMPERATURE AND EXTREME ENVIRONMENTS
+the-boeing-company 155 20240017830 GALLEY CART SECURING SYSTEMS AND METHODS
+the-boeing-company 155 20240017839 AIRCRAFT FLUID ICE PROTECTION SYSTEM
+the-boeing-company 155 20240017850 METHOD FOR PRODUCING A PERFORATED NACELLE INLET ASSEMBLY
+the-boeing-company 155 20240018682 METHOD FOR PRODUCING A STRUCTURAL MATERIAL STACK
+the-boeing-company 155 20240018708 FIRE SEALS WITH SELF-HEALING PROPERTIES
+the-boeing-company 155 20240018881 NACELLE INLET ASSEMBLY THAT PROMOTES LAMINAR FLOW
+the-boeing-company 155 20240018883 NACELLE INLET ASSEMBLY WITH COMPOSITE LIPSKIN
+the-boeing-company 190 11643224 Assembly line fabrication and assembly of aircraft wings
+the-boeing-company 190 11643848 Aircraft panel system, aircraft, and method of operating the aircraft panel system
+the-boeing-company 190 11643973 Electrically geared turbofan
+the-boeing-company 190 11648709 Segmented die for forming finished parts
+the-boeing-company 190 11648729 Additive manufacturing powder particle, method for treating the additive manufacturing powder particle, and method for additive manufacturing
+the-boeing-company 190 11648741 Methods of embedding an elongate susceptor within a thermoplastic body
+the-boeing-company 190 11649033 Compression chord for a fuselage
+the-boeing-company 190 11649037 Low latency pitch adjustable rotors
+the-boeing-company 190 11649067 Object monitoring system for aircraft
+the-boeing-company 190 11649362 Conductive polymer coating composition and method of making the same
+the-boeing-company 190 11649845 Mechanical fastener system for electromagnetic effect (EME) protection
+the-boeing-company 190 11651001 Unifying terms of interest from a dataset of electronic documents
+the-boeing-company 190 11651024 Automated part-information gathering and tracking
+the-boeing-company 190 11651261 Hyperdimensional simultaneous belief fusion using tensors
+the-boeing-company 190 11651554 Systems and methods for synthetic image generation
+the-boeing-company 190 11651697 Systems, methods, and apparatus to improve aircraft traffic control
+the-boeing-company 190 20230145345 SEAT ASSEMBLY HAVING INTEGRATED LIGHTING SYSTEM
+the-boeing-company 190 20230145866 SYSTEMS AND METHODS FOR DISINFECTING HANDS
+the-boeing-company 190 20230150692 SYSTEM AND METHOD FOR ASSEMBLING AN AFT FUSELAGE SECTION OF AN AIRCRAFT
+the-boeing-company 190 D985426 Aerial vehicle
+the-boeing-company 39 12583588 Adaptable toilet systems and methods
+the-boeing-company 39 12583617 Systems and methods for providing alerts regarding engagement of an emergency exit door of an aircraft
+the-boeing-company 39 12583621 Debris barrier for aircraft window assembly and method
+the-boeing-company 39 12584765 Monitoring for unstable approach of aircraft using specific energy
+the-boeing-company 39 12585843 Aircraft wire routing to account for electromagnetic disturbances
+the-boeing-company 39 12586473 System and method to build a flyable holding pattern entry trajectory when the available space is limited
+the-boeing-company 39 12586477 Flight planning based on societal impact considerations
+the-boeing-company 39 12589874 Passenger service unit passenger assist apparatus
+the-boeing-company 39 12589884 Aircraft control system failure event search
+the-boeing-company 39 12590876 Force control improvement through combined stroke feedforward and stroke feedback compensation
+the-boeing-company 39 12591637 Token-based data authority management
+the-boeing-company 39 12591719 Computer simulation environment with output models and input models
+the-boeing-company 39 12592157 Airspace management systems and methods
+the-boeing-company 39 20260078496 METHODS FOR MANUFACTURING COLD SPRAYED POWDER METALLURGY PREFORM
+the-boeing-company 39 20260078790 BLIND FASTENERS AND ASSOCIATED SYSTEMS AND METHODS FOR INSTALLING BLIND FASTENERS
+the-boeing-company 39 20260078823 MOLDED SEAL BOOTS, SEALED STRUCTURES, AND METHODS FOR SEALING
+the-boeing-company 39 20260078841 CHECK VALVE HAVING A STATE INDICATION SYSTEM
+the-boeing-company 39 20260078994 GAUGE FOR INSPECTING AN APERTURE OF A WORKPIECE AND A METHOD
+the-boeing-company 39 20260079056 SYSTEM AND METHOD FOR CORRELATING FORCES EXERTED BY DIFFERENT TOOLS
+the-boeing-company 39 D1120977 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 50 12508707 Control devices for end effectors with multi-axis roller wheels, systems including the same, and related methods
+the-boeing-company 50 12509211 Deflector shield and support member device for an aircraft
+the-boeing-company 50 12509213 Auxiliary flap assembly
+the-boeing-company 50 12509229 Galley water pre-warmer for galley inserts using aircraft potable water and method
+the-boeing-company 50 12509232 Aircraft evacuation slides
+the-boeing-company 50 12509247 Indexing for airframes undergoing pulsed-line assembly
+the-boeing-company 50 12509403 Insulating ceramic panels and methods of forming insulating ceramic panels
+the-boeing-company 50 12509589 Corrosion resistant adhesive sol-gel
+the-boeing-company 50 12510350 Surface sensing systems and methods for imaging a scanned surface of a sample via sum-frequency vibrational spectroscopy
+the-boeing-company 50 12511772 System and method for measuring a bulb diameter of an installed one-sided fastener in a structure
+the-boeing-company 50 20260000255 DEBRIS COLLECTION ASSEMBLY
+the-boeing-company 50 20260000800 ULTRAVIOLET LIGHT CLEANING SYSTEMS AND METHODS OF USE
+the-boeing-company 50 20260001203 FASTENER REMOVAL TOOLS AND METHODS
+the-boeing-company 50 20260001258 SYSTEM AND METHOD FOR FORMING A PANEL FOR AN INTERNAL CABIN OF A VEHICLE
+the-boeing-company 50 20260001634 EXTERNAL PRESSURE VESSELS, SUBMERSIBLE VEHICLES COMPRISING EXTERNAL PRESSURE VESSELS, AND METHODS FOR MANUFACTURING EXTERNAL PRESSURE VESSELS
+the-boeing-company 50 20260002561 Floating Seal Washers, Fastener Assemblies and Methods for Protection from Electromagnetic Effects
+the-boeing-company 50 20260002894 RADIOGRAPHIC INSPECTION OF MECHANICAL FASTENERS
+the-boeing-company 50 20260004668 AIRCRAFT TAIL STRIKE DETECTION AND PREVENTION SYSTEM AND METHOD
+the-boeing-company 50 20260005505 ELECTRICAL STRIKE DISSIPATION
+the-boeing-company 50 20260005641 AEROSPACE PANEL ASSEMBLIES FOR MODULAR SOLAR ARRAYS AND METHODS
+the-boeing-company 60 12447075 Container for transport of a mobility device
+the-boeing-company 60 12447419 Methods and systems for thermal fluid conditioning and delivery
+the-boeing-company 60 12447694 Methods and systems for inspecting bonded structures
+the-boeing-company 60 12448109 Auxiliary flap assembly for aircraft
+the-boeing-company 60 12448114 Autopilot-based aircraft recovery system
+the-boeing-company 60 12448124 Aerial vehicles, cooperative flying systems, and methods of operating the same
+the-boeing-company 60 12448141 Systems and methods for aircraft thrust rating model processing
+the-boeing-company 60 12448151 Method for producing a perforated nacelle inlet assembly
+the-boeing-company 60 12448526 Conjugated polymer compositions, articles thereof, and methods thereof
+the-boeing-company 60 12448698 Method for producing a structural material stack
+the-boeing-company 60 12448824 Panel assembly for a vehicle
+the-boeing-company 60 12449810 Autonomous maneuver generation to mate connectors
+the-boeing-company 60 12450403 Method and tool for modeling changes in solid materials caused by galvanic or chemical interactions
+the-boeing-company 60 12450451 Parser for part identifiers
+the-boeing-company 60 12450885 Methods and systems for inspecting components
+the-boeing-company 60 12450910 Method and system for process monitoring
+the-boeing-company 60 12451672 Three-dimensional graphene network electrode for a high-power switch circuit
+the-boeing-company 60 12452165 Asynchronous data transmission over avionics communication network
+the-boeing-company 60 D1099122 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 60 D1099123 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 80 12318494 Methods and systems for UV-based aircraft decontamination
+the-boeing-company 80 12318926 Pick-and-place system and method for transferring and installing a contoured composite structure
+the-boeing-company 80 12319015 Zonal lamination for composite parts in a moving line
+the-boeing-company 80 12319027 Methods of using stiffening elements that comprise one or more integral current flowpaths
+the-boeing-company 80 12319398 Fabrication of multi-segment spars
+the-boeing-company 80 12319412 Lateral sleep systems for aircraft
+the-boeing-company 80 12319443 Stacked satellite assemblies and related methods
+the-boeing-company 80 12320645 Vehicle position verification
+the-boeing-company 80 12320668 Airport map validation systems and methods
+the-boeing-company 80 12321149 Method for computer analysis of as-programmed surface quality of composite structure
+the-boeing-company 80 12322225 Aircraft maintenance of line replaceable units
+the-boeing-company 80 12323778 Violation detection for unmanned aerial vehicles
+the-boeing-company 80 20250170616 SYSTEMS AND METHODS FOR CLEANING CERAMIC MATRIX FROM A COMPACTION ROLLER
+the-boeing-company 80 20250170751 CERAMIC MATRIX COMPOSITE STRUCTURES AND METHODS FOR MANUFACTURE THEREOF
+the-boeing-company 80 20250170757 METHODS AND ENVIRONMENTS FOR DEVELOPING PATH PLANS FOR ROLLOUT COMPACTION OF COMPOSITE PLIES DURING COMPOSITE MANUFACTURING
+the-boeing-company 80 20250170758 CERAMIC MATRIX COMPOSITE STRUCTURES AND METHODS FOR MANUFACTURE THEREOF
+the-boeing-company 80 20250170786 CERAMIC COMPOSITE MANUFACTURING SYSTEMS AND METHODS
+the-boeing-company 80 20250170787 METHODS FOR OPERATION OF LAYUP CELL DURING COMPOSITE MANUFACTURING AND ASSOCIATED LAYUP CELLS
+the-boeing-company 80 20250171133 AIRCRAFT LANDING GEAR WITH COMPRESSION DRAG BRACE
+the-boeing-company 80 20250174131 SYSTEMS AND METHODS FOR PROVIDING NOTIFICATIONS TO PILOTS OF AIRCRAFT

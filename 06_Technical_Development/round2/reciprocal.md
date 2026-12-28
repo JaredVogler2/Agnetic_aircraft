@@ -1,0 +1,9 @@
+# R2-001 · Five-land leak artifact with a shared drive and readout
+
+**Reject as an opening certificate.** Two investigations converged on the same spatial filter. The [barrier challenge](barrier-challenge.md) proposed preserving the second moment of clamp load. The [countersink review](foot-art.md) sought to remove quadratic curvature. Their ideal weights coincide up to scale. The connection suggested that a mechanical force splitter might read out the same error it was designed to suppress.
+
+In an off-aircraft bench coupon, preload two branches between one shoe and five parallel guided pads. Transfer a controlled increment of load between branches while keeping both in compression. One splits equally to the inner pair. A 3 to 1 rocker on the other sends three quarters to the central boss over the slit and one eighth to each outer support. Place a differential displacement scale between the equalizer inputs. Keep the fluid path unchanged, and monitor conductance before, during and after transfer. The scalar readout is insensitive to ideal cubic and lower displacement fields, so a tempting claim would be detection of local closure without a separate displacement gauge.
+
+**That inference fails.** [R2X-0003](reciprocity-review.md) constructs two passive coupons with identical readings and opposite central motion. Conductance is an aggregate over width. A partially closed slit can deliver the same flow. Added smoothness assumptions that exclude these examples would require independent evidence. Record input compliance only. No device claim recommended.
+
+**Reopen only** if independently imaged slit motion shows that directional loading reduces nuisance seal distortion relative to a central relief pin and a porous platen, on a blinded compliant coupon. Require direct local gap measurements, matched pressure and background checks with the channel blocked. Abandon if ordinary unclamping suffices. AI-generated hypothesis and decision, 2026-12-28.
