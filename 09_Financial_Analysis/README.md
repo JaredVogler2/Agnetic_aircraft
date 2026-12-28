@@ -1,5 +1,7 @@
 # Scenario economics and independent screens
 
+[Third-round investment screen](../00_Executive_Summary/round3.md) · [Gauge ownership review](../06_Technical_Development/round3/patentability.md)
+
 Read the [787 handoff cost comparison](../06_Technical_Development/round2/business.md) before considering tooling.
 
 No observed savings. Net annual USD = uses × (hours avoided × loaded hourly rate − consumables − expected rework cost per use) − fixed support. Recover study cost only if net positive. At 1000 uses, 0.5 h, $80/h, $15 variable and $10k support, net is $15k. Halving time saved produces a $5k annual loss. Add qualification and deployment separately. Do not add labor and delay without demonstrating independence. Study envelopes are assumptions for bench planning.

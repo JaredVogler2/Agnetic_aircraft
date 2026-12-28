@@ -1,6 +1,8 @@
 # Airframe research library
 
-**Start with [the second-round 787 decisions](00_Executive_Summary/round2.md).** The initial three-pad priority was overturned. Try the [drawing checker](06_Technical_Development/round2/coverage.md), [sequential locator study](06_Technical_Development/round2/memory.md) or [stationary gauge](06_Technical_Development/round2/foot.md). The [standalone dashboard](dashboard/Airframe.html) includes interactive examples of the overlap and tooling checks. All findings are pre-experimental.
+**Latest results · [Third-round 787 review](00_Executive_Summary/round3.md).** The [locator gauge patent screen](06_Technical_Development/round3/patentability.md) found substantial prior art. Test the [opposed gauge](06_Technical_Development/round3/opposed.md) and [eight-site window study](06_Technical_Development/round3/sparse.md) in the [offline dashboard](dashboard/Airframe.html). Other leads include cargo liner tape presence, valve fatigue testing and material custody.
+
+**[Second-round 787 decisions](00_Executive_Summary/round2.md).** The initial three-pad priority was overturned. Try the [drawing checker](06_Technical_Development/round2/coverage.md), [sequential locator study](06_Technical_Development/round2/memory.md) or [stationary gauge](06_Technical_Development/round2/foot.md). The [standalone dashboard](dashboard/Airframe.html) includes interactive examples of the overlap, tooling and specimen checks. All findings are pre-experimental.
 
 **Public research record • pre-experimental • no release authority.** The owner explicitly authorized publication of this campaign despite the patent disclosure risk. Treat all published material as public. Future unpublished inventions remain subject to the confidentiality instructions in Goal.md.
 

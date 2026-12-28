@@ -1,15 +1,15 @@
-"""Add second-round reports without renumbering the original screen."""
+"""Add campaign reports without renumbering the original screen."""
 from hashlib import sha256
-from pathlib import Path
 import re
 
 
-def compile_round(root, entries, records, add):
-    folder = root / '06_Technical_Development' / 'round2'
+def add_studies(root, entries, records, add, number, prefix, earlier):
+    edition = 'round'+str(number)
+    folder = root / '06_Technical_Development' / edition
     known = {r['url']: k for k,r in records.items() if 'url' in r}
-    files = {file+'.md':'LAB-'+tag for tag,file,*_ in entries}
+    files = {file+'.md':prefix+'-'+tag for tag,file,*_ in entries}
     if set(files) != {x.name for x in folder.glob('*.md')}:
-        raise ValueError('Register every report in data/round2.psv')
+        raise ValueError(f'Register every report in data/{edition}.psv')
     for tag, name, status, targets, action in entries:
         file = name+'.md'
         raw = (folder/file).read_text()
@@ -21,6 +21,9 @@ def compile_round(root, entries, records, add):
                 if url in files:
                     local[url]='#'+files[url]
                     links.append(files[url])
+                elif url in earlier:
+                    local[url]='#'+earlier[url]
+                    links.append(earlier[url])
                 elif url.startswith('../../dashboard/index.html#'):
                     local[url]='#'+url.split('#')[-1]
                 else:
@@ -30,11 +33,28 @@ def compile_round(root, entries, records, add):
             if url not in known:
                 match = re.fullmatch(r'https://patents.justia.com/patent/((?:RE)?\d+)',url)
                 identifier = 'PAT-US'+match[1] if match else 'CIT-'+sha256(url.encode()).hexdigest()[:12]
-                add(identifier,label,'Round two · see the linked report for examined passages, comparison and limits.\n\n'+url,status='Investigating',url=url)
+                add(identifier,label,('Round two' if number==2 else 'Round three')+' · see the linked report for examined passages, comparison and limits.\n\n'+url,status='Investigating',url=url)
                 known[url]=identifier
             links.append(known[url])
         add(files[file],title,raw,links,status,local=local,action=action,source=file)
+    return {'../'+edition+'/'+file: tag for file,tag in files.items()}
+
+
+def compile_round(root, entries, third, records, add):
+    earlier=add_studies(root,entries,records,add,2,'LAB',{})
+    add_studies(root,third,records,add,3,'R3',earlier)
+    add('QUE-NX3','Test eight loose specimens against both controls',
+        'First bound noise across pressings and choose a response without ceiling effects. Compare four, eight and sixteen at equal budget and equal cycles.',
+        ['R3-NX3','R3-NM3','DEC-0013'],'Queued',priority=99)
+    add('QUE-G3','Look for independent evidence of marker slip',
+        'Require one measured sequential task before building. Compare recorded free readings with coupled readings. Test both common errors and direction-specific faults.',
+        ['R3-IP3','R3-G3','R3-GR3'],'Queued',priority=85)
+    add('REJ-G3','Force-coupled agreement','An engaged linkage can turn a veto into apparent agreement. Reopen only with measured isolation.',
+        ['R3-G3','R3-GR3','DEC-0012'],'Rejected')
+    records['LAB-C4']['update']='R3-IP3'
+    records['LAB-C4']['links'].append('R3-IP3')
     records['BRF-0787']['local']={'round2.md':'https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/00_Executive_Summary/round2.md'}
+    records['BRF-0787']['local']['round3.md']='https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/00_Executive_Summary/round3.md'
     for decision, targets in [('DEC-0008',['LAB-T2','LAB-A2']),('DEC-0009',['LAB-M4','LAB-C2']),('DEC-0010',['LAB-C4','LAB-CB2'])]:
         records[decision]['links'].extend(targets)
     add('QUE-C2','Challenge the drawing handoff on synthetic revisions',

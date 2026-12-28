@@ -1,5 +1,7 @@
 # What is worth trying?
 
+**New evidence.** See [round three](round3.md) for the mechanical memory gauge decision and the window, cargo liner, compressor valve and titanium studies. Earlier recommendations below are historical.
+
 **Historical first screen.** The [second-round comparison](round2.md) supersedes the three-pad and mesh priorities. Current leads are drawing coverage and a cross-program gauge study.
 
 [Dreamliner program assessment](787.md) • [All records](../MASTER_INDEX.md) • [Research queue](../16_Research_Queue/index.md)

@@ -1,5 +1,7 @@
 # Second round · 787 manufacturing investigations
 
+**Follow-up.** The [third campaign](round3.md) revisits the gauge with a claim comparison, a force-coupling counterexample and four new 787 problems.
+
 **First decision.** Test a drawing change that leaves the nominal tape length unchanged but replaces one positioning reference with two. The check is inexpensive to run, ties to a documented 787 issue and may eliminate the need for bespoke hardware. **First mechanical experiment.** If a real seating problem is established, compare one unpowered contact sector against a cleaned and reseated gauge and an independent commercial comparator. No claim is ready for filing.
 
 **Narrowest new mechanism.** A [release interlock](../06_Technical_Development/round2/memory.md) would retain one edge position and keep the display closed if that position moves outside a separate reference window before the next measurement. It can catch delayed slip in the ideal model. Moving both references together defeats it. Compare against a marked scale and paired log using the [blank test sheet](../07_Experiments_and_Simulations/C4-observer.csv) and [separate setup key](../07_Experiments_and_Simulations/C4-settings.csv). No results have been collected.

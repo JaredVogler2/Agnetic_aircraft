@@ -1,5 +1,7 @@
 # Functional drawings · conceptual only
 
+Third campaign · [Opposed gauge schematic](G3-opposed.svg) · [Load sensitivity](../06_Technical_Development/round3/opposed.md)
+
 Second campaign · [Stationary gauge schematic](M4-sector.svg) · [Mechanical study](../06_Technical_Development/round2/foot.md)
 
 Read the first campaign diagrams left to right. Branches show coupled observations or controls, never approved process sequences.

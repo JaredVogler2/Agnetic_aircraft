@@ -40,6 +40,14 @@ Deadheading can maintain suction with no chip transport. Require mass balance.
 
 [INV-0013](../dashboard/index.html#INV-0013)
 
+## REJ-G3 · Force-coupled agreement
+
+Rejected
+
+An engaged linkage can turn a veto into apparent agreement. Reopen only with measured isolation.
+
+[R3-G3](../dashboard/index.html#R3-G3) · [R3-GR3](../dashboard/index.html#R3-GR3) · [DEC-0012](../dashboard/index.html#DEC-0012)
+
 ## REJ-A2 · Do we need the three-pad fixture?
 
 Rejected

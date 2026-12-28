@@ -1,5 +1,11 @@
 # Next investigations
 
+## Third campaign priorities
+
+1. Compare four, eight and sixteen loose specimens under matched budget and matched press cycles. Use [NX3](06_Technical_Development/round3/sparse.md). Obtain the repeatability estimate before custom tooling.
+2. Test a location checklist against opposed lighting on mock tape. Include a decoy. Confirm a serialized one-piece flow cannot meet requirements before reconsidering the alloy fixture. Hold the valve fixture pending passive comparison.
+3. Require an observed measurement need before trying independent gauges. A force-coupled agreement design failed. Review [IP3](06_Technical_Development/round3/patentability.md) before relying on any intellectual property position.
+
 ## Current order after round two
 
 1. Validate the 787-inspired drawing checker against the revised checklist plus a second, independently authored locator table. Test shared, reversed and independent shifts. Record releases and pair each seating event. Study the [break-even assumptions](06_Technical_Development/round2/business.md) before building a dedicated gauge. Stop on silent coverage failures.

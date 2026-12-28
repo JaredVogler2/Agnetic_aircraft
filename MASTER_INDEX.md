@@ -3,29 +3,53 @@
 [Dashboard](dashboard/index.html) · [787 focus](00_Executive_Summary/787.md) · [Rankings](09_Financial_Analysis/README.md)
 
 - [BRF-0787](dashboard/index.html#BRF-0787) 787 Dreamliner • program assessment
+- [CIT-00485ad8af46](dashboard/index.html#CIT-00485ad8af46) FAA AD 2026-20-01, 91 FR 61116, effective November 2, 2026
 - [CIT-041272cfee04](dashboard/index.html#CIT-041272cfee04) 14 CFR §21.137(a)–(f)
 - [CIT-04469fcc3ea8](dashboard/index.html#CIT-04469fcc3ea8) Robeson et al., 1998
+- [CIT-0947f1ea794e](dashboard/index.html#CIT-0947f1ea794e) US11951581B2
+- [CIT-0d3079f01a1d](dashboard/index.html#CIT-0d3079f01a1d) 2021 compressor reed study
+- [CIT-0ec5d68f7f40](dashboard/index.html#CIT-0ec5d68f7f40) USPTO's revised guidance, November 28, 2025
 - [CIT-106848443c12](dashboard/index.html#CIT-106848443c12) Fig 2
 - [CIT-1078ae2a2f7e](dashboard/index.html#CIT-1078ae2a2f7e) Hou et al., 2024
 - [CIT-12673fcdaa5e](dashboard/index.html#CIT-12673fcdaa5e) EP1236444A1, claim 1 and Fig. 1 on sheet p. 7
+- [CIT-171e89767022](dashboard/index.html#CIT-171e89767022) MPEP 2143
 - [CIT-1b28ea383ffe](dashboard/index.html#CIT-1b28ea383ffe) Path length study
+- [CIT-1e49aa90549c](dashboard/index.html#CIT-1e49aa90549c) NASA's thermal inspection study
+- [CIT-1f3d7b7e9c10](dashboard/index.html#CIT-1f3d7b7e9c10) US4317424, USPTO PDF
 - [CIT-23828a256446](dashboard/index.html#CIT-23828a256446) PPG PRC Seal Caps
+- [CIT-24d147b36ff8](dashboard/index.html#CIT-24d147b36ff8) blocking
 - [CIT-26ea22c27e63](dashboard/index.html#CIT-26ea22c27e63) NIST STEP File Analyzer
+- [CIT-297d56217911](dashboard/index.html#CIT-297d56217911) trend-free factorial experiments
 - [CIT-2cae532d6b94](dashboard/index.html#CIT-2cae532d6b94) ASTM D7264/D7264M-21 §1.1
+- [CIT-2d2dc7543ec1](dashboard/index.html#CIT-2d2dc7543ec1) NASA's pre-bond study
 - [CIT-2e0cb8dfbb13](dashboard/index.html#CIT-2e0cb8dfbb13) FAA's 787-8 special conditions, p. 71347
 - [CIT-3ecfa9048f86](dashboard/index.html#CIT-3ecfa9048f86) Cleaveland CT360
+- [CIT-44b3fe94e9d5](dashboard/index.html#CIT-44b3fe94e9d5) FAA-2026-8784, August 20, 2026 NPRM
 - [CIT-45a50799e600](dashboard/index.html#CIT-45a50799e600) FAA and Boeing 787-8 Critical Systems Review, March 2014
+- [CIT-45b468dc462f](dashboard/index.html#CIT-45b468dc462f) 324/207.16
+- [CIT-4901bdeb6396](dashboard/index.html#CIT-4901bdeb6396) row-column design abstract
+- [CIT-4cc544e54c8a](dashboard/index.html#CIT-4cc544e54c8a) independent review
+- [CIT-4dd1c8897b81](dashboard/index.html#CIT-4dd1c8897b81) Sentric trapped-key exchange
+- [CIT-5260f782a5b8](dashboard/index.html#CIT-5260f782a5b8) common-centroid circuit layouts
+- [CIT-534a006403fd](dashboard/index.html#CIT-534a006403fd) 33/831
+- [CIT-55b2cb98c596](dashboard/index.html#CIT-55b2cb98c596) FAA AD 2025-11-05, June 3, 2025
 - [CIT-575a489fdccb](dashboard/index.html#CIT-575a489fdccb) EP2434264A1
+- [CIT-5c2e1db55b91](dashboard/index.html#CIT-5c2e1db55b91) NTRS 20070018857
 - [CIT-5f138bbd916f](dashboard/index.html#CIT-5f138bbd916f) An additional side-exposure study
+- [CIT-5f739ecc36ea](dashboard/index.html#CIT-5f739ecc36ea) US9272792, USPTO PDF
 - [CIT-5fb25ca9126e](dashboard/index.html#CIT-5fb25ca9126e) technical sheet
 - [CIT-614e5c5021e6](dashboard/index.html#CIT-614e5c5021e6) Fig 1
 - [CIT-61ed0b8d66dc](dashboard/index.html#CIT-61ed0b8d66dc) Jonsson et al., 2010
 - [CIT-66935f8d0e7b](dashboard/index.html#CIT-66935f8d0e7b) Li et al., 2013
 - [CIT-6c0816e8c394](dashboard/index.html#CIT-6c0816e8c394) NASA NTRS 20170007409
 - [CIT-6cf315e5e4ce](dashboard/index.html#CIT-6cf315e5e4ce) official drawing and text
+- [CIT-6d2c27ec0599](dashboard/index.html#CIT-6d2c27ec0599) 33/706
 - [CIT-6e0f8906fa5b](dashboard/index.html#CIT-6e0f8906fa5b) Independent EPDM seal modeling
+- [CIT-7408bb887c4f](dashboard/index.html#CIT-7408bb887c4f) 35 USC 102(a) and (b)
+- [CIT-7b8701f75559](dashboard/index.html#CIT-7b8701f75559) FAA AC 25.775-1, §§5–6
 - [CIT-7c6adc40628b](dashboard/index.html#CIT-7c6adc40628b) Fan et al., 2021
 - [CIT-8246c37ca71f](dashboard/index.html#CIT-8246c37ca71f) USPTO sheet 1
+- [CIT-8416ddf263a0](dashboard/index.html#CIT-8416ddf263a0) layout symmetries
 - [CIT-865083c83bab](dashboard/index.html#CIT-865083c83bab) US4322887, Fig. 3, sheet 2
 - [CIT-8cbf83dad20b](dashboard/index.html#CIT-8cbf83dad20b) Open CASCADE OCAF, topological naming
 - [CIT-8db27e0b85b9](dashboard/index.html#CIT-8db27e0b85b9) FAA AD 2020-17-13
@@ -38,22 +62,37 @@
 - [CIT-a26dd0967c26](dashboard/index.html#CIT-a26dd0967c26) Scanning multi-probe straightness measurement, 2005
 - [CIT-a36ece3acdfe](dashboard/index.html#CIT-a36ece3acdfe) ASTM D4694-09(2020)
 - [CIT-a7a032fadc16](dashboard/index.html#CIT-a7a032fadc16) NASA 20110023745
+- [CIT-a7c68b98031f](dashboard/index.html#CIT-a7c68b98031f) 33/783
 - [CIT-b115524899d0](dashboard/index.html#CIT-b115524899d0) EP0541518B1
 - [CIT-b4b6a45cef34](dashboard/index.html#CIT-b4b6a45cef34) FAA AD 2018-11-13
+- [CIT-b61b32a8b8fe](dashboard/index.html#CIT-b61b32a8b8fe) MPEP 2131
 - [CIT-b8affff92c91](dashboard/index.html#CIT-b8affff92c91) De Mello et al., 2022 preprint
 - [CIT-bb9c1d3603ba](dashboard/index.html#CIT-bb9c1d3603ba) Richardson extrapolation
 - [CIT-c5150bc8edb1](dashboard/index.html#CIT-c5150bc8edb1) Bradtmueller et al., 1998
+- [CIT-c787255da850](dashboard/index.html#CIT-c787255da850) parallel adhesion measurements
 - [CIT-c844d1b1fa94](dashboard/index.html#CIT-c844d1b1fa94) A 2022 study
+- [CIT-c872c12861d4](dashboard/index.html#CIT-c872c12861d4) EPC Article 54
+- [CIT-d283460bb097](dashboard/index.html#CIT-d283460bb097) 35 USC 103
 - [CIT-d3a49167fd18](dashboard/index.html#CIT-d3a49167fd18) Finite differences
+- [CIT-d50ccda5ac7e](dashboard/index.html#CIT-d50ccda5ac7e) 33/542
+- [CIT-d53dfedca1bc](dashboard/index.html#CIT-d53dfedca1bc) Article 55
+- [CIT-db45a51a2a26](dashboard/index.html#CIT-db45a51a2a26) NIST factorial designs
+- [CIT-dbebbe7b1a85](dashboard/index.html#CIT-dbebbe7b1a85) 439/350
 - [CIT-de9afa7d8175](dashboard/index.html#CIT-de9afa7d8175) US4541182, Fig. 6, sheet 3
 - [CIT-dedb5bc9174f](dashboard/index.html#CIT-dedb5bc9174f) 33/533
 - [CIT-e12ea7581ae2](dashboard/index.html#CIT-e12ea7581ae2) Justia class 73/849
+- [CIT-e25f8a57ea28](dashboard/index.html#CIT-e25f8a57ea28) 35 USC 112
 - [CIT-e2f35879fa32](dashboard/index.html#CIT-e2f35879fa32) original drawing sheets 1–3
 - [CIT-e68ee0d62f1c](dashboard/index.html#CIT-e68ee0d62f1c) KLayout layer checks
 - [CIT-e75a7c8a6911](dashboard/index.html#CIT-e75a7c8a6911) PyAbel comparison, Dasch onion peeling
+- [CIT-eba43ef1be7f](dashboard/index.html#CIT-eba43ef1be7f) FAA record
+- [CIT-ed8f193af9c4](dashboard/index.html#CIT-ed8f193af9c4) 285/93
 - [CIT-edb209e5a7c7](dashboard/index.html#CIT-edb209e5a7c7) SMC ISA3 digital gap sensor
 - [CIT-eeaf3a5bb700](dashboard/index.html#CIT-eeaf3a5bb700) Zero difference elimination, 2009
+- [CIT-f37ce295bf33](dashboard/index.html#CIT-f37ce295bf33) first published gauge version
 - [CIT-f7f4de5a5421](dashboard/index.html#CIT-f7f4de5a5421) CT365
+- [CIT-fd870298898d](dashboard/index.html#CIT-fd870298898d) US12076889B2
+- [CIT-feb075500ff8](dashboard/index.html#CIT-feb075500ff8) NASA NTRS 20100017134
 - [CIT-fed82d519719](dashboard/index.html#CIT-fed82d519719) flow-law comparison
 - [CMP-0001](dashboard/index.html#CMP-0001) Twin lag bridge • feature comparison
 - [CMP-0002](dashboard/index.html#CMP-0002) Rebound fork • feature comparison
@@ -76,6 +115,9 @@
 - [DEC-0008](dashboard/index.html#DEC-0008) Research decision 0008
 - [DEC-0009](dashboard/index.html#DEC-0009) Research decision 0009
 - [DEC-0010](dashboard/index.html#DEC-0010) Research decision 0010
+- [DEC-0011](dashboard/index.html#DEC-0011) Research decision 0011
+- [DEC-0012](dashboard/index.html#DEC-0012) Research decision 0012
+- [DEC-0013](dashboard/index.html#DEC-0013) Research decision 0013
 - [DEV-0001](dashboard/index.html#DEV-0001) Twin lag bridge • technical review
 - [DEV-0002](dashboard/index.html#DEV-0002) Rebound fork • technical review
 - [DEV-0003](dashboard/index.html#DEV-0003) Guard ladder • technical review
@@ -331,17 +373,22 @@
 - [PAT-US10890642](dashboard/index.html#PAT-US10890642) US10890642
 - [PAT-US10895514](dashboard/index.html#PAT-US10895514) US10895514, claim 1, Example 1 and Table 3
 - [PAT-US11130329](dashboard/index.html#PAT-US11130329) U.S. Patent for Apparatus and method for peeling a liner away from a substrate
+- [PAT-US11208229](dashboard/index.html#PAT-US11208229) Multi-Color US11208229
 - [PAT-US11214666](dashboard/index.html#PAT-US11214666) Controlling cure rate with wetted filler
 - [PAT-US11241730](dashboard/index.html#PAT-US11241730) Portable test instrument for rivet nut setting tool
 - [PAT-US11264651](dashboard/index.html#PAT-US11264651) Method to detect current leakage from a vehicle battery
 - [PAT-US11505702](dashboard/index.html#PAT-US11505702) Controlled cure rate using polyether-coated synergists
 - [PAT-US11655340](dashboard/index.html#PAT-US11655340) Dual cure sealants
+- [PAT-US11733024](dashboard/index.html#PAT-US11733024) US11733024
 - [PAT-US11774315](dashboard/index.html#PAT-US11774315) US11774315
 - [PAT-US11802851](dashboard/index.html#PAT-US11802851) U.S. Patent for Segmented field eddy current sensing for dispersive property measurement and complex structures
 - [PAT-US11828730](dashboard/index.html#PAT-US11828730) Vacuum bag having integral ultrasonic transducers
 - [PAT-US11847381](dashboard/index.html#PAT-US11847381) US11847381, claim 1
 - [PAT-US11860065](dashboard/index.html#PAT-US11860065) US11860065
+- [PAT-US11951581](dashboard/index.html#PAT-US11951581) Kosmek US11951581
 - [PAT-US11967842](dashboard/index.html#PAT-US11967842) Smart battery disconnect and protection architecture for airborne high-power modular multi-string battery pack
+- [PAT-US12055227](dashboard/index.html#PAT-US12055227) Hamilton Sundstrand US12055227
+- [PAT-US12076889](dashboard/index.html#PAT-US12076889) Kosmek US12076889
 - [PAT-US12102498](dashboard/index.html#PAT-US12102498) US12102498
 - [PAT-US12287272](dashboard/index.html#PAT-US12287272) Boeing US12287272
 - [PAT-US12313592](dashboard/index.html#PAT-US12313592) US12313592
@@ -368,6 +415,7 @@
 - [PAT-US12711591](dashboard/index.html#PAT-US12711591) Automatic cable wire insertion verification
 - [PAT-US12715181](dashboard/index.html#PAT-US12715181) Scrolls that vacuum secure objects to complex surfaces
 - [PAT-US12723381](dashboard/index.html#PAT-US12723381) Water leak detection systems and methods for an internal cabin of a vehicle
+- [PAT-US12731240](dashboard/index.html#PAT-US12731240) CATL US12731240
 - [PAT-US12752407](dashboard/index.html#PAT-US12752407) Fastener removal tools and methods
 - [PAT-US12753314](dashboard/index.html#PAT-US12753314) Co-curable and co-cured UV/visible light-resistant lightning strike protection material for composite material assemblies
 - [PAT-US12754006](dashboard/index.html#PAT-US12754006) Measuring apparatus for angularly adjustable support tool indexes and related methods
@@ -381,13 +429,20 @@
 - [PAT-US12823679](dashboard/index.html#PAT-US12823679) US12823679
 - [PAT-US12836241](dashboard/index.html#PAT-US12836241) Method and tool system for manufacturing a component from a fiber-reinforced plastic
 - [PAT-US12837981](dashboard/index.html#PAT-US12837981) Laser line scanner alignment utilizing reference points and a common direction vector
+- [PAT-US20020166251](dashboard/index.html#PAT-US20020166251) Jones US20020166251A1
 - [PAT-US20030226404](dashboard/index.html#PAT-US20030226404) US20030226404A1
+- [PAT-US20090205215](dashboard/index.html#PAT-US20090205215) US20090205215A1
 - [PAT-US20110157576](dashboard/index.html#PAT-US20110157576) FLUID GAUGE WITH MULTIPLE REFERENCE GAPS
 - [PAT-US20160099587](dashboard/index.html#PAT-US20160099587) U.S. Patent Application for METHOD FOR CELL BALANCING FOR A PLURALITY OF BATTERY CELLS, AND BATTERY SYSTEM FOR PERFORMING SUCH A METHOD Pate
+- [PAT-US20160280183](dashboard/index.html#PAT-US20160280183) US20160280183A1
 - [PAT-US20180186475](dashboard/index.html#PAT-US20180186475) U.S. Patent Application for SYSTEM AND METHOD FOR REFURBISHING AIRCRAFT STRUCTURES Patent
+- [PAT-US20220048148](dashboard/index.html#PAT-US20220048148) US20220048148A1
+- [PAT-US20220227025](dashboard/index.html#PAT-US20220227025) US20220227025A1
 - [PAT-US20240199911](dashboard/index.html#PAT-US20240199911) HYBRID DUAL CURE COMPOSITIONS
 - [PAT-US20260225055](dashboard/index.html#PAT-US20260225055) FLOW RESTRICTORS FOR INTRODUCING ACCELERATORS INTO SEALANT MIXING CARTRIDGES
 - [PAT-US20260338631](dashboard/index.html#PAT-US20260338631) WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT
+- [PAT-US20260385929](dashboard/index.html#PAT-US20260385929) US20260385929A1
+- [PAT-US20260388718](dashboard/index.html#PAT-US20260388718) US20260388718A1
 - [PAT-US20260411428](dashboard/index.html#PAT-US20260411428) SYSTEM AND METHOD FOR USING AN OVERLAY TO INSPECT A BULB DIAMETER OF AN INSTALLED ONE-SIDED FASTENER IN A STRUCTURE
 - [PAT-US3959886](dashboard/index.html#PAT-US3959886) US3959886
 - [PAT-US4024646](dashboard/index.html#PAT-US4024646) US4024646
@@ -398,7 +453,9 @@
 - [PAT-US4196690](dashboard/index.html#PAT-US4196690) US4196690, claim 1
 - [PAT-US4222390](dashboard/index.html#PAT-US4222390) US4222390
 - [PAT-US4289037](dashboard/index.html#PAT-US4289037) US4289037
+- [PAT-US4317424](dashboard/index.html#PAT-US4317424) Boeing US4317424
 - [PAT-US4322887](dashboard/index.html#PAT-US4322887) US4322887
+- [PAT-US4393700](dashboard/index.html#PAT-US4393700) US4393700, claims 1–4
 - [PAT-US4541182](dashboard/index.html#PAT-US4541182) US4541182
 - [PAT-US4541886](dashboard/index.html#PAT-US4541886) U.S. Patent for Automatic tape laying apparatus
 - [PAT-US4589288](dashboard/index.html#PAT-US4589288) US4589288
@@ -410,12 +467,14 @@
 - [PAT-US4776102](dashboard/index.html#PAT-US4776102) US4776102
 - [PAT-US4837615](dashboard/index.html#PAT-US4837615) U.S. Patent for Gap measuring apparatus
 - [PAT-US4846058](dashboard/index.html#PAT-US4846058) Farris US4846058
+- [PAT-US4941269](dashboard/index.html#PAT-US4941269) US4941269
 - [PAT-US4941359](dashboard/index.html#PAT-US4941359) US4941359
 - [PAT-US5048195](dashboard/index.html#PAT-US5048195) US5048195
 - [PAT-US5051933](dashboard/index.html#PAT-US5051933) Boeing US5051933 cl. 1
 - [PAT-US5067250](dashboard/index.html#PAT-US5067250) US5067250
 - [PAT-US5070621](dashboard/index.html#PAT-US5070621) US5070621, claim 1
 - [PAT-US5161922](dashboard/index.html#PAT-US5161922) US5161922
+- [PAT-US5251765](dashboard/index.html#PAT-US5251765) US5251765 claim 1
 - [PAT-US5269070](dashboard/index.html#PAT-US5269070) US5269070
 - [PAT-US5479722](dashboard/index.html#PAT-US5479722) US5479722
 - [PAT-US5540082](dashboard/index.html#PAT-US5540082) US5540082
@@ -424,34 +483,62 @@
 - [PAT-US5610846](dashboard/index.html#PAT-US5610846) US5610846
 - [PAT-US5822877](dashboard/index.html#PAT-US5822877) US5822877
 - [PAT-US5848859](dashboard/index.html#PAT-US5848859) Boeing US5848859
+- [PAT-US5873175](dashboard/index.html#PAT-US5873175) US5873175 claim 1
 - [PAT-US5892157](dashboard/index.html#PAT-US5892157) US5892157
 - [PAT-US5947654](dashboard/index.html#PAT-US5947654) McDonnell Douglas US5947654 cl. 1
 - [PAT-US5971011](dashboard/index.html#PAT-US5971011) U.S. Patent for Water shut-off valve and leak detection system
 - [PAT-US6098538](dashboard/index.html#PAT-US6098538) US6098538
 - [PAT-US6234106](dashboard/index.html#PAT-US6234106) US6234106, claim 1 and Fig. 1 description
+- [PAT-US6402213](dashboard/index.html#PAT-US6402213) US6402213 claim 1
+- [PAT-US6473987](dashboard/index.html#PAT-US6473987) US6473987
+- [PAT-US6505414](dashboard/index.html#PAT-US6505414) US6505414
 - [PAT-US6618505](dashboard/index.html#PAT-US6618505) U.S. Patent for Method, apparatus and computer program product for determining shim shape
+- [PAT-US6619711](dashboard/index.html#PAT-US6619711) US6619711 claim 1
 - [PAT-US6674029](dashboard/index.html#PAT-US6674029) US6674029
+- [PAT-US6810569](dashboard/index.html#PAT-US6810569) Visteon US6810569
 - [PAT-US6992482](dashboard/index.html#PAT-US6992482) US6992482
 - [PAT-US7047156](dashboard/index.html#PAT-US7047156) US7047156
 - [PAT-US7194819](dashboard/index.html#PAT-US7194819) US7194819
 - [PAT-US7194916](dashboard/index.html#PAT-US7194916) US7194916
+- [PAT-US7198545](dashboard/index.html#PAT-US7198545) US7198545 claim 1
 - [PAT-US7275331](dashboard/index.html#PAT-US7275331) GM US7275331 cl. 1
+- [PAT-US7353608](dashboard/index.html#PAT-US7353608) US7353608
+- [PAT-US7426856](dashboard/index.html#PAT-US7426856) US7426856, claims 1 and 10
+- [PAT-US7497115](dashboard/index.html#PAT-US7497115) Airbus España US7497115, claim 1
+- [PAT-US7497477](dashboard/index.html#PAT-US7497477) US7497477
 - [PAT-US7762004](dashboard/index.html#PAT-US7762004) GE US7762004
+- [PAT-US7889907](dashboard/index.html#PAT-US7889907) Boeing US7889907
 - [PAT-US7892496](dashboard/index.html#PAT-US7892496) US7892496
+- [PAT-US7946382](dashboard/index.html#PAT-US7946382) Southwest Research Institute US7946382
+- [PAT-US7984560](dashboard/index.html#PAT-US7984560) US7984560B2
+- [PAT-US8008913](dashboard/index.html#PAT-US8008913) US8008913 claim 1
 - [PAT-US8025467](dashboard/index.html#PAT-US8025467) Airbus US8025467 cl. 1
+- [PAT-US8043449](dashboard/index.html#PAT-US8043449) Boeing US8043449
 - [PAT-US8336222](dashboard/index.html#PAT-US8336222) U.S. Patent for Method and apparatus for measuring spaces with limited access
 - [PAT-US8407906](dashboard/index.html#PAT-US8407906) US8407906
+- [PAT-US8468706](dashboard/index.html#PAT-US8468706) US8468706
 - [PAT-US8519702](dashboard/index.html#PAT-US8519702) US8519702
+- [PAT-US8531182](dashboard/index.html#PAT-US8531182) US8531182
 - [PAT-US8552314](dashboard/index.html#PAT-US8552314) US8552314, claim 1
+- [PAT-US8591208](dashboard/index.html#PAT-US8591208) US8591208
 - [PAT-US8624612](dashboard/index.html#PAT-US8624612) US8624612
 - [PAT-US8650731](dashboard/index.html#PAT-US8650731) Rivet tool capable of measuring size of blind rivet
+- [PAT-US8654349](dashboard/index.html#PAT-US8654349) US8654349
 - [PAT-US8760094](dashboard/index.html#PAT-US8760094) U.S. Patent for Power system protection
 - [PAT-US8800474](dashboard/index.html#PAT-US8800474) US8800474
+- [PAT-US8840742](dashboard/index.html#PAT-US8840742) Boeing US8840742
+- [PAT-US8912459](dashboard/index.html#PAT-US8912459) ABB US8912459 claims 1, 11, 13
+- [PAT-US9027621](dashboard/index.html#PAT-US9027621) Boeing US9027621
+- [PAT-US9074620](dashboard/index.html#PAT-US9074620) US9074620 claim 1
 - [PAT-US9146149](dashboard/index.html#PAT-US9146149) US9146149
+- [PAT-US9272792](dashboard/index.html#PAT-US9272792) US9272792
 - [PAT-US9292726](dashboard/index.html#PAT-US9292726) U.S. Patent for System and method for imaging evidence deposited on curved surfaces
 - [PAT-US9404779](dashboard/index.html#PAT-US9404779) US9404779
 - [PAT-US9533798](dashboard/index.html#PAT-US9533798) Uses of UV-curable polythioether sealants for sealing fasteners and for smoothing surfaces
+- [PAT-US9557303](dashboard/index.html#PAT-US9557303) IHI Southwest US9557303
+- [PAT-US9796358](dashboard/index.html#PAT-US9796358) Castell US9796358
 - [PAT-US9833981](dashboard/index.html#PAT-US9833981) U.S. Patent for Vacuum bag sealing system and method for composite parts
+- [PAT-US9855191](dashboard/index.html#PAT-US9855191) US9855191 claim 1
 - [PAT-US9869627](dashboard/index.html#PAT-US9869627) US9869627
 - [PAT-US9988487](dashboard/index.html#PAT-US9988487) Blocked 1,8-diazabicyclo[5.4.0]undec-7-ene bicarbonate catalyst for aerospace sealants
 - [PAT-USRE36608](dashboard/index.html#PAT-USRE36608) Excellon USRE36608
@@ -506,13 +593,25 @@
 - [QUE-0024](dashboard/index.html#QUE-0024) Trim rail yoke • next decision
 - [QUE-0025](dashboard/index.html#QUE-0025) Boundary chase array • next decision
 - [QUE-C2](dashboard/index.html#QUE-C2) Challenge the drawing handoff on synthetic revisions
+- [QUE-G3](dashboard/index.html#QUE-G3) Look for independent evidence of marker slip
 - [QUE-M4](dashboard/index.html#QUE-M4) Screen the stationary gauge on mock hardware
+- [QUE-NX3](dashboard/index.html#QUE-NX3) Test eight loose specimens against both controls
+- [R3-G3](dashboard/index.html#R3-G3) Two independent ways to remember a hidden edge
+- [R3-GA3](dashboard/index.html#R3-GA3) Does the stored edge survive withdrawal?
+- [R3-GR3](dashboard/index.html#R3-GR3) Can two opposed gauges verify a hidden edge?
+- [R3-IP3](dashboard/index.html#R3-IP3) Is the locator gauge worth a patent filing?
+- [R3-NA3](dashboard/index.html#R3-NA3) 787 titanium inspection — Keep the same piece captive through rack transfer
+- [R3-NM3](dashboard/index.html#R3-NM3) 787 No. 1 glazing — A removable coupon array for paired process changes
+- [R3-NP3](dashboard/index.html#R3-NP3) A strip can leave the dispenser without reaching the joint
+- [R3-NS3](dashboard/index.html#R3-NS3) Does a recorded load reproduce check-valve cycling?
+- [R3-NX3](dashboard/index.html#R3-NX3) Eight bond specimens instead of sixteen
 - [REJ-0001](dashboard/index.html#REJ-0001) Single loop clearance
 - [REJ-0002](dashboard/index.html#REJ-0002) Ledger replacing timer
 - [REJ-0003](dashboard/index.html#REJ-0003) Tack-free release
 - [REJ-0004](dashboard/index.html#REJ-0004) Two jet taper monopoly
 - [REJ-0005](dashboard/index.html#REJ-0005) Static vacuum proof
 - [REJ-A2](dashboard/index.html#REJ-A2) Do we need the three-pad fixture?
+- [REJ-G3](dashboard/index.html#REJ-G3) Force-coupled agreement
 - [REJ-R2](dashboard/index.html#REJ-R2) Five-land leak artifact with a shared drive and readout
 - [REJ-T2](dashboard/index.html#REJ-T2) Directional inspection without a wired secondary
 - [REV-0002](dashboard/index.html#REV-0002) Connector seating escapes • red team

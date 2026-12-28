@@ -1,5 +1,13 @@
 # Research Queue
 
+## QUE-NX3 · Test eight loose specimens against both controls
+
+Queued
+
+First bound noise across pressings and choose a response without ceiling effects. Compare four, eight and sixteen at equal budget and equal cycles.
+
+[R3-NX3](../dashboard/index.html#R3-NX3) · [R3-NM3](../dashboard/index.html#R3-NM3) · [DEC-0013](../dashboard/index.html#DEC-0013)
+
 ## QUE-C2 · Challenge the drawing handoff on synthetic revisions
 
 Queued
@@ -15,6 +23,14 @@ Queued
 First document a relevant seating error and compare clean and reseat. Then compare a single fork, mapped gauge and dual readout on a blind rig before miniaturization.
 
 [LAB-M4](../dashboard/index.html#LAB-M4) · [LAB-M2](../dashboard/index.html#LAB-M2) · [LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## QUE-G3 · Look for independent evidence of marker slip
+
+Queued
+
+Require one measured sequential task before building. Compare recorded free readings with coupled readings. Test both common errors and direction-specific faults.
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-G3](../dashboard/index.html#R3-G3) · [R3-GR3](../dashboard/index.html#R3-GR3)
 
 ## QUE-0003 · Guard ladder • next decision
 

@@ -1831,3 +1831,453 @@ Round two · see the linked report for examined passages, comparison and limits.
 https://patents.justia.com/patent/4222390
 
 [LAB-CX4](../dashboard/index.html#LAB-CX4)
+
+## PAT-US20020166251 · Jones US20020166251A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20020166251
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US11951581 · Kosmek US11951581
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/11951581
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US12076889 · Kosmek US12076889
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12076889
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US9796358 · Castell US9796358
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9796358
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US6810569 · Visteon US6810569
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6810569
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US4317424 · Boeing US4317424
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4317424
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## PAT-US9272792 · US9272792
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9272792
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## PAT-US20220048148 · US20220048148A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20220048148
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## PAT-US20220227025 · US20220227025A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20220227025
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## PAT-US20160280183 · US20160280183A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20160280183
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## PAT-US20090205215 · US20090205215A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20090205215
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## PAT-US7984560 · US7984560B2
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7984560
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US8043449 · Boeing US8043449
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8043449
+
+[R3-NX3](../dashboard/index.html#R3-NX3) · [R3-NM3](../dashboard/index.html#R3-NM3)
+
+## PAT-US7497115 · Airbus España US7497115, claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7497115
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## PAT-US4393700 · US4393700, claims 1–4
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4393700
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## PAT-US7426856 · US7426856, claims 1 and 10
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7426856
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## PAT-US7889907 · Boeing US7889907
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7889907
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## PAT-US8840742 · Boeing US8840742
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8840742
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## PAT-US9027621 · Boeing US9027621
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9027621
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## PAT-US12731240 · CATL US12731240
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12731240
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## PAT-US11208229 · Multi-Color US11208229
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/11208229
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## PAT-US8654349 · US8654349
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8654349
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## PAT-US7946382 · Southwest Research Institute US7946382
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7946382
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## PAT-US8591208 · US8591208
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8591208
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## PAT-US9557303 · IHI Southwest US9557303
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9557303
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## PAT-US12055227 · Hamilton Sundstrand US12055227
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12055227
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## PAT-US5251765 · US5251765 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5251765
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US8912459 · ABB US8912459 claims 1, 11, 13
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8912459
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US6402213 · US6402213 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6402213
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US6619711 · US6619711 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6619711
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US9855191 · US9855191 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9855191
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US20260385929 · US20260385929A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20260385929
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US20260388718 · US20260388718A1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20260388718
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US7198545 · US7198545 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7198545
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US8008913 · US8008913 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8008913
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## PAT-US7497477 · US7497477
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7497477
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US5873175 · US5873175 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5873175
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US9074620 · US9074620 claim 1
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9074620
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## PAT-US8468706 · US8468706
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8468706
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## PAT-US6473987 · US6473987
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6473987
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## PAT-US4941269 · US4941269
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4941269
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## PAT-US6505414 · US6505414
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6505414
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## PAT-US8531182 · US8531182
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8531182
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## PAT-US11733024 · US11733024
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/11733024
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## PAT-US7353608 · US7353608
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7353608
+
+[R3-GR3](../dashboard/index.html#R3-GR3)

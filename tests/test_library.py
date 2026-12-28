@@ -65,8 +65,12 @@ class SecondRound(unittest.TestCase):
         self.assertIn('LAB-M4',db['QUE-M4']['links'])
 
     def test_studies(self):
-        base=ROOT/'06_Technical_Development/round2'
-        reports={x['source']:x for x in db.values() if x['id'].startswith('LAB-')}
+        self.check_reports('round2','LAB-')
+        self.check_reports('round3','R3-')
+
+    def check_reports(self,edition,prefix):
+        base=ROOT/'06_Technical_Development'/edition
+        reports={x['source']:x for x in db.values() if x['id'].startswith(prefix)}
         self.assertEqual(set(reports),{p.name for p in base.glob('*.md')})
         for file,study in reports.items():
             self.assertEqual((base/file).read_text(),study['body'])

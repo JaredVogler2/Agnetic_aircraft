@@ -798,7 +798,7 @@ Round two · see the linked report for examined passages, comparison and limits.
 
 https://www.govinfo.gov/content/pkg/FR-2020-09-03/pdf/2020-19387.pdf
 
-[LAB-CB2](../dashboard/index.html#LAB-CB2)
+[LAB-CB2](../dashboard/index.html#LAB-CB2) · [R3-NS3](../dashboard/index.html#R3-NS3)
 
 ## CIT-041272cfee04 · 14 CFR §21.137(a)–(f)
 
@@ -809,3 +809,393 @@ Round two · see the linked report for examined passages, comparison and limits.
 https://www.law.cornell.edu/cfr/text/14/21.137
 
 [LAB-CB2](../dashboard/index.html#LAB-CB2)
+
+## CIT-f37ce295bf33 · first published gauge version
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory.md
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-4cc544e54c8a · independent review
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory-review.md
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-7408bb887c4f · 35 USC 102(a) and (b)
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.law.cornell.edu/uscode/text/35/102
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-c872c12861d4 · EPC Article 54
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.epo.org/en/legal/epc/2020/a54.html
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-d53dfedca1bc · Article 55
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.epo.org/en/legal/epc/2020/a55.html
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-0ec5d68f7f40 · USPTO's revised guidance, November 28, 2025
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21457.pdf
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-1f3d7b7e9c10 · US4317424, USPTO PDF
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4317424
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-5f739ecc36ea · US9272792, USPTO PDF
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9272792
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-0947f1ea794e · US11951581B2
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11951581
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## CIT-fd870298898d · US12076889B2
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12076889
+
+[R3-IP3](../dashboard/index.html#R3-IP3) · [R3-GA3](../dashboard/index.html#R3-GA3)
+
+## CIT-b61b32a8b8fe · MPEP 2131
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.uspto.gov/web/offices/pac/mpep/s2131.html
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-d283460bb097 · 35 USC 103
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.law.cornell.edu/uscode/text/35/103
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-171e89767022 · MPEP 2143
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.uspto.gov/web/offices/pac/mpep/s2143.html
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-e25f8a57ea28 · 35 USC 112
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.law.cornell.edu/uscode/text/35/112
+
+[R3-IP3](../dashboard/index.html#R3-IP3)
+
+## CIT-eba43ef1be7f · FAA record
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2025-02-04/pdf/2025-02143.pdf
+
+[R3-NX3](../dashboard/index.html#R3-NX3) · [R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-8416ddf263a0 · layout symmetries
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1109/tcad.2016.2561970
+
+[R3-NX3](../dashboard/index.html#R3-NX3)
+
+## CIT-297d56217911 · trend-free factorial experiments
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1007/bf02613518
+
+[R3-NX3](../dashboard/index.html#R3-NX3)
+
+## CIT-4901bdeb6396 · row-column design abstract
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1111/rssb.12305
+
+[R3-NX3](../dashboard/index.html#R3-NX3)
+
+## CIT-7b8701f75559 · FAA AC 25.775-1, §§5–6
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_775-1.pdf
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-db45a51a2a26 · NIST factorial designs
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-24d147b36ff8 · blocking
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-c787255da850 · parallel adhesion measurements
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1021/acscentsci.1c00414
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-5260f782a5b8 · common-centroid circuit layouts
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1109/TCAD.2012.2226457
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-2d2dc7543ec1 · NASA's pre-bond study
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://ntrs.nasa.gov/citations/20190001860
+
+[R3-NM3](../dashboard/index.html#R3-NM3)
+
+## CIT-00485ad8af46 · FAA AD 2026-20-01, 91 FR 61116, effective November 2, 2026
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2026-09-28/pdf/2026-19754.pdf
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## CIT-1e49aa90549c · NASA's thermal inspection study
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://ntrs.nasa.gov/citations/20200002532
+
+[R3-NP3](../dashboard/index.html#R3-NP3)
+
+## CIT-feb075500ff8 · NASA NTRS 20100017134
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://ntrs.nasa.gov/citations/20100017134
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## CIT-5c2e1db55b91 · NTRS 20070018857
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://ntrs.nasa.gov/citations/20070018857
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## CIT-0d3079f01a1d · 2021 compressor reed study
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1088/1757-899X/1180/1/012020
+
+[R3-NS3](../dashboard/index.html#R3-NS3)
+
+## CIT-55b2cb98c596 · FAA AD 2025-11-05, June 3, 2025
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2025-06-03/pdf/2025-10061.pdf
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## CIT-44b3fe94e9d5 · FAA-2026-8784, August 20, 2026 NPRM
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-17056.pdf
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## CIT-4dd1c8897b81 · Sentric trapped-key exchange
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://www.sentricsafetygroup.com/trapped-key-interlocking/
+
+[R3-NA3](../dashboard/index.html#R3-NA3)
+
+## CIT-d50ccda5ac7e · 33/542
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/33/542
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## CIT-a7c68b98031f · 33/783
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/33/783
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## CIT-ed8f193af9c4 · 285/93
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/285/93
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## CIT-dbebbe7b1a85 · 439/350
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/439/350
+
+[R3-GA3](../dashboard/index.html#R3-GA3)
+
+## CIT-6d2c27ec0599 · 33/706
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/33/706
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## CIT-534a006403fd · 33/831
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/33/831
+
+[R3-GR3](../dashboard/index.html#R3-GR3)
+
+## CIT-45b468dc462f · 324/207.16
+
+Investigating
+
+Round three · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/324/207.16
+
+[R3-GR3](../dashboard/index.html#R3-GR3)

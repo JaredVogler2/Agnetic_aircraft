@@ -20,7 +20,7 @@ with sync_playwright() as p:
         page.goto(url)
         page.locator('.hero').wait_for()
         page.screenshot(path=f'/tmp/air-{width}.png')
-        for k in page.evaluate('Object.keys(sections)')+page.evaluate("list('LAB').map(x=>x.id)")+['REV-TEC','REV-SEA','REV-ASM','BRF-0787','INV-0021']:
+        for k in page.evaluate('Object.keys(sections)')+page.evaluate("list('LAB').concat(list('R3')).map(x=>x.id)")+['REV-TEC','REV-SEA','REV-ASM','BRF-0787','INV-0021']:
             page.evaluate('k=>{location.hash=k;render()}',k)
             assert page.locator('main').inner_text(),k
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,k)
@@ -64,6 +64,25 @@ with sync_playwright() as p:
         page.screenshot(path=f'/tmp/sector-{width}.png')
         page.locator('a[href="#LAB-M4X"]').first.click()
         page.wait_for_function('location.hash==="#LAB-M4X"')
+        assert not errors,errors
+        page.locator('nav a[href="#R3"]').click()
+        page.locator('a[href="#R3-G3"]').first.click()
+        assert 'False pass' in page.locator('#loaded').inner_text()
+        page.screenshot(path=f'/tmp/gr3/gauge-{width}.png')
+        page.locator('#ratio').fill('0')
+        assert 'Hold' in page.locator('#loaded').inner_text()
+        page.locator('nav a[href="#R3"]').click()
+        page.locator('a[href="#R3-NX3"]').first.click()
+        assert 'Mean = 0' in page.locator('output').first.inner_text()
+        assert page.locator('#arrays span').count()==32
+        for choice,mean in [(1,0),(2,6)]:
+            page.locator('#bias').select_option(index=choice)
+            assert f'Mean = {mean}' in page.locator('output').first.inner_text()
+        page.screenshot(path=f'/tmp/gr3/coupon-{width}.png')
+        page.locator('nav a[href="#R3"]').click()
+        page.locator('a[href="#R3-IP3"]').first.click()
+        page.locator('article a[href="#LAB-C4"]').first.click()
+        page.wait_for_function('location.hash==="#LAB-C4"')
         assert not errors,errors
         page.close()
     b.close()

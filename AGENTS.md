@@ -2,7 +2,7 @@
 
 Read Goal.md, RESEARCH_STATUS.md, the 787 brief, journal, rejected records and queue before choosing work. Identify the cheapest test likely to reverse a decision. Avoid repeating closed work without a new source, contradictory result or changed constraint. Continue independently through public evidence, hypotheses and synthetic tests. Log incomplete searches.
 
-Use only public evidence and synthetic data. No real aircraft instructions, employer information, contact, public deployment or filing. This repository was public during the initial campaign. The owner authorized publication of the first two campaigns. Recheck visibility and keep future sensitive work local until private storage or specific authorization. Attribute humans and AI separately. Commit with descriptive messages in a safe working copy.
+Use only public evidence and synthetic data. No real aircraft instructions, employer information, contact, public deployment or filing. This repository was public during the initial campaign. The owner authorized publication of the first three campaigns. Recheck visibility and keep future sensitive work local until private storage or specific authorization. Attribute humans and AI separately. Commit with descriptive messages in a safe working copy.
 
 ## Data contract
 
@@ -24,3 +24,7 @@ Edit source records then run python3 scripts/build.py and python3 -m unittest di
 Read 00_Executive_Summary/round2.md before using an initial ranking. The owner explicitly requested a second public push. Future new work still needs a visibility and disclosure check. IDs LAB-* in data/round2.psv bind each report to a filename, status, related IDs and decision. The reports are canonical under 06_Technical_Development/round2. Register every report and keep stable tags. In scripts/campaign.py new Justia targets use PAT-US identifiers and other linked evidence receives a stable CIT- ID from its URL. Claim excerpts in data/patents.json cover the first 66 records. Later patent records link to comparisons in the reports. Counts refer to documents, not distinct families, independent claims or clearances.
 
 Run python3 scripts/round2_coverage.py for the synthetic handoff, plus scripts/round2_assembly.py, round2_sealants.py, round2_technology.py, round2_barrier.py, round2_foot.py, round2_span.py, round2_ladder.py, round2_transfer.py and round2_memory.py from scripts. Use round2_trial.py with a new empty directory to reproduce the blank mock comparison sheets. Preserve each scenario's gate calibration, baseline and failure examples. No scored rank should override a later rejection.
+
+## Third campaign
+
+Start with 00_Executive_Summary/round3.md. Register each new R3-* report using data/round3.psv and 06_Technical_Development/round3. Preserve earlier decisions. Run round3_gauge.py, round3_materials.py, round3_sparse.py, round3_presence.py, round3_alloy.py and round3_systems.py from the scripts folder or include the full path. Test the independent readings and common failures separately. The layout sheet uses row x, column y. No production performance or rights finding is established by a synthetic pass.

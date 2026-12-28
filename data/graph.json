@@ -8946,10 +8946,42 @@
     ],
     "status": "Investigating"
   },
+  "DEC-0011": {
+    "id": "DEC-0011",
+    "title": "Research decision 0011",
+    "body": "The owner requested further parallel locator research, new 787 inventions and public GitHub delivery. GitHub again reported public visibility. Record d550d4c as an earlier disclosure to examine. No filing, deployment, buyer contact or human conception asserted.",
+    "links": [
+      "BRF-0787",
+      "R3-IP3"
+    ],
+    "status": "Investigating"
+  },
+  "DEC-0012": {
+    "id": "DEC-0012",
+    "title": "Research decision 0012",
+    "body": "Reject a force-coupled agreement check. The passive comparator can conceal disagreement. Carry forward isolated vetoes only for a comparison against direct measurement. Document the Boeing trip indicator and an independent claim challenge.",
+    "links": [
+      "BRF-0787",
+      "R3-GR3",
+      "REJ-G3"
+    ],
+    "status": "Investigating"
+  },
+  "DEC-0013": {
+    "id": "DEC-0013",
+    "title": "Research decision 0013",
+    "body": "Prioritize a loose eight-site glazing trial. The changed allocation cancels additive cubic spatial bias in an ideal interaction contrast and loses replication. Test false interaction from quartic bias, time drift and clipping. Keep the cargo-tape presence, check-valve replay and material handoff studies separate.",
+    "links": [
+      "BRF-0787",
+      "R3-NX3",
+      "QUE-NX3"
+    ],
+    "status": "Investigating"
+  },
   "BRF-0787": {
     "id": "BRF-0787",
     "title": "787 Dreamliner • program assessment",
-    "body": "# Dreamliner • what merits a test?\n\n**Historical first screen.** The [second-round comparison](round2.md) supersedes the three-pad and mesh priorities. Current leads are drawing coverage and a cross-program gauge study.\n\n## 1 · Measure the joint before committing to a shim — INV-0021\n\n[FAA AD 2025-23-05](https://www.govinfo.gov/content/pkg/FR-2025-12-09/pdf/2025-22363.pdf) identifies reports of excessive gaps and pull-up at the forward pressure bulkhead on certain 787-8, -9 and -10 aircraft. This is the strongest program anchor. The FAA estimated ten inspection hours per product, with no definitive repair estimate. This is not an avoidable cost estimate. A bench gauge could only inform future process research.\n\nBoeing's [2022 filing](https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm) documents 787 inspection and rework and a May 2021 to August 2022 delivery suspension. It does not allocate costs to gaps. [Senate testimony](https://www.hsgac.senate.gov/subcommittees/investigations/hearings/examining-boeings-broken-safety-culture-firsthand-accounts/salehpour-testimony-24-04-17/) raises a force-dependent measurement question. Treat it as testimony, with no adoption of its rates, process values or conclusions.\n\nA gap measured under load can look stable because both surfaces move together. On a curved mock joint with replaceable compliant strips, compare the same station on the way up and down a force cycle. Also compare two loads on the way up. Subtract the empty fixture response. Suppress any proposed shim dimensions when the observations disagree. Even agreement cannot establish the correct geometry.\n\n**Counterexample.** A perfectly elastic stack returns to the same reading at the same load even when it has closed substantially. In [24 synthetic cases](../07_Experiments_and_Simulations/README.md) adding a slope check reduced misses from six to four and introduced two unnecessary holds. A biased reference fools both. Use an independently surveyed reference and a known artifact before and after each run. Compare against a simpler one-load gauge. If its error and inspection burden are as good, abandon the extra mechanism.\n\nProposed first study: 3 curvatures × 2 stiffnesses × 2 friction states × 3 operators × 2 repeats = 72 randomized mock setups. Blind operators to known spacers. Hold out one curvature for transfer, report signed error, 95th percentile absolute error, repeatability, holds and elapsed time including resets. Predefine the target mechanical state with a structures specialist. Never infer flight acceptability from a free-state gap. No aircraft force schedule or process change proposed.\n\n## 2 · Prevent avoidable battery removals — INV-0041\n\n[NTSB AIR-14/01](https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR1401.pdf) §1.5.1 identifies batteries 149, 305, 344 and 376 removed from 787s in assembly before flight following overdischarge and latching. Footnote 43 explains the recharge inhibit. These were exemplars selected for examination, with no denominator. The incident airplane's battery 412 was a separate exemplar. The Boston event was attributed to an internal short and thermal runaway. Overdischarge was excluded as its initiator.\n\nThe report describes enhanced protection and a narrower operational voltage range. [AD 2013-08-12](https://www.govinfo.gov/content/pkg/FR-2013-04-26/pdf/2013-09990.pdf) changed the 787-8 installation. Its $455,158 parts allowance included a modification package. It cannot price one battery. No evidence found for present-day scrap rate, field prevalence, pack price, same configuration across -8/-9/-10 or superiority to existing production controls.\n\nA clocked handoff record might reveal unattended intervals. In 48 synthetic cases the simple timer missed zero challenges while a ledger with gap detection missed six and made more unnecessary holds. **Keep the timer as the benchmark.** These deliberately selected cases cannot set an actual interval. Seek public model-specific evidence of inspection versus repair versus replacement and avoidable downtime before investing. No resets, recharge guidance or battery connection.\n\n## 3 · Verify debris capture and cure margins — INV-0013 and INV-0001\n\nA clear vacuum line can coexist with chips trapped between sheets. Collect and weigh escaped debris after separating mock stacks. Compare an inline flow switch to the paired pickup before pursuing the more complicated device. For sealant, a fast skin can hide a cold interface. Compare the paired witness against direct thermocouples and a qualified baseline in coupons. Both address plausible assembly operations. Neither is known to be needed on any particular 787 station. The 2025 filing also supports screening supplier readiness (INV-0089) separately.\n\nNo aircraft changes, maintenance instructions, qualification claims or recommended departure decisions. See [source register](../18_References/index.md) for scope and limitations.\n\n## 4 · Locate water at its source — INV-0017\n\n[FAA AD 2025-09-12](https://www.govinfo.gov/content/pkg/FR-2025-05-14/pdf/2025-08346.pdf) describes waterline coupling leaks and water reaching electronics equipment bays on certain 787s. A removable wick pair might identify a suspect joint on an isolated plumbing stand. Compare a simple dry blotter, an exposed wick plus shielded blank, and an electronic strip under condensation gradients. A dry strip cannot clear a joint. This experiment cannot replace mandated inspection or modification.\n",
+    "body": "# Dreamliner • what merits a test?\n\n**New evidence.** See [round three](round3.md) for the mechanical memory gauge decision and the window, cargo liner, compressor valve and titanium studies. Earlier recommendations below are historical.\n\n**Historical first screen.** The [second-round comparison](round2.md) supersedes the three-pad and mesh priorities. Current leads are drawing coverage and a cross-program gauge study.\n\n## 1 · Measure the joint before committing to a shim — INV-0021\n\n[FAA AD 2025-23-05](https://www.govinfo.gov/content/pkg/FR-2025-12-09/pdf/2025-22363.pdf) identifies reports of excessive gaps and pull-up at the forward pressure bulkhead on certain 787-8, -9 and -10 aircraft. This is the strongest program anchor. The FAA estimated ten inspection hours per product, with no definitive repair estimate. This is not an avoidable cost estimate. A bench gauge could only inform future process research.\n\nBoeing's [2022 filing](https://www.sec.gov/Archives/edgar/data/12927/000001292723000007/ba-20221231.htm) documents 787 inspection and rework and a May 2021 to August 2022 delivery suspension. It does not allocate costs to gaps. [Senate testimony](https://www.hsgac.senate.gov/subcommittees/investigations/hearings/examining-boeings-broken-safety-culture-firsthand-accounts/salehpour-testimony-24-04-17/) raises a force-dependent measurement question. Treat it as testimony, with no adoption of its rates, process values or conclusions.\n\nA gap measured under load can look stable because both surfaces move together. On a curved mock joint with replaceable compliant strips, compare the same station on the way up and down a force cycle. Also compare two loads on the way up. Subtract the empty fixture response. Suppress any proposed shim dimensions when the observations disagree. Even agreement cannot establish the correct geometry.\n\n**Counterexample.** A perfectly elastic stack returns to the same reading at the same load even when it has closed substantially. In [24 synthetic cases](../07_Experiments_and_Simulations/README.md) adding a slope check reduced misses from six to four and introduced two unnecessary holds. A biased reference fools both. Use an independently surveyed reference and a known artifact before and after each run. Compare against a simpler one-load gauge. If its error and inspection burden are as good, abandon the extra mechanism.\n\nProposed first study: 3 curvatures × 2 stiffnesses × 2 friction states × 3 operators × 2 repeats = 72 randomized mock setups. Blind operators to known spacers. Hold out one curvature for transfer, report signed error, 95th percentile absolute error, repeatability, holds and elapsed time including resets. Predefine the target mechanical state with a structures specialist. Never infer flight acceptability from a free-state gap. No aircraft force schedule or process change proposed.\n\n## 2 · Prevent avoidable battery removals — INV-0041\n\n[NTSB AIR-14/01](https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR1401.pdf) §1.5.1 identifies batteries 149, 305, 344 and 376 removed from 787s in assembly before flight following overdischarge and latching. Footnote 43 explains the recharge inhibit. These were exemplars selected for examination, with no denominator. The incident airplane's battery 412 was a separate exemplar. The Boston event was attributed to an internal short and thermal runaway. Overdischarge was excluded as its initiator.\n\nThe report describes enhanced protection and a narrower operational voltage range. [AD 2013-08-12](https://www.govinfo.gov/content/pkg/FR-2013-04-26/pdf/2013-09990.pdf) changed the 787-8 installation. Its $455,158 parts allowance included a modification package. It cannot price one battery. No evidence found for present-day scrap rate, field prevalence, pack price, same configuration across -8/-9/-10 or superiority to existing production controls.\n\nA clocked handoff record might reveal unattended intervals. In 48 synthetic cases the simple timer missed zero challenges while a ledger with gap detection missed six and made more unnecessary holds. **Keep the timer as the benchmark.** These deliberately selected cases cannot set an actual interval. Seek public model-specific evidence of inspection versus repair versus replacement and avoidable downtime before investing. No resets, recharge guidance or battery connection.\n\n## 3 · Verify debris capture and cure margins — INV-0013 and INV-0001\n\nA clear vacuum line can coexist with chips trapped between sheets. Collect and weigh escaped debris after separating mock stacks. Compare an inline flow switch to the paired pickup before pursuing the more complicated device. For sealant, a fast skin can hide a cold interface. Compare the paired witness against direct thermocouples and a qualified baseline in coupons. Both address plausible assembly operations. Neither is known to be needed on any particular 787 station. The 2025 filing also supports screening supplier readiness (INV-0089) separately.\n\nNo aircraft changes, maintenance instructions, qualification claims or recommended departure decisions. See [source register](../18_References/index.md) for scope and limitations.\n\n## 4 · Locate water at its source — INV-0017\n\n[FAA AD 2025-09-12](https://www.govinfo.gov/content/pkg/FR-2025-05-14/pdf/2025-08346.pdf) describes waterline coupling leaks and water reaching electronics equipment bays on certain 787s. A removable wick pair might identify a suspect joint on an isolated plumbing stand. Compare a simple dry blotter, an exposed wick plus shielded blank, and an electronic strip under condensation gradients. A dry strip cannot clear a joint. This experiment cannot replace mandated inspection or modification.\n",
     "links": [
       "PRB-0001",
       "PRB-0004",
@@ -8967,6 +8999,9 @@
       "DEC-0008",
       "DEC-0009",
       "DEC-0010",
+      "DEC-0011",
+      "DEC-0012",
+      "DEC-0013",
       "REV-ASM",
       "REV-SEA",
       "REV-TEC",
@@ -8975,11 +9010,18 @@
       "LAB-S2",
       "LAB-T2",
       "LAB-W2",
-      "LAB-CB2"
+      "LAB-CB2",
+      "R3-G3",
+      "R3-NX3",
+      "R3-NM3",
+      "R3-NP3",
+      "R3-NS3",
+      "R3-NA3"
     ],
     "status": "Investigating",
     "local": {
-      "round2.md": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/00_Executive_Summary/round2.md"
+      "round2.md": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/00_Executive_Summary/round2.md",
+      "round3.md": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/00_Executive_Summary/round3.md"
     }
   },
   "REV-ASM": {
@@ -9175,6 +9217,7 @@
       "LAB-CX3",
       "LAB-CX4",
       "LAB-CB2",
+      "R3-NP3",
       "QUE-C2"
     ],
     "status": "Investigating",
@@ -10590,7 +10633,10 @@
       "LAB-CX3",
       "LAB-CX4",
       "LAB-CB2",
+      "R3-IP3",
       "DEC-0010",
+      "R3-G3",
+      "R3-GA3",
       "QUE-C2"
     ],
     "status": "Awaiting Evidence",
@@ -10607,7 +10653,8 @@
       "../../07_Experiments_and_Simulations/C4-settings.csv": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/07_Experiments_and_Simulations/C4-settings.csv"
     },
     "action": "Use the seating event in every reference record. A manual paired log matches the ideal mechanism in the tested model.",
-    "source": "memory.md"
+    "source": "memory.md",
+    "update": "R3-IP3"
   },
   "PAT-US6234106": {
     "id": "PAT-US6234106",
@@ -10727,7 +10774,9 @@
       "PAT-US4195589",
       "PAT-US8800474",
       "PAT-US4222390",
-      "PAT-US5067250"
+      "PAT-US5067250",
+      "R3-G3",
+      "R3-GA3"
     ],
     "status": "Investigating",
     "local": {
@@ -10752,7 +10801,8 @@
     "title": "FAA AD 2020-17-13",
     "body": "Round two · see the linked report for examined passages, comparison and limits.\n\nhttps://www.govinfo.gov/content/pkg/FR-2020-09-03/pdf/2020-19387.pdf",
     "links": [
-      "LAB-CB2"
+      "LAB-CB2",
+      "R3-NS3"
     ],
     "status": "Investigating",
     "url": "https://www.govinfo.gov/content/pkg/FR-2020-09-03/pdf/2020-19387.pdf"
@@ -10781,6 +10831,7 @@
       "CIT-041272cfee04",
       "LAB-CX2",
       "DEC-0010",
+      "R3-G3",
       "QUE-C2"
     ],
     "status": "Awaiting Evidence",
@@ -10791,6 +10842,1160 @@
     },
     "action": "Do not buy tooling without distinct review counts, incremental catches and priced alternatives.",
     "source": "business.md"
+  },
+  "R3-G3": {
+    "id": "R3-G3",
+    "title": "Two independent ways to remember a hidden edge",
+    "body": "# G3-001 · Two independent ways to remember a hidden edge\n\n**Keep separate readings. Reject a rigid agreement linkage.** A hidden edge could be recorded before the next piece obscures it. When one stored reading slips, an independent reading from the other side can block false clearance. A stiff comparator can pull a bad reading and a good one toward each other. The gauge then creates its own apparent agreement.\n\n[Prior gauge](../round2/memory.md) · [Independent mechanical review](opposed-review.md) · [Patent screen](patentability.md) · [Model](../../scripts/round3_gauge.py) · [Schematic](../../08_Engineering_Drawings/G3-opposed.svg)\n\n## G3-002 · What is physically different?\n\nTwo removable transfer bars have separate seats at stops P and Q on an inert flat mockup. At the first event each follower contacts the same edge x from a different reference. Store A = x − P and B = Q − x on the two bars by separate brakes. Confirm each driving follower returns clear. Remove the original setting carriage. When the second edge y is presented, dock each bar back onto its own stop. A local tongue at each bar compares the new position with its frozen reference. The two overlap estimates are a = A − (y − P) and b = (Q − y) − B. A displacement of the removed carriage is immaterial if the stops stay fixed to the work.\n\n![Two independent gauges at the first and second seating](../../08_Engineering_Drawings/G3-opposed.svg)\n\nIn the preferred mock comparison, each tongue independently latches a local veto before the outputs interact. Two captive flags in separate planes cover different parts of a common display. Each must withdraw fully on its own local result for the entire indication to be visible. No force from one flag should travel through the other tongue. A return stroke must cover the display before clearing the results. Each failure to re-seat, identify the original stop, establish the edge, check separation or preserve the trial ID invalidates the pair. Use separate readouts and a recorded log as the cheaper baseline. Neither an aircraft design nor a proposed production release method.\n\n**What it cannot tell.** If a strip is absent or an operator touches the same wrong surface twice, two consistent readings can be worthless. The [787 cargo liner record](presence.md) concerns possible missing tape. There is no public evidence in that record of a short splice, shared pin, particular overlap requirement or need for this instrument. Only investigate the gauge if an actual sequential measurement problem is documented.\n\n## G3-003 · One bad channel\n\nLet m be the required minimum and e the largest absolute error in a healthy *complete* overlap estimate. If at least one channel remains healthy, requiring **both readings > m + e** implies that the true overlap exceeds m. Averaging loses that protection. Checking agreement may expose a fault, although a reading at the wrong edge can affect both channels equally.\n\nRun `python3 scripts/round3_gauge.py`. The first grid uses m = 3.00 and e = 0.03 in synthetic mm, with both channels independently taking errors from −0.03 to +0.03 by 0.01. True values are 2.80, 2.95, 3.00, 3.05 and 3.20. Each of seven scenarios has 245 combinations. Each cell below counts false clearances among the 98 strictly short cases. Values exactly at the limit are excluded from both error counts. These are constructed challenges. There are no measured incidence rates.\n\n|Injected measurement bias|Rail alone|Rail plus prior fork|One redocked bar A|Average of bars|Both must clear|Both plus agreement|\n|---|---:|---:|---:|---:|---:|---:|\n|None|0|0|0|0|0|0|\n|A slips +0.28|98|0|98|49|0|0|\n|B slips +0.28|0|0|0|49|0|0|\n|Old carrier moves +0.28|98|98|0|0|0|0|\n|Shared edge bias +0.28|98|98|98|98|98|98|\n|A +0.28 and B −0.28|98|0|98|0|0|0|\n|A +0.28 and B +0.25|98|0|98|98|84|77|\n\nEach row injects the listed bias in addition to the two bounded errors. The rail observes path A and follows its carrier. Its ideal fork always catches relative A slip exceeding 0.02 and moves with the rail. It cannot see an erroneous contact. The opposed bars ignore the carrier. The last column requires the readings to differ by at most 2e. In the clean row, among 98 strictly sufficient cases, the rail and single bar each held 14, averaging held six and the two-channel rule held 24. Requiring agreement did not change that clean count. Demand evidence that an additional channel pays for both the extra setup and these possible holds.\n\n## G3-004 · How an agreement check creates false passes\n\nThe [independent review](opposed-review.md) models two readings u and v before linkage contact. Each tongue has local stiffness k. A linkage of stiffness K opposes their disagreement. Set r = K/k. After coupling, a and b have the same mean and a − b = (u − v)/(1 + 2r). With a true overlap of 2.95, one channel biased by +0.30 and the other exact, r = 8 changes 3.25 and 2.95 to approximately 3.109 and 3.091. Even the tighter 0.020 agreement check in the review accepts them.\n\n**Derived bound.** If the linkage permits a final difference of d, the displacement of either tongue caused by the linkage is at most r × d. This follows from balancing k(a − u) against K(b − a). In this static model both outputs must exceed m + e + r × d for the original guarantee to follow. This assumes a known upper bound on r, no independent load on the linkage, no friction, no backlash, and readings taken at equilibrium. With exact r the smaller free reading is the smaller loaded one minus r times the observed absolute difference. Recovering it requires resolving a difference that shrinks as stiffness grows. At r = 8, a 0.01 error in the difference alone changes the correction by 0.08.\n\nThe second grid sets d = 0.06 and e = 0.03. At each stiffness ratio, combine four true overlaps (2.80, 2.95, 3.05, 3.20), seven healthy errors and 50 positive offsets from +0.01 to +0.50 on the other reading. For 700 short and 700 sufficient cases per ratio, each pair of counts is **false clearances / holds of sufficient overlaps**. The unlinked rule retains independent vetoes without a separate agreement limit. The linked rules both require agreement.\n\n|K/k|Linked|Linked with extra margin|Independent vetoes|\n|---:|---:|---:|---:|\n|0|0 / 623|0 / 623|0 / 100|\n|0.25|0 / 577|0 / 589|0 / 100|\n|1|3 / 448|0 / 529|0 / 100|\n|2|72 / 280|0 / 451|0 / 100|\n|4|230 / 0|0 / 447|0 / 100|\n|8|248 / 0|0 / 700|0 / 100|\n\nEven when r = 0 the linked decision checks agreement, explaining extra holds. The guarded design can appear perfect by withholding every reading. A decision is useful only if both error directions and recovery effort are acceptable. No reason to prefer the linkage survived this comparison.\n\n## G3-005 · Cheapest decision experiment\n\nUse two ordinary transfer gauges, a separate fixed optical scale in the work plane and a pair of synchronized position records. First show that a single measured channel actually shifts after release. In blind trials compare an event log, two separately recorded readings and the isolated flags. Repeat the flag trial with one deliberately loaded flag, a shared obstruction, a shifted stop pair and different workpiece slopes. Measure each tongue before and during readout. Require proof of independent registration or report a hold. A single invalid sequence displaying sufficient overlap eliminates that design. A simple log matching detection and time eliminates the proposed hardware. The [earlier economic hurdle](../round2/business.md) must be recalculated for two seats and two setups. No measured incremental benefit exists.\n\nAI investigation dated 2026-12-28. Distinct prior-art risks for the physical stop, redundant sensors, slotted limit check and conditional output appear in the linked reviews. For another application, consider training fixtures for sequential gasket placement before a cover hides the first edge. Verify a real task and access constraint first.\n",
+    "links": [
+      "LAB-C4",
+      "LAB-CX4",
+      "LAB-CB2",
+      "R3-GR3",
+      "R3-IP3",
+      "R3-GA3",
+      "BRF-0787",
+      "R3-NP3",
+      "QUE-G3",
+      "REJ-G3"
+    ],
+    "status": "Awaiting Evidence",
+    "local": {
+      "../round2/memory.md": "#LAB-C4",
+      "opposed-review.md": "#R3-GR3",
+      "patentability.md": "#R3-IP3",
+      "../../scripts/round3_gauge.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/scripts/round3_gauge.py",
+      "../../08_Engineering_Drawings/G3-opposed.svg": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/08_Engineering_Drawings/G3-opposed.svg",
+      "presence.md": "#R3-NP3",
+      "../round2/business.md": "#LAB-CB2"
+    },
+    "action": "Prefer independent vetoes. A rigid comparison can pull the good channel toward the bad one.",
+    "source": "opposed.md"
+  },
+  "CIT-f37ce295bf33": {
+    "id": "CIT-f37ce295bf33",
+    "title": "first published gauge version",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory.md",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory.md"
+  },
+  "CIT-4cc544e54c8a": {
+    "id": "CIT-4cc544e54c8a",
+    "title": "independent review",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory-review.md",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory-review.md"
+  },
+  "CIT-7408bb887c4f": {
+    "id": "CIT-7408bb887c4f",
+    "title": "35 USC 102(a) and (b)",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.law.cornell.edu/uscode/text/35/102",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.law.cornell.edu/uscode/text/35/102"
+  },
+  "CIT-c872c12861d4": {
+    "id": "CIT-c872c12861d4",
+    "title": "EPC Article 54",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.epo.org/en/legal/epc/2020/a54.html",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.epo.org/en/legal/epc/2020/a54.html"
+  },
+  "CIT-d53dfedca1bc": {
+    "id": "CIT-d53dfedca1bc",
+    "title": "Article 55",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.epo.org/en/legal/epc/2020/a55.html",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.epo.org/en/legal/epc/2020/a55.html"
+  },
+  "CIT-0ec5d68f7f40": {
+    "id": "CIT-0ec5d68f7f40",
+    "title": "USPTO's revised guidance, November 28, 2025",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21457.pdf",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21457.pdf"
+  },
+  "PAT-US20020166251": {
+    "id": "PAT-US20020166251",
+    "title": "Jones US20020166251A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20020166251",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20020166251"
+  },
+  "PAT-US11951581": {
+    "id": "PAT-US11951581",
+    "title": "Kosmek US11951581",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/11951581",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/11951581"
+  },
+  "PAT-US12076889": {
+    "id": "PAT-US12076889",
+    "title": "Kosmek US12076889",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/12076889",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/12076889"
+  },
+  "PAT-US9796358": {
+    "id": "PAT-US9796358",
+    "title": "Castell US9796358",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/9796358",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/9796358"
+  },
+  "PAT-US6810569": {
+    "id": "PAT-US6810569",
+    "title": "Visteon US6810569",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/6810569",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/6810569"
+  },
+  "PAT-US4317424": {
+    "id": "PAT-US4317424",
+    "title": "Boeing US4317424",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/4317424",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/4317424"
+  },
+  "PAT-US9272792": {
+    "id": "PAT-US9272792",
+    "title": "US9272792",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/9272792",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/9272792"
+  },
+  "CIT-1f3d7b7e9c10": {
+    "id": "CIT-1f3d7b7e9c10",
+    "title": "US4317424, USPTO PDF",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4317424",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4317424"
+  },
+  "CIT-5f739ecc36ea": {
+    "id": "CIT-5f739ecc36ea",
+    "title": "US9272792, USPTO PDF",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9272792",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9272792"
+  },
+  "PAT-US20220048148": {
+    "id": "PAT-US20220048148",
+    "title": "US20220048148A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20220048148",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20220048148"
+  },
+  "CIT-0947f1ea794e": {
+    "id": "CIT-0947f1ea794e",
+    "title": "US11951581B2",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11951581",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11951581"
+  },
+  "PAT-US20220227025": {
+    "id": "PAT-US20220227025",
+    "title": "US20220227025A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20220227025",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20220227025"
+  },
+  "CIT-fd870298898d": {
+    "id": "CIT-fd870298898d",
+    "title": "US12076889B2",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12076889",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12076889"
+  },
+  "PAT-US20160280183": {
+    "id": "PAT-US20160280183",
+    "title": "US20160280183A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20160280183",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20160280183"
+  },
+  "PAT-US20090205215": {
+    "id": "PAT-US20090205215",
+    "title": "US20090205215A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20090205215",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20090205215"
+  },
+  "PAT-US7984560": {
+    "id": "PAT-US7984560",
+    "title": "US7984560B2",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7984560",
+    "links": [
+      "R3-IP3",
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7984560"
+  },
+  "CIT-b61b32a8b8fe": {
+    "id": "CIT-b61b32a8b8fe",
+    "title": "MPEP 2131",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.uspto.gov/web/offices/pac/mpep/s2131.html",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.uspto.gov/web/offices/pac/mpep/s2131.html"
+  },
+  "CIT-d283460bb097": {
+    "id": "CIT-d283460bb097",
+    "title": "35 USC 103",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.law.cornell.edu/uscode/text/35/103",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.law.cornell.edu/uscode/text/35/103"
+  },
+  "CIT-171e89767022": {
+    "id": "CIT-171e89767022",
+    "title": "MPEP 2143",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.uspto.gov/web/offices/pac/mpep/s2143.html",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.uspto.gov/web/offices/pac/mpep/s2143.html"
+  },
+  "CIT-e25f8a57ea28": {
+    "id": "CIT-e25f8a57ea28",
+    "title": "35 USC 112",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.law.cornell.edu/uscode/text/35/112",
+    "links": [
+      "R3-IP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.law.cornell.edu/uscode/text/35/112"
+  },
+  "R3-IP3": {
+    "id": "R3-IP3",
+    "title": "Is the locator gauge worth a patent filing?",
+    "body": "# IP3-001 · Is the locator gauge worth a patent filing?\n\n**Decision on 2026-12-28 — decline a filing recommendation.** The base mechanism is already public, several essential functions have close earlier disclosures, and this project has no documented human conception of the technical features. This is an AI-generated screening exercise. It gives no rights opinion.\n\n[Transfer and clamp evidence](transfer-art.md) · [New geometry](opposed.md) · [Independent attack](opposed-review.md) · [Earlier proposal](../round2/memory.md)\n\n## IP3-002 · What the public already has\n\nThe [first published gauge version](https://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory.md) describes capture before withdrawal, gating the next seating, checking against a second retained window through readout, and invalidation on a lost position. Its [independent review](https://github.com/JaredVogler2/Agnetic_aircraft/blob/d550d4ca437ef2daa1a789d41e5891225901c4ae/06_Technical_Development/round2/memory-review.md) gives the unloaded proof stroke, comparison tongue and key preventing recapture. The commit carries 2026-12-28 08:28:16 UTC. This is authorship metadata. Establish first public access independently before relying on a date. The owner also directed publication of this round. Both releases matter.\n\n- [35 USC 102(a) and (b)](https://www.law.cornell.edu/uscode/text/35/102) addresses prior public disclosures and conditional exceptions. The US one-year exception for certain inventor-originated disclosures depends on facts including the source of the subject matter. There is no established grace-period entitlement here. Do not derive a safe filing deadline from the commit.\n- [EPC Article 54](https://www.epo.org/en/legal/epc/2020/a54.html) includes prior public disclosures. [Article 55](https://www.epo.org/en/legal/epc/2020/a55.html) has narrow abuse and exhibition provisions. This record offers no evidence of either. A public disclosure may foreclose European protection for what it teaches.\n- The [USPTO's revised guidance, November 28, 2025](https://www.govinfo.gov/content/pkg/FR-2025-11-28/pdf/2025-21457.pdf) rescinds the February 2024 guidance. Only natural persons may be inventors. The relevant question is which natural person conceived the claimed invention. The repository documents human objectives and research direction. It does not document a person's definite conception of this mechanism. Repository ownership, funding, requesting research or pressing publish cannot establish that fact alone. Preserve any genuine earlier sketches, contributors, dates, employment terms and assignments separately for counsel.\n\n## IP3-003 · Claim exercise A, mechanical memory\n\nA mock claim for searching would require a first edge follower setting a comparison tongue, a separate fork independently clamped about a vane at the tongue tip before tongue braking, a withdrawal cam applying the brake before decoupling the follower, a return stop confirming actual withdrawal, and a latched shutter blocking a second-edge reading on either a missing return or a vane departure during transfer through readout. Reset would cover the scale before releasing either stored setting.\n\n|Limitation|Evidence against a broad reading|Residual question|\n|---|---|---|\n|1. Contact, lock, withdraw, preserve a dimension|[Jones US20020166251A1](https://patents.justia.com/patent/20020166251), claim 1 and ¶0044, gives the screw-locked spring rod and external measurement.|Can the stored end be observed independently of its driver?|\n|2. Establish the allowed deviation from the current setting and monitor it|[Kosmek US11951581](https://patents.justia.com/patent/11951581), claims 1 and 3, teaches a stored inductive range and monitoring while clamped.|The proposed passive fork references the working tip before braking. Its preload can change the reading.|\n|3. Change support then challenge retention before use|[Kosmek US12076889](https://patents.justia.com/patent/12076889), claims 1, 3, 4, covers a reduced magnetic force test and reuse history.|This test concerns a mold. The gauge senses released tip motion, including brake engagement.|\n|4. Sequence a release through two conditions|[Castell US9796358](https://patents.justia.com/patent/9796358), claim 1, requires secondary and primary actuation via a coupling spur. [Visteon US6810569](https://patents.justia.com/patent/6810569), claims 1–3, supports withholding workstation release until proof is obtained.|Requiring a separate return stop to confirm actual decoupling may reduce false indications from handle motion alone.|\n|5. Remember even temporary departure|[Boeing US4317424](https://patents.justia.com/patent/4317424), claims 1–5, and [US9272792](https://patents.justia.com/patent/9272792), claims 1, 2, 7, 10–11, teach retained mechanical evidence of prior motion.|A two-sided trip tied to the stored coordinate is narrower than a fixed trip. Mirroring one trip is a straightforward alternative.|\n|6. Require a valid pair and erase on abort|The earlier public C4-003 and CX4-005 texts disclose this sequence.|A different cam profile deserves attention if it creates a demonstrable new effect.|\n\n**Drawing evidence.** Boeing is the assignee on the cover of [US4317424, USPTO PDF](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4317424). PDF page 2, Figs. 2–5, shows a spaced short arm and amplified movement releasing flag 24 from clip 32. The retainer does not restore the flag just because the input returns. Claim 1 specifies a crank, flag arm and retainer. Claim 2 adds adjustment, 3 the spring clip, 4–5 the torque limiter cam plate. Claim 1 is broader than the torque application. Filed 1980 and issued 1982, it is beyond an ordinary US utility term. The disclosure remains relevant. A historic Boeing patent supplies no evidence of current buying interest.\n\n[US9272792, USPTO PDF](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9272792), sheet 2, Figs. 2a–b, shows retained ball 15a passing into enclosure 21. Claim 1 requires aircraft landing gear, release permitting the indicator to fall and inhibited return. The drawing gives no means for setting the threshold from a newly sensed edge. The description identifies PCT/GB2011/052182 and UK priority GB1019928.9.\n\n## IP3-004 · Claim versions and families\n\nI compared the publication and grant text of claim 1 for each pair below. The comparisons use Justia transcriptions. I checked the Kosmek front pages against USPTO scans. A wording change alone cannot establish an examiner's reason for allowance.\n\n|Published application → grant|Change or continuity|\n|---|---|\n|[US20220048148A1](https://patents.justia.com/patent/20220048148) → [US11951581B2](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11951581)|Both use the coil, inductance measurement, stored band and abnormality detection. The grant front page gives JP 2018-145685, PCT/JP2019/029185, WO2020/026933 and US 17/263,234.|\n|[US20220227025A1](https://patents.justia.com/patent/20220227025) → [US12076889B2](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12076889)|The weak magnetization, separation and peeling test appear in both. JP 2019-102544, PCT/JP2020/016241, WO2020/241090 and US 17/614,042. Same inventor and assignee as the preceding document, separate filings.|\n|[US20160280183A1](https://patents.justia.com/patent/20160280183) → [US9796358B2](https://patents.justia.com/patent/9796358)|The granted text expressly describes key removal and requires the coupling spur to actuate both mechanisms. A generic two-stage action misses those restrictions.|\n|[US20090205215A1](https://patents.justia.com/patent/20090205215) → [US7984560B2](https://patents.justia.com/patent/7984560)|The grant describes predetermined quick-setting adhesive at an overlap that remains at bore diameter and a C-clip sequence. A spring lock alone cannot be read as the full granted method.|\n\n## IP3-005 · Claim exercise B, references on opposite sides\n\nA different test claim would place two detachable, independently braked length carriers against different work-mounted stops on opposite sides of an edge, freeze complementary distances at first seating, require separate contact with each original stop after withdrawal, and allow a live comparison only when both carrier tongues indicate sufficient overlap. A dependent feature could use the sum of retained lengths against the re-seated stop spacing to inhibit display on disagreement. A second dependent feature could block a reading unless independent withdrawal witnesses have both changed state since capture.\n\nThe [geometry review](opposed-review.md) attacks the span comparison. A second ordinary transfer bar and a straight scale implement much of this arrangement. The most persuasive response would be evidence of a specific mechanical interaction that removes a hidden measurement error at matched access and force. No such evidence has been collected.\n\n## IP3-006 · Legal and technical disposition\n\n**Novelty.** [MPEP 2131](https://www.uspto.gov/web/offices/pac/mpep/s2131.html) calls for examining each element as arranged in a single prior disclosure, including inherent features. I did not identify one external document in this limited sample disclosing every specific element of either sketch. The project's earlier public text itself is particularly close to A. Search incompleteness and the date of each contribution preclude a favorable conclusion.\n\n**Obviousness.** [35 USC 103](https://www.law.cornell.edu/uscode/text/35/103) and [MPEP 2143](https://www.uspto.gov/web/offices/pac/mpep/s2143.html) make the rationale for combining references important. A transferred bar can slip when the driver releases. That gives a metrology designer a reason to reference its setting, detect excursions through withdrawal and withhold a reading after a trip. Jones, Kosmek's monitored range and Boeing's retained flag give concrete ways to do this. Their machines differ, but the shared problem is determining whether a prior mechanical state was lost. Adapting a noncontact sensor to an attached flag could disturb the very setting being observed. Demonstrating unexpectedly low contact disturbance under blind comparison would strengthen the engineering case. Adding a second bar to catch one bad reading also has a predictable redundancy benefit. Combination risk is high for both.\n\n**Disclosure and scope.** [35 USC 112](https://www.law.cornell.edu/uscode/text/35/112) raises separate questions of supporting the claimed scope and defining the boundaries. No drawings here establish a manufacturable latch force, repeatable datum, guaranteed capture of arbitrarily short excursions or applicability on curved joints. A working prototype is an evidence priority for this project. It is not a universal legal prerequisite for filing.\n\n**Freedom to operate and ownership.** No active-claim clearance, chain-of-title opinion or valuation. A valid narrow improvement could still be covered by others' claims. US file histories, coverage outside the US, continuations, abandoned files, fees, reissues, assignments and equivalent product catalogs remain open. Two EPO Register requests returned 403, Google WO pages 503 and a USPTO Open Data Portal application request 401. No status inference follows. The screen included US classes 116/294, 73/492, 116/203 and adjacent indicators, with searches for retained, shock, small motion, position, torque trip and impact. See the parallel review's class, assignee and citation trail. Before any spend, obtain an actual measurement problem and independent human conception evidence.\n",
+    "links": [
+      "LAB-C4",
+      "R3-G3",
+      "R3-GA3",
+      "R3-GR3",
+      "DEC-0011",
+      "CIT-f37ce295bf33",
+      "CIT-4cc544e54c8a",
+      "CIT-7408bb887c4f",
+      "CIT-c872c12861d4",
+      "CIT-d53dfedca1bc",
+      "CIT-0ec5d68f7f40",
+      "PAT-US20020166251",
+      "PAT-US11951581",
+      "PAT-US12076889",
+      "PAT-US9796358",
+      "PAT-US6810569",
+      "PAT-US4317424",
+      "PAT-US9272792",
+      "CIT-1f3d7b7e9c10",
+      "CIT-5f739ecc36ea",
+      "PAT-US20220048148",
+      "CIT-0947f1ea794e",
+      "PAT-US20220227025",
+      "CIT-fd870298898d",
+      "PAT-US20160280183",
+      "PAT-US20090205215",
+      "PAT-US7984560",
+      "CIT-b61b32a8b8fe",
+      "CIT-d283460bb097",
+      "CIT-171e89767022",
+      "CIT-e25f8a57ea28",
+      "QUE-G3"
+    ],
+    "status": "Awaiting Evidence",
+    "local": {
+      "transfer-art.md": "#R3-GA3",
+      "opposed.md": "#R3-G3",
+      "opposed-review.md": "#R3-GR3",
+      "../round2/memory.md": "#LAB-C4"
+    },
+    "action": "Defer filing. Earlier public disclosure, human conception and strong combination risks remain unresolved.",
+    "source": "patentability.md"
+  },
+  "CIT-eba43ef1be7f": {
+    "id": "CIT-eba43ef1be7f",
+    "title": "FAA record",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.govinfo.gov/content/pkg/FR-2025-02-04/pdf/2025-02143.pdf",
+    "links": [
+      "R3-NX3",
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-02-04/pdf/2025-02143.pdf"
+  },
+  "PAT-US8043449": {
+    "id": "PAT-US8043449",
+    "title": "Boeing US8043449",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8043449",
+    "links": [
+      "R3-NX3",
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8043449"
+  },
+  "CIT-8416ddf263a0": {
+    "id": "CIT-8416ddf263a0",
+    "title": "layout symmetries",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://doi.org/10.1109/tcad.2016.2561970",
+    "links": [
+      "R3-NX3"
+    ],
+    "status": "Investigating",
+    "url": "https://doi.org/10.1109/tcad.2016.2561970"
+  },
+  "CIT-297d56217911": {
+    "id": "CIT-297d56217911",
+    "title": "trend-free factorial experiments",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://doi.org/10.1007/bf02613518",
+    "links": [
+      "R3-NX3"
+    ],
+    "status": "Investigating",
+    "url": "https://doi.org/10.1007/bf02613518"
+  },
+  "CIT-4901bdeb6396": {
+    "id": "CIT-4901bdeb6396",
+    "title": "row-column design abstract",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://doi.org/10.1111/rssb.12305",
+    "links": [
+      "R3-NX3"
+    ],
+    "status": "Investigating",
+    "url": "https://doi.org/10.1111/rssb.12305"
+  },
+  "R3-NX3": {
+    "id": "R3-NX3",
+    "title": "Eight bond specimens instead of sixteen",
+    "body": "# NX3-001 · Eight bond specimens instead of sixteen\n\n**First new experiment to try, using loose coupons.** The [787 glazing review](materials.md) proposes a 16-site laboratory array to test whether two process changes interact. This alternative uses eight sites per pressing and still cancels an additive spatial bias that is any polynomial of total degree up to three. It sacrifices replication and the precision of the interaction estimate. No flight-window properties are predicted. The [FAA record](https://www.govinfo.gov/content/pkg/FR-2025-02-04/pdf/2025-02143.pdf) identifies a witness elimination and process changes. It gives no evidence that this particular interaction occurred or that these tests would have prevented it.\n\n[Reproduction script](../../scripts/round3_sparse.py) · [Regression tests](../../tests/test_round3.py) · [Layout sheet](../../07_Experiments_and_Simulations/NX3-layout.csv)\n\n## NX3-002 · Empty the corners and center\n\nFor a benchtop experiment, let each coordinate take one of −3, −1, +1, +3 in arbitrary pitch units. Keep only cells with unequal absolute coordinates. Use preparation A1 on rows x > 0 and A0 on rows x < 0. Use B1 on columns y = −3 and +1 and B0 on the other two. Each occupied cell tests one independent joint between the indicated preparations. Keep the labels with the two grip shoes. A run with a dropped or transposed specimen requires investigation. In a second pressing swap the A assignments only, using fresh specimens. The layout sheet records both runs.\n\n|Row x / column y|−3|−1|+1|+3|\n|---|---|---|---|---|\n|−3|·|00|01|·|\n|−1|01|·|·|00|\n|+1|11|·|·|10|\n|+3|·|10|11|·|\n\nThe original outer-versus-inner assignments cannot simply be thinned. An exhaustive search of all 256 four-site, 1,296 eight-site and 256 twelve-site equal-replication subsets of that fixed design found zero that cancel every polynomial term through degree three. This is a result for nested subsets with equal within-group weights only. Reassigning the preparations makes an eight-site solution possible. No minimum-size or uniqueness claim.\n\n## NX3-003 · Why the change works\n\nUse the difference of cell means D = mean(11) − mean(10) − mean(01) + mean(00). This estimates the interaction on the chosen response scale. A positive sign means matching bits. The four positive sites form a square centered on the origin. The four negative sites form its mirror. Each square has equal count and the same second moments, and each contains diametrically opposite pairs. Thus constant, linear, quadratic and cubic spatial terms cancel separately in D. Each row and column also contains one sign of each kind, so any sum of a pure row and a pure column effect cancels. The main effects do not share all these protections.\n\nThe [script](../../scripts/round3_sparse.py) checks all ten monomials exactly. For degree four the bias coefficients for y⁴, xy³, x²y², x³y and x⁴ are respectively 0, −48, 0, +48 and 0. A field x³y/8 alone produces a false +6 interaction. The 16-site arrangement cancels that particular term, but its x²y² term can fail where the sparse layout succeeds. With a perfectly repeatable additive field, swapping A alone inverts the sign of the bias and averaging the two D values removes it. A changing field, nonlinearity such as a response ceiling, or an interaction between position and treatment can defeat the result.\n\n**Important cheaper control.** Two mirrored four-site runs also remove a perfectly stable additive field. The eight-site version earns its extra specimens only when within-run rejection of a changing low-order gradient or duplicate observations matter. Compare all three. Maintain equivalent platen loading with separately identified inert spacers if fixture mechanics demand it. Check that empty cells or spacers do not change local boundary conditions. Equalize time to press and randomize handling. A treatment effect confounded with the row sequence remains possible.\n\n## NX3-004 · Precision, money and the kill test\n\nFor independent errors of variance σ² per coupon, D has variance 4σ²/n for n observations per treatment pair. At two versus four per pair this is 2σ² versus σ² per pressing. The standard error therefore grows by √2. Two independent reversed pressings halve each variance. Shared carrier or batch effects invalidate these simple numbers. Repeating enough sparse runs to recover equal independent precision can consume the entire coupon saving.\n\nAt an illustrative $25 per specimen, 16 instead of 32 across two reversed pressings saves at most $400 per investigation, before rework, spacers and setup. Ten such investigations produce at most $4,000 of specimen savings over the full design. Two mirrored four-site runs cost $200 less than the eight-site design at that price. There is no evidence of Boeing's costs, volumes or interest in purchasing a carrier.\n\nFirst blind the analysis to prepared position fields on inert coupons. Compare the three patterns at equal total specimen budget, then at equal press cycles. Include changing saddle bias, switched fourth-order bias, saturation, a swapped identity and independently prepared lots. Report interval width, invalid runs, total cost and time as well as error against the separately known injected effect. Terminate dedicated tooling if ordinary indexed loose specimens give equal recovery and traceability. No change to required witnesses or qualification procedures.\n\n## NX3-005 · Ownership question\n\nThe physical version could use a removable mask admitting only the eight shoes, two alternative keyed row combs, and a captive bridge released only after both machine grips seat. Earlier [Boeing US8043449](https://patents.justia.com/patent/8043449) already teaches alignment of overlapping specimens in fixture cavities. The [coupon review](materials.md) compares its claims and other gripping and witness references. A printed map and serialized loose pairs are practical design-arounds. The placement calculation is readily separated from any apparatus.\n\nSearches on Crossref for common-centroid layout, nonlinear gradients and trend-free row-column factorial designs found [layout symmetries](https://doi.org/10.1109/tcad.2016.2561970) and [trend-free factorial experiments](https://doi.org/10.1007/bf02613518) by title, plus a [row-column design abstract](https://doi.org/10.1111/rssb.12305) explicitly addressing main effects and interactions. A second higher-order query was rate limited. These leads support searching adjacent design fields. They do not establish this exact pattern or an original mathematical discovery. No broad ownership claim. This AI-generated research is dated 2026-12-28.\n",
+    "links": [
+      "R3-NM3",
+      "BRF-0787",
+      "DEC-0013",
+      "CIT-eba43ef1be7f",
+      "PAT-US8043449",
+      "CIT-8416ddf263a0",
+      "CIT-297d56217911",
+      "CIT-4901bdeb6396",
+      "QUE-NX3"
+    ],
+    "status": "Awaiting Experimentation",
+    "local": {
+      "materials.md": "#R3-NM3",
+      "../../scripts/round3_sparse.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/scripts/round3_sparse.py",
+      "../../tests/test_round3.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/tests/test_round3.py",
+      "../../07_Experiments_and_Simulations/NX3-layout.csv": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/07_Experiments_and_Simulations/NX3-layout.csv"
+    },
+    "action": "Try eight loose specimens in a blinded comparison. Include press drift and equal-cost controls.",
+    "source": "sparse.md"
+  },
+  "CIT-7b8701f75559": {
+    "id": "CIT-7b8701f75559",
+    "title": "FAA AC 25.775-1, §§5–6",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_775-1.pdf",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_775-1.pdf"
+  },
+  "PAT-US7497115": {
+    "id": "PAT-US7497115",
+    "title": "Airbus España US7497115, claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7497115",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7497115"
+  },
+  "PAT-US4393700": {
+    "id": "PAT-US4393700",
+    "title": "US4393700, claims 1–4",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/4393700",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/4393700"
+  },
+  "PAT-US7426856": {
+    "id": "PAT-US7426856",
+    "title": "US7426856, claims 1 and 10",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7426856",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7426856"
+  },
+  "CIT-db45a51a2a26": {
+    "id": "CIT-db45a51a2a26",
+    "title": "NIST factorial designs",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm"
+  },
+  "CIT-24d147b36ff8": {
+    "id": "CIT-24d147b36ff8",
+    "title": "blocking",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm"
+  },
+  "CIT-c787255da850": {
+    "id": "CIT-c787255da850",
+    "title": "parallel adhesion measurements",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://doi.org/10.1021/acscentsci.1c00414",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://doi.org/10.1021/acscentsci.1c00414"
+  },
+  "CIT-5260f782a5b8": {
+    "id": "CIT-5260f782a5b8",
+    "title": "common-centroid circuit layouts",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://doi.org/10.1109/TCAD.2012.2226457",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://doi.org/10.1109/TCAD.2012.2226457"
+  },
+  "CIT-2d2dc7543ec1": {
+    "id": "CIT-2d2dc7543ec1",
+    "title": "NASA's pre-bond study",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://ntrs.nasa.gov/citations/20190001860",
+    "links": [
+      "R3-NM3"
+    ],
+    "status": "Investigating",
+    "url": "https://ntrs.nasa.gov/citations/20190001860"
+  },
+  "R3-NM3": {
+    "id": "R3-NM3",
+    "title": "787 No. 1 glazing — A removable coupon array for paired process changes",
+    "body": "# 787 No. 1 glazing — A removable coupon array for paired process changes\n\n**Decision — try loose coupons first.** A laboratory fixture may help engineers distinguish a bad combination of two process changes from a spatial bias in the press. Its commercial case rests on whether it preserves sample identity and reduces repeat investigations enough to outperform equally well designed loose specimens. No buyer interest, validated performance or patentability is established.\n\n## NM3-001 — What the FAA actually found\n\n[FAA AD 2025-01-09, unsafe condition, required actions and cost tables](https://www.govinfo.gov/content/pkg/FR-2025-02-04/pdf/2025-02143.pdf) identifies elimination of a witness test specimen and process changes affecting main bondline strength. Certain No. 1 flight compartment windows risk failing bird impact resistance requirements, with spalling hazardous to the crew. The AD covers 787-8, -9 and -10 airplanes and identifies affected windows by part and serial number. Its replacement and installation restrictions stand regardless of any laboratory result.\n\nThe public account does not identify the changed operations, disclose the bond system or establish that two surface treatments interacted. [FAA AC 25.775-1, §§5–6](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25_775-1.pdf) gives general background on glazing plies and interlayer coupling. The first feasibility question is whether two upstream conditions can actually be varied separately with traceable baseline materials. Drop this application if they cannot. A retained conventional witness and independent signoff for any change to witness requirements address the documented problem more directly. This additional diagnostic would only investigate proposed changes before release.\n\n## NM3-002 — Physical mechanism\n\nOn an inert polymer mockup, prepare one family of coupon halves on four row carriers and the mating family on four column carriers. For each family use candidate preparation at the outer two positions and reference preparation at the inner two. Each carrier holds four individual halves by their free ends. At each of 16 intersections one pair forms a mechanically separate overlap. No strip spans adjacent joints. Control thickness, material batch, elapsed time and press cycle. Measure individual destructive responses and record failure locations.\n\nEach intersection has a detachable shuttle with two opposed grip shoes, one delivered by each carrier. A captive sliding bridge joins the shoes for transport. Each shoe depresses a separate blocking pin so the bridge can latch only when both shoes are seated. The bridge captures both indexed preparation tags and the station number. The tester grips both shoes before retracting the bridge, keeping removal force off the bond and the bridge out of the measurement load path. Check parasitic forces with unbonded blanks. A seated shoe cannot establish correct preparation or even adhesive presence.\n\nFor a second independent pressing, a keyed alternate comb exchanges inner and outer **row assignments only**, keeping column assignments and platen coordinates fixed. Rotating the original pattern 180° would leave it unchanged. The narrow engineering question is whether this physical exchange plus paired transfer prevents transposition and handling damage through both runs. The array measures an interaction in destructive response. Unlike a surface droplet or cure indicator, it requires both mating halves.\n\n## NM3-003 — Existing work that could defeat the idea\n\n| Source | Threat and remaining distinction |\n|---|---|\n| [Boeing US8043449, claims 1, 3–4, 15, 21](https://patents.justia.com/patent/8043449) | Two fixture members locate overlapping halves in cavities with alignment and separation features. Adjacent pockets, a shim and pin are already described. A new layout could still use those features. Focus any further search on the two-shoe handoff and reindexing mechanism. |\n| [Airbus España US7497115, claim 1](https://patents.justia.com/patent/7497115) | A representative bonded witness uses a frangible neck and partial release film. A detached laboratory array may reproduce actual production conditions less faithfully. |\n| [US4393700, claims 1–4](https://patents.justia.com/patent/4393700) | Staggered fractures in opposing glass sheets enable interlayer detachment measurements. Measuring glazing adhesion is established. |\n| [US7426856, claims 1 and 10](https://patents.justia.com/patent/7426856) | Opposed magnetic grips and force measurement for bonded optical elements weaken a general removable-grip claim. |\n\n[NIST factorial designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm), [blocking](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm), [parallel adhesion measurements](https://doi.org/10.1021/acscentsci.1c00414) and [common-centroid circuit layouts](https://doi.org/10.1109/TCAD.2012.2226457) make sophisticated positioning an obvious engineering avenue to investigate. No broad claim to factorial testing or a symmetric array is warranted. This US claim and literature screen leaves foreign families, other transfer fixtures and legal status unresolved.\n\n## NM3-004 — Cheaper alternatives\n\nUse independently marked loose coupon pairs in the identical pattern, with a second person verifying assignments before pressing. Also test randomized complete blocks at equal specimen count. For a different mechanism, screen each surface before joining using optical measurements. [NASA's pre-bond study](https://ntrs.nasa.gov/citations/20190001860) concerns composites and supplies no glazing thresholds. Optical screening could isolate a single bad surface economically but miss incompatibility revealed only after mating.\n\n## NM3-005 — Reproducible falsification\n\nRun `python3 scripts/round3_materials.py` from the repository root ([source](../../scripts/round3_materials.py)). All values are synthetic. For binary routes A and B and arbitrary response units use\n\n    Y = 100 − 4A − 4B + I·A·B + P(x,y)\n    D = mean(Y11) − mean(Y10) − mean(Y01) + mean(Y00)\n\nAt coordinates −3, −1, 1, 3 the signed weights +1, −1, −1, +1 have zero sum and first moment. Thus the interaction contrast cancels an additive spatial monomial if either exponent is zero or one. The script checks all ten terms through total degree three. Individual main effects lack this protection.\n\n| Synthetic challenge | Observed D |\n|---|---|\n| Saddle −2xy, no interaction | Simple 2×2 at ±1 gives −8. Balanced 4×4 gives 0. |\n| Same saddle, I = −6 | Balanced 4×4 gives −6. |\n| Stable −x²y²/8, I = 0 | Forward −8, exchanged +8, paired mean 0. |\n| Bias changes sign as rows exchange, I = 0 | Paired mean −8. Reindexing fails. |\n| Response ceiling 96, no spatial bias, I = 0 | False interaction −4. |\n\nA missing site suppresses calculation. Examine each result before averaging. A weak joint, clipping, changed failure mode or disagreement across runs needs separate investigation. Zero interaction can coexist with two harmful main effects. The model proves no relationship to impact performance.\n\n## NM3-006 — Pilot and purchasing hurdle\n\nBlind three independent material lots and two operators per lot to coded mock conditions. Each operator runs two 16-site pressings per lot per method, yielding 192 joints per method. Randomize method order. Include single-factor changes, paired changes, blanks and deliberate tag challenges in separate documented trials. Record mix-ups, handling damage, repeat studies, elapsed labor and anomalous results. Treat lots and press cycles as replication units. Stop on undetected swaps, systematic fixture bias or no incremental advantage over loose pairs.\n\nThe FAA estimated $21.25 per airplane for identification across 152 US airplanes and $105,420 per affected window including $104,060 parts. Replacement quantity was unknown. Neither amount is an attainable saving from this proposal.\n\nIllustrative first-year budget for ten change investigations assumes $3,000 tooling, 28 additional coupons per investigation versus four at $25 each, and $100 extra setup per investigation. Total increment is $11,000. At $4,000 net per avoided repeat, three of ten investigations must avoid a repeat to break even. Against 32 loose coupons with equal setup, only tooling remains, requiring $300 per investigation in measured incremental benefit. One avoided $4,000 repeat would cover that annual hurdle. At zero avoided repeats and equal labor the fixture loses $3,000. Obtain actual change frequency and repeat costs before fabrication.\n",
+    "links": [
+      "R3-NX3",
+      "R3-NA3",
+      "BRF-0787",
+      "CIT-eba43ef1be7f",
+      "CIT-7b8701f75559",
+      "PAT-US8043449",
+      "PAT-US7497115",
+      "PAT-US4393700",
+      "PAT-US7426856",
+      "CIT-db45a51a2a26",
+      "CIT-24d147b36ff8",
+      "CIT-c787255da850",
+      "CIT-5260f782a5b8",
+      "CIT-2d2dc7543ec1",
+      "QUE-NX3"
+    ],
+    "status": "Investigating",
+    "local": {
+      "../../scripts/round3_materials.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/scripts/round3_materials.py"
+    },
+    "action": "Measure repeat investigations, handling bias and transpositions before adding a carrier.",
+    "source": "materials.md"
+  },
+  "CIT-00485ad8af46": {
+    "id": "CIT-00485ad8af46",
+    "title": "FAA AD 2026-20-01, 91 FR 61116, effective November 2, 2026",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.govinfo.gov/content/pkg/FR-2026-09-28/pdf/2026-19754.pdf",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-28/pdf/2026-19754.pdf"
+  },
+  "PAT-US7889907": {
+    "id": "PAT-US7889907",
+    "title": "Boeing US7889907",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7889907",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7889907"
+  },
+  "PAT-US8840742": {
+    "id": "PAT-US8840742",
+    "title": "Boeing US8840742",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8840742",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8840742"
+  },
+  "PAT-US9027621": {
+    "id": "PAT-US9027621",
+    "title": "Boeing US9027621",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/9027621",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/9027621"
+  },
+  "PAT-US12731240": {
+    "id": "PAT-US12731240",
+    "title": "CATL US12731240",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/12731240",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/12731240"
+  },
+  "PAT-US11208229": {
+    "id": "PAT-US11208229",
+    "title": "Multi-Color US11208229",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/11208229",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/11208229"
+  },
+  "PAT-US8654349": {
+    "id": "PAT-US8654349",
+    "title": "US8654349",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8654349",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8654349"
+  },
+  "CIT-1e49aa90549c": {
+    "id": "CIT-1e49aa90549c",
+    "title": "NASA's thermal inspection study",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://ntrs.nasa.gov/citations/20200002532",
+    "links": [
+      "R3-NP3"
+    ],
+    "status": "Investigating",
+    "url": "https://ntrs.nasa.gov/citations/20200002532"
+  },
+  "R3-NP3": {
+    "id": "R3-NP3",
+    "title": "A strip can leave the dispenser without reaching the joint",
+    "body": "# NP3-001 · A strip can leave the dispenser without reaching the joint\n\n**Decision — compare opposed lighting with a second person's visual check before developing a camera fixture.** The proposed check detects the appearance of a raised strip at an independently specified location. A loose piece of backing with the same profile fools it. No claim of adhesive transfer, bond strength, correct material or fire protection is warranted.\n\n[FAA AD 2026-20-01, 91 FR 61116, effective November 2, 2026](https://www.govinfo.gov/content/pkg/FR-2026-09-28/pdf/2026-19754.pdf), concerns potentially missing BMS 5–146 cargo liner joint sealing tape on certain 787-8, -9 and -10 airplanes. Paragraph (e) describes the risk of fire propagation. The FAA's responses to comments identify a production quality escape, say Boeing addressed the installation instruction issue and report no in-service loss from adhesion failure or other causes at that time. This supports checking physical presence before concealment. It does not establish an ongoing gap or authorize replacing the required inspection. The following work is confined to flat, uninstalled mockups.\n\n## NP3-002 · Independent evidence at the receiving surface\n\nObtain the expected strip location and orientation from a separately reviewed physical interface map. If this comes only from the suspect work instruction, a missing instruction can erase both the task and the inspection. This check complements [C2](../round2/coverage.md). It does not evaluate splice overlap.\n\nA fixed overhead camera looks at a flat coupon and a removable reference rail carried by the bench. The rail holds a bare control and a same-roll sacrificial sample applied to matching stock. Fixtures outside the coupon provide registration. Nothing is printed, embedded or added to the test material. Capture the bare scene and the unobstructed final scene after removing the applicator, carrier and loose remnants. Alternate light from opposite sides, at two known elevations per side. Keep the rail in every view.\n\n1. Confirm registration and both controls. If the positive control cannot produce resolved shadows at both elevations or if the bare control shows a false edge, withhold the result.\n2. At every visible cross-section require two **new** outward-facing edge shadows corresponding to the independently expected strip. Each reverses sides with illumination and shortens at the steeper elevation. Compare against the rail. Search the interior for additional edges suggesting two narrow remnants. Missing views, glare or pre-existing steps require manual review.\n3. Retain the unprocessed views and the first discrepant section. A shape match still requires independent material and process controls. A sign-off image cannot detect removal after capture.\n\nFor an ideal opaque step of height h and light elevation α above a flat plane, shadow length is h/tan(α). At synthetic h = 0.1 mm, 10° and 20° give 0.567 and 0.275 mm. The approximately twofold change helps challenge a fixed dark line. The ratio is ordinary geometry. Actual tape thickness, optical properties and allowable tolerances were not obtained.\n\n## NP3-003 · Closest patent and literature challenges\n\n| Public record | Existing disclosure and effect |\n|---|---|\n| [Boeing US7889907](https://patents.justia.com/patent/7889907), claims 1 and 14 | Full-width tape imaging with generally opposed lamps on a moving delivery head already exists. Claim 1 addresses foreign objects. Claim 14 includes a mirror and mounting plate. Reject a broad opposing-light tape camera claim. |\n| [Boeing US8840742](https://patents.justia.com/patent/8840742), claims 1 and 6 | Heating and infrared imaging identify a missing tow from exposed substrate between adjacent tows. Claim 1 also locates the missing ends relative to the laydown program. A completely absent solitary strip lacks those neighbors. |\n| [Boeing US9027621](https://patents.justia.com/patent/9027621), claims 1–2 | Lateral stripe imaging identifies discontinuities, including with laser optics. A transverse profile scanner is a straightforward substitute. |\n| [CATL US12731240](https://patents.justia.com/patent/12731240), claim 1 | Two-sided electrode images and directed distances between tape and coating boundaries address applied adhesive tape placement through contrast and geometry. |\n| [Multi-Color US11208229](https://patents.justia.com/patent/11208229), claims 1–2 | Checks how much label remains on a carrier after removal. A discarded strip and a transferred strip can leave the same empty carrier. |\n| [US8654349](https://patents.justia.com/patent/8654349), background and claim 1 | The background explicitly describes inferring topography from shallow-angle shadows. Claim 1 itself concerns a compressed printing specimen. |\n\n[NASA's thermal inspection study](https://ntrs.nasa.gov/citations/20200002532) uses heat already present in automated fiber placement. Its abstract does not establish a thermal signature for room-temperature joint tape. The narrow remaining question is whether same-scene positive and negative controls plus before/after shadow changes materially improve detection of whole-strip omissions. Combining known lighting, references and change detection is a strong obviousness objection. An independent checklist with two lights and no software is a cheap design-around.\n\n## NP3-004 · Synthetic disproof\n\nRun [python3 scripts/round3_presence.py](../../scripts/round3_presence.py). A discrete ray model projects shadows along 100 rows of 140 pixels at 0.1 mm pitch. A separate coupon supplies the expected silhouette. The model requires exact shadow-mask agreement and at least two positive-control pixels per illumination. These idealized rules expose observability limits. They are unsuitable thresholds for an actual camera.\n\n| Scene | Every 25th row | All rows |\n|---|---|---|\n| Intact raised analogue | Shape | Shape |\n| Bare location | Review | Review |\n| Flat printed likeness | Review | Review |\n| Raised feature present before application | Review | Review |\n| Two narrow remnants along the expected edges | Review | Review |\n| Missing 1 mm segment between sampled rows | **Shape** | Review |\n| Loose equal-height decoy | **Shape** | **Shape** |\n| Intact 0.025 mm analogue | Review | Review |\n\nThe decoy and genuine shape have identical height inputs, so no extra illumination angle can identify attachment in this model. A person watching the loose backing being discarded could outperform the device. Real glare, translucency, imperfect registration, rounded edges, dust, wrinkles and nonplanar backgrounds were omitted. No accuracy rate or physical test is claimed.\n\n## NP3-005 · Cheapest decision experiment\n\nUse randomized flat mockups with the eight scene categories above and an additional correctly applied strip on the wrong side. Prepare four independent specimens per category on each of three finishes. Compare an independent location checklist and handheld oblique lighting against the fixture using different blinded readers. Include an omitted callout in the simulated work sheet while retaining the independent inspection map. Separately remove it from both maps to confirm the shared-source failure. Record missed omissions, unnecessary holds, intervention time and image reacquisition. Retire the fixture if the simple check matches it at equal time or positive controls repeatedly fail on relevant finishes.\n\nThe FAA estimated $85 per detailed inspection and up to $1,885 per on-condition installation, with unknown repair count and potential warranty coverage. These historical amounts are not prospective savings. A hypothetical $3,000 fixture over 1,000 checks plus 30 seconds extra labor at $90/hour costs $3.75 per check before false reviews. At an assumed $500 of genuinely avoidable late rework, it would need more than 7.5 additional prevented escapes per 1,000 checks. No such incidence was established.\n\nAI-generated public research, 2026-12-28. Justia title screening included US 156/379, 350–353, 356/237.1, 430, 601–606, 382/141 and 348/125. Terms included tape inspection, missing tow, adhesive, edge, shadow, oblique and label inspection. NASA NTRS queries included automated tape and fiber placement inspection. Selected US claim texts and descriptions only. No exhaustive family, drawing, prosecution or legal-status review. No aircraft trial or deployment.\n",
+    "links": [
+      "LAB-C2",
+      "R3-G3",
+      "BRF-0787",
+      "CIT-00485ad8af46",
+      "PAT-US7889907",
+      "PAT-US8840742",
+      "PAT-US9027621",
+      "PAT-US12731240",
+      "PAT-US11208229",
+      "PAT-US8654349",
+      "CIT-1e49aa90549c"
+    ],
+    "status": "Investigating",
+    "local": {
+      "../round2/coverage.md": "#LAB-C2",
+      "../../scripts/round3_presence.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/scripts/round3_presence.py"
+    },
+    "action": "Check for missing strips separately from overlap. A loose decoy defeats the shape measurement.",
+    "source": "presence.md"
+  },
+  "CIT-feb075500ff8": {
+    "id": "CIT-feb075500ff8",
+    "title": "NASA NTRS 20100017134",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://ntrs.nasa.gov/citations/20100017134",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://ntrs.nasa.gov/citations/20100017134"
+  },
+  "CIT-5c2e1db55b91": {
+    "id": "CIT-5c2e1db55b91",
+    "title": "NTRS 20070018857",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://ntrs.nasa.gov/citations/20070018857",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://ntrs.nasa.gov/citations/20070018857"
+  },
+  "CIT-0d3079f01a1d": {
+    "id": "CIT-0d3079f01a1d",
+    "title": "2021 compressor reed study",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://doi.org/10.1088/1757-899X/1180/1/012020",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://doi.org/10.1088/1757-899X/1180/1/012020"
+  },
+  "PAT-US7946382": {
+    "id": "PAT-US7946382",
+    "title": "Southwest Research Institute US7946382",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7946382",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7946382"
+  },
+  "PAT-US8591208": {
+    "id": "PAT-US8591208",
+    "title": "US8591208",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8591208",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8591208"
+  },
+  "PAT-US9557303": {
+    "id": "PAT-US9557303",
+    "title": "IHI Southwest US9557303",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/9557303",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/9557303"
+  },
+  "PAT-US12055227": {
+    "id": "PAT-US12055227",
+    "title": "Hamilton Sundstrand US12055227",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/12055227",
+    "links": [
+      "R3-NS3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/12055227"
+  },
+  "R3-NS3": {
+    "id": "R3-NS3",
+    "title": "Does a recorded load reproduce check-valve cycling?",
+    "body": "# NS3-001 · Does a recorded load reproduce check-valve cycling?\n\n**Decision — test the load replay assumption before building new equipment.** For the 787, public records establish a historical mismatch in flapper cycling. They do not identify acoustic feedback as its cause. A synthetic example shows how a pulse trace valid on one surrogate can miss contacts on another. A simple passive fixture might capture the same effect at lower cost. No disclosure or aircraft change recommended.\n\n## NS3-002 · 787 evidence and limits\n\n[FAA AD 2020-17-13, 85 FR 54885, effective October 8, 2020](https://www.govinfo.gov/content/pkg/FR-2020-09-03/pdf/2020-19387.pdf), applies to certain 787-8 and 787-9 airplanes. See “Request To Clarify Discussion,” paragraphs (c), (e) and (g), and the cost table.\n\n- The FAA reported fatigue failures of aluminum cabin air compressor outlet check-valve flappers and excessive Y-duct temperature. Boeing clarified that open/close cycles exceeded design requirements. The FAA agreed with the clarification. The explanation connects a broken valve to reverse flow during single compressor operation and subsequent duct degradation.\n- The directive required replacement of the inboard and outboard outlet check valves on both packs. The FAA estimated three work-hours at $85 per hour per valve and listed $0 parts cost, with a warranty caveat. This historical regulatory estimate does not establish market price or avoidable savings.\n- No evidence here establishes a continuing issue with replacements, applicability to the 787-10, a deficient Boeing test method, a specific waveform or an installed resonant mode. The proposed application is generic supplier development testing for future pneumatic components.\n\n[NASA NTRS 20100017134](https://ntrs.nasa.gov/citations/20100017134) describes interactions between fluid-system pressure disturbances and structural modes in propulsion systems. [NTRS 20070018857](https://ntrs.nasa.gov/citations/20070018857) discusses resonance, flow instabilities and valve dynamics. These abstracts establish reasons to test coupling. They do not supply aircraft parameters. A [2021 compressor reed study](https://doi.org/10.1088/1757-899X/1180/1/012020) reports varying air pulses and laser measurements of valve movement in a dedicated impact-fatigue system. The abstract explicitly says the reeds were not tested to failure. Reed and pivoting check valves differ mechanically.\n\n## NS3-003 · Two routes\n\n**A · Paired load-transfer fixture, selected for investigation.** A removable test head for a dry, transparent surrogate has a common optical travel reference and two interchangeable load paths. A passive side chamber couples to the moving flap through a compliant diaphragm. A matched dummy insert preserves the attachment geometry while a feedback actuator replays a recorded total load. Use the same optical reference, fixture and timing in both modes. Check that the reference coupon reproduces itself before testing a second coupon with a different return spring. Track contacts on each stop, incoming velocities and local strain. The question is whether changing the coupon changes its own applied load enough to invalidate reuse of the trace.\n\n    forcing → surrogate flap ⇄ passive chamber\n                    ↓ displacement and independent force reading\n              stored load from reference coupon\n                    ↓\n    replay → second coupon, then compare with its own coupled run\n\n**B · Replaceable mechanical contact witnesses.** Split a surrogate stop into flexure-mounted pads with mechanically isolated force records for the seat and opening stop. This separates impacts at opposite ends even if a remote sensor confuses them. Reject as first choice. Changing compliance changes rebound, and high-speed optical tracking can distinguish both stops without introducing a new contact surface. Revisit only if occlusion prevents optical observation and measured pad compliance is negligible.\n\nThe cheapest competing process is a fixed passive chamber, a swept source, high-speed video and a direct force record for every coupon. If that is feasible, retaining a dedicated replay head needs an independent benefit such as identifying a subset of transfer tests that can safely be omitted in later research.\n\n## NS3-004 · Counterexample using a passive mechanical analogue\n\nRun [python3 scripts/round3_systems.py](../../scripts/round3_systems.py) from the repository root. No external packages. All values are dimensionless. This is a lumped oscillator model of a possible feedback mechanism. It is neither a flow simulation nor a stress-life prediction.\n\nLet x be flap travel limited to [0,1] and y a movable branch mass. Unit masses share a coupling spring. The source f drives the flap.\n\n    f = 0.5 − 0.8 cos(ωt)\n    x'' = f + 0.36(y − x) − kx − 0.15x'\n    y'' = 0.36(x − y) − b²y − 0.12y'\n\nWith no drive or contacts, stored energy is half the sum of x'², y'², kx², b²y² and 0.36(x−y)². Its derivative is −0.15x'² − 0.12y'². The coupling is passive. At a stop the velocity reverses with restitution 0.25. Record kinetic loss 0.5(1−0.25²)v² on every collision. Count a new contact with the same stop only after retreat by 0.2. That threshold suppresses small bounces and is an assumption. Counts combine seat and open-stop contacts, not complete cycles.\n\nRecord f + 0.36(y−x) at k=1. In replay this trace replaces the combined force, removing feedback from the changed coupon. The script checks that replay on k=1 reproduces that coupon's contact count and loss exactly, a numerical consistency check. For new stiffness values compare replay against direct coupled runs starting at rest. The grid spans five drive frequencies, four branch frequencies and four changed stiffnesses over twelve drive periods. No random sampling.\n\n| Step | Replay undercounts | Same count | Replay overcounts | Total coupled / replay contacts | Median absolute loss difference |\n|---:|---:|---:|---:|---:|---:|\n| 0.0100 | 6 | 73 | 1 | 1,851 / 1,848 | 0.1152 |\n| 0.0050 | 6 | 73 | 1 | 1,851 / 1,848 | 0.1148 |\n| 0.0025 | 6 | 73 | 1 | 1,850 / 1,848 | 0.1145 |\n\n**Aggregate totals hide the direction of the error.** At ω=0.8, b=0.5, k=0.9 the coupled run counted 16 contacts and replay counted 22. With only k changed to 1.1 the same comparison gave 16 and 14. At ω=1, b=0.8, k=0.7 both counted 23 but kinetic losses were 3.8697 and 4.4241. All three count comparisons survived step refinement. The overall count changed by one, so the contact solver is not fully converged. Semi-implicit Euler with position clipping omits within-step impact timing. The model omits hinge friction, spatial flow, thermoelasticity, pressure-dependent sealing, multi-flap motion and material damage. The 80 cases provide counterexamples, not defect probabilities.\n\n## NS3-005 · Prior-art attack\n\nWorking independent claim to challenge — a bench fixture with interchangeable coupled and trace-driven load paths registered to the same flap travel reference, an independent load sensor, and a controller that requires a successful same-coupon replay before reporting a second coupon's difference between its own coupled impact record and the first coupon's replay. Dependent limitation — maintain separate approach-speed distributions at opposing stops and suppress comparisons when insert changes move the static reference beyond calibration.\n\n| Public US record | Existing mechanism | Effect on proposal |\n|---|---|---|\n| [Southwest Research Institute US7946382](https://patents.justia.com/patent/7946382), claims 1–2, publication 20070289653 | Compressor piping, filter bottle, tunable side branch and control based on pressure frequencies. A piston varies volume. | Strong overlap on branch tuning and instrumentation. Its suppression objective alone offers no useful distinction. No cross-coupon replay gate identified in these claims. |\n| [US8591208](https://patents.justia.com/patent/8591208), claims 1–2, publication 20100329899 | Compressor valve-cap absorber with multiple chambers and choke tubes matched to different pulsations. | Reject a broad claim on switching chamber response at the valve. The claimed installation differs from a removable development rig. |\n| [IHI Southwest US9557303](https://patents.justia.com/patent/9557303), claims 1–2, publication 20150096380 | Opposed phased-array probes compare in-use valve signals against standard waveforms. Description explicitly discusses flutter visualization. | Reference-waveform comparison and observing check-valve motion are already represented. The proposal changes the physical loading between tests. |\n| [Hamilton Sundstrand US12055227](https://patents.justia.com/patent/12055227), claims 1–2, publication 20220341501 | Paired flappers, planar bumpers and a flat stop strip on posts. | Demonstrates design-specific stop contacts. A witness that replaces the surface can change the tested geometry. No inference of 787 fitment. |\n\nA test engineer could combine the published reed rig, conventional controlled force replay and a passive chamber with a standard repeatability check. The narrower sequencing claim therefore faces substantial combination risk. A conventional two-rig comparison with separately calibrated sensors avoids the shared head. Search next in hybrid structural simulation, force replication, dynamic substructuring and industrial durability-test control before spending on IP.\n\n## NS3-006 · Cheapest decision experiment and economics\n\nStart with a guarded, low-energy mass-spring demonstrator using an independent displacement sensor, load cell, fixed passive branch and existing laboratory actuator. Use inert, uninstalled mock flaps only. Randomize direct and replay order across three spring lots, two branch settings, three drive frequencies and three repeats, giving 54 pairs. Hold out one lot. Include a disconnected branch, reference self-replay and a direct repeat after each insert swap. Blind the video reader to mode. Measure applied load mismatch, counts by stop, incoming speed, strain range, fixture shift and test time. Stop if reference replay cannot match direct repeats within measured uncertainty. Drop the fixture if between-mode differences vanish within repeatability, if a fixed-chamber sweep catches the same cases faster, or if kinetic loss does not track independent strain. Even a successful result would justify only further fatigue research.\n\nSynthetic threshold only. A $24,000 incremental test head plus $60 operating cost per study must displace more than $300 of work per study over 100 studies to yield a positive return before qualification. At $120 per burdened hour this exceeds 2.5 hours per study. With 20 studies the threshold exceeds 10.5 hours. Running both modes adds time, so absent measured savings from avoiding later tests the current financial case is negative. Do not credit the FAA replacement costs.\n\nAI study, 2026-12-28. Federal Register term searches included 787 and air conditioning or overheat. NASA NTRS searches included valve flow instability and compressor dynamics. Crossref title screening included compressor reed fatigue and check-valve dynamics. Justia US title screens included 73/577, 583, 592, 114.77, 137/527, 527.4, 417/540 and 181/250–255. Terms included flapper, valve testing, flutter, tunable, side branch, fatigue test and pulsation. Selected US claims and specification passages only. No exhaustive drawing, priority, international family, prosecution or legal-status review. No aircraft data, physical test or inferred service rates.\n",
+    "links": [
+      "BRF-0787",
+      "CIT-8db27e0b85b9",
+      "CIT-feb075500ff8",
+      "CIT-5c2e1db55b91",
+      "CIT-0d3079f01a1d",
+      "PAT-US7946382",
+      "PAT-US8591208",
+      "PAT-US9557303",
+      "PAT-US12055227"
+    ],
+    "status": "Investigating",
+    "local": {
+      "../../scripts/round3_systems.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/scripts/round3_systems.py"
+    },
+    "action": "Compare coupled and replayed loads on an inert flap against passive chamber tests.",
+    "source": "systems.md"
+  },
+  "CIT-55b2cb98c596": {
+    "id": "CIT-55b2cb98c596",
+    "title": "FAA AD 2025-11-05, June 3, 2025",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.govinfo.gov/content/pkg/FR-2025-06-03/pdf/2025-10061.pdf",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-06-03/pdf/2025-10061.pdf"
+  },
+  "CIT-44b3fe94e9d5": {
+    "id": "CIT-44b3fe94e9d5",
+    "title": "FAA-2026-8784, August 20, 2026 NPRM",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-17056.pdf",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-17056.pdf"
+  },
+  "PAT-US5251765": {
+    "id": "PAT-US5251765",
+    "title": "US5251765 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/5251765",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/5251765"
+  },
+  "PAT-US8912459": {
+    "id": "PAT-US8912459",
+    "title": "ABB US8912459 claims 1, 11, 13",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8912459",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8912459"
+  },
+  "PAT-US6402213": {
+    "id": "PAT-US6402213",
+    "title": "US6402213 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/6402213",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/6402213"
+  },
+  "PAT-US6619711": {
+    "id": "PAT-US6619711",
+    "title": "US6619711 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/6619711",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/6619711"
+  },
+  "CIT-4dd1c8897b81": {
+    "id": "CIT-4dd1c8897b81",
+    "title": "Sentric trapped-key exchange",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://www.sentricsafetygroup.com/trapped-key-interlocking/",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://www.sentricsafetygroup.com/trapped-key-interlocking/"
+  },
+  "PAT-US9855191": {
+    "id": "PAT-US9855191",
+    "title": "US9855191 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/9855191",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/9855191"
+  },
+  "PAT-US20260385929": {
+    "id": "PAT-US20260385929",
+    "title": "US20260385929A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20260385929",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20260385929"
+  },
+  "PAT-US20260388718": {
+    "id": "PAT-US20260388718",
+    "title": "US20260388718A1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/20260388718",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/20260388718"
+  },
+  "PAT-US7198545": {
+    "id": "PAT-US7198545",
+    "title": "US7198545 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7198545",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7198545"
+  },
+  "PAT-US8008913": {
+    "id": "PAT-US8008913",
+    "title": "US8008913 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8008913",
+    "links": [
+      "R3-NA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8008913"
+  },
+  "R3-NA3": {
+    "id": "R3-NA3",
+    "title": "787 titanium inspection — Keep the same piece captive through rack transfer",
+    "body": "# 787 titanium inspection — Keep the same piece captive through rack transfer\n\n**NA3-001 — Decision.** First try one-piece flow with a serialized pouch. Consider the fixture only if an inspection cell must transfer indistinguishable pieces into individual rack slots without packaging, and observations show an actual gap between inspection and storage. The proposed device preserves continuity of possession over that interval. It cannot identify an alloy, recover missing certifications or qualify a part.\n\n## Two distinct public signals\n\n* [FAA AD 2025-11-05, June 3, 2025](https://www.govinfo.gov/content/pkg/FR-2025-06-03/pdf/2025-10061.pdf), specifically “Request for Clarification of Root Cause,” the incorporated material discussion and paragraph (e), describes multiple supplier notices concerning possible incorrect titanium alloy in seat track splice fittings on certain 787-8/-9/-10 aircraft. The cited bulletin describes X-ray fluorescence or high-frequency eddy current inspection. The FAA explicitly said the cause remained under investigation at publication.\n* [FAA-2026-8784, August 20, 2026 NPRM](https://www.govinfo.gov/content/pkg/FR-2026-08-20/pdf/2026-17056.pdf), Background and Costs of Compliance, concerns particular 787-8 large forward cargo door split frames. A sub-tier supplier lacked records demonstrating use of the specified Ti-6Al-4V. The proposal describes batch-number checks and conditional replacement. Missing provenance alone is enough to stop the proposed handoff even with a favorable instrument result. This is a proposal as published. Verify subsequent docket action separately.\n\nNeither source identifies a rack exchange or links the two events. This is a hypothetical preventive control for a supplier laboratory. It does not change the cited actions. Neither part geometry nor permission to contact a finished bore has been established.\n\n## NA3-002 — Transfer the restraint while the part stays still\n\nUse inert flat plastic surrogates with one closed eye and a separate mock probe land. Assume a single thickness family. No modified aircraft components, energized inspection equipment or mounting on an aircraft.\n\n1. A fork holds one coupon between padded cheeks. A hollow donor sleeve passes through its eye and locks in the opposite cheek. A thickness gate excludes doubles. Only full engagement uncovers a guided dummy probe aperture over the captured coupon. In a real evaluation, fixture proximity could bias the instrument. Test that independently before considering any integration.\n2. The inspection station simulates a fresh measurement with the probe seated. Independent records and destination checks permit a captive slide to arm for one transfer. The slide stays in the fork. Opening the sleeve outside the dock mechanically trips the slide to hold, including after reclosing. An incomplete cycle or power interruption requires reconciliation.\n3. The matching empty rack slot closes its own retaining cheeks **before** the fork opens. A smaller solid rack pin travels inside the sleeve through the same eye. Its tip moves a plunger beyond the far face of the coupon. A pawl locks the pin at its base. The plunger and pawl must both permit movement of a transverse bar before the donor sleeve can retract over the locked pin. Interleaved open-sided cheek slots allow fork removal around the rack pin. Rack cheeks retain the part axially. A supporting nest carries the weight.\n4. That bar stroke consumes the inspection permission and traps a visible occupied flag at the slot. The carrier returns empty and unarmed. A jam holds the assembly for controlled recovery. Once the slot is opened for the next operation this protection ends.\n\nThe narrow candidate is the coupling of the probe shutter, expiring slide and far-side proof of a second restraint through the same eye. A closed eye and controlled axial clearance are essential. A slotted eye, unsecured cheeks or two nested thin pieces can defeat continuity. A simpler alternative is to park the entire locked fork in the rack and eliminate the exchange. Prefer that if spare forks and space cost less.\n\n## NA3-003 — Prior disclosures that weaken the case\n\n| Public claim or product | Consequence |\n|---|---|\n| [US5251765 claim 1](https://patents.justia.com/patent/5251765) and [ABB US8912459 claims 1, 11, 13](https://patents.justia.com/patent/8912459) | A thermoelectric rod sorter physically offsets off-spec rods. ABB even integrates testing into a gripper and sorts the held battery. Retaining a tested object while routing it is established. |\n| [US6402213 claim 1](https://patents.justia.com/patent/6402213) and [US6619711 claim 1](https://patents.justia.com/patent/6619711) | Strong mechanical challenge. Bobbin transfer uses coupled coaxial mandrels of substantially equal outside diameter, including a bobbin-actuated lever in the former and a movable abutment and shoulder in the latter. Here the object stays stationary as unequal restraints telescope and the donor withdraws. That change alone may be routine. |\n| [Sentric trapped-key exchange](https://www.sentricsafetygroup.com/trapped-key-interlocking/) and [US9855191 claim 1](https://patents.justia.com/patent/9855191) | Sequenced physical permissions are commercial practice. A port shield already prevents effective relocking through a frangible element. Assume broad sequence and tamper claims are crowded. |\n| Boeing applications [US20260385929A1](https://patents.justia.com/patent/20260385929) and [US20260388718A1](https://patents.justia.com/patent/20260388718), claims 1 and 11 | Composition-based source estimation using trained models, including handheld XRF in the former, addresses a different decision. A correctly classified source can still be associated with the wrong physical item. These publications indicate relevant research, without establishing purchasing demand. |\n| [US7198545 claim 1](https://patents.justia.com/patent/7198545) and [US8008913 claim 1](https://patents.justia.com/patent/8008913) | Multiple reference wafers under changed conditions and gradient-based lift-off compensation respectively weaken a pivot to generic probe calibration. Omit that feature. |\n\nA designer could combine a test gripper, mandrel exchange and trapped keys. Search workholding pallet changers and transfer locks internationally before spending on claims. This preliminary screen establishes no freedom to operate.\n\n## NA3-004 — Falsify the handoff\n\nRun `python3 scripts/round3_alloy.py` ([source](../../scripts/round3_alloy.py)). Synthetic receiver stroke is 10 mm, far plane 8 mm and required protrusion 0.5 mm. Shortfall up to 1.5 mm meets that condition. At 1.6 mm the model holds. Across 31 shortfalls and binary record, latch and slot states, 16 of 248 combinations permit release. This merely checks the specified logic. It assumes perfect observation. A stuck common bar falsely indicating capture allows premature release. A wrong part loaded initially travels perfectly through the system. Counts are neither probabilities nor evidence of reliability.\n\nCompare the fork, parked carrier and one-piece flow with immediate serialized sealing, matched destination scans and a segregated hold bin. Randomize 30 ordinary and 30 challenged transfers per operator per method across three operators. Blind the assessor using concealed surrogate IDs. Challenge interruptions, doubled pieces, wrong destinations, premature removal, incomplete pin travel and sticking. Record misroutes, surface marks, recovery time and false holds. Stop on any undetected transfer error, damaged surface or reset that reuses permission. Even zero misses in 90 independent challenged transfers per method would leave a one-sided 95% upper bound around 3.3% under identical trial conditions. Repeated operator effects weaken that inference.\n\n## NA3-005 — Purchasing hurdle\n\nThe final rule estimates $1,360 per airplane to inspect 37 US airplanes and up to $5,840 per replacement location. The separate proposal estimates $106,820 for a five-frame replacement kit including labor. Neither is a saving attributable to this fixture.\n\nAssume 5,000 transfers per year, $2,000 first-year tooling, 12 additional seconds per transfer at $60/hour and $0.40 packaging avoided per transfer. Incremental cost is $2,000 + $1,000 − $2,000 = $1,000. At $250 net per avoided internal repeat inspection, four avoided repeats break even. Without packaging savings the hurdle rises to twelve. These are invented scenarios excluding qualification and maintenance. Measure baseline repeat frequency and verify a need for unpackaged handoffs before prototyping.\n",
+    "links": [
+      "R3-NM3",
+      "R3-GA3",
+      "BRF-0787",
+      "CIT-55b2cb98c596",
+      "CIT-44b3fe94e9d5",
+      "PAT-US5251765",
+      "PAT-US8912459",
+      "PAT-US6402213",
+      "PAT-US6619711",
+      "CIT-4dd1c8897b81",
+      "PAT-US9855191",
+      "PAT-US20260385929",
+      "PAT-US20260388718",
+      "PAT-US7198545",
+      "PAT-US8008913"
+    ],
+    "status": "Awaiting Evidence",
+    "local": {
+      "../../scripts/round3_alloy.py": "https://github.com/JaredVogler2/Agnetic_aircraft/blob/main/scripts/round3_alloy.py"
+    },
+    "action": "The rack preserves possession only. Trial one-piece flow and confirm the need for unpackaged handoffs.",
+    "source": "alloy.md"
+  },
+  "PAT-US7497477": {
+    "id": "PAT-US7497477",
+    "title": "US7497477",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7497477",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7497477"
+  },
+  "CIT-d50ccda5ac7e": {
+    "id": "CIT-d50ccda5ac7e",
+    "title": "33/542",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/33/542",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/33/542"
+  },
+  "CIT-a7c68b98031f": {
+    "id": "CIT-a7c68b98031f",
+    "title": "33/783",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/33/783",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/33/783"
+  },
+  "CIT-ed8f193af9c4": {
+    "id": "CIT-ed8f193af9c4",
+    "title": "285/93",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/285/93",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/285/93"
+  },
+  "CIT-dbebbe7b1a85": {
+    "id": "CIT-dbebbe7b1a85",
+    "title": "439/350",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/439/350",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/439/350"
+  },
+  "PAT-US5873175": {
+    "id": "PAT-US5873175",
+    "title": "US5873175 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/5873175",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/5873175"
+  },
+  "PAT-US9074620": {
+    "id": "PAT-US9074620",
+    "title": "US9074620 claim 1",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/9074620",
+    "links": [
+      "R3-GA3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/9074620"
+  },
+  "R3-GA3": {
+    "id": "R3-GA3",
+    "title": "Does the stored edge survive withdrawal?",
+    "body": "# GA3-001 · Does the stored edge survive withdrawal?\n\n**Hold the hardware proposal.** A locked transfer rod, a second instrument reading after withdrawal, position monitoring around a freshly captured value, a proof test under changed loading and conditional release all have close precedents. The remaining engineering question is whether the gauge can detect its own error without pushing its marker back into place. I found no single reviewed claim requiring the full sequence below. That is a limited search result and provides no basis to assert patentability.\n\nThis challenges [C4-003 and C4-006](../round2/memory.md) and [CX4-005](../round2/memory-review.md). It addresses a synthetic overlap fixture. There is no inference that a 787 process uses such a locator or that Boeing needs this gauge.\n\n## GA3-002 · Which variable must survive?\n\nAt first seating the follower sets a marker to the left endpoint L. Before releasing that follower, capture a separate reference to L and immobilize the marker. Require physical separation of follower and marker. Block the second reading unless the unloaded marker remains inside the captured band. Keep monitoring through right endpoint R contact and comparison of L − R against a limit. Erase both memories on abort. Three tests are distinct.\n\n- A closed brake indicates actuator state.\n- A caliper on the removed gauge measures its present length. Any earlier slip is already in that number.\n- A reference preserved independently across unloading makes a change observable. A shared movement of reference and marker still defeats that test.\n\n## GA3-003 · What the claims cover\n\nDates below are US publication or grant dates for the cited documents. Claim numbers refer to those versions. Descriptions and figure readings are identified separately.\n\n|Public record|Relevant limitations|Consequence for the gauge|\n|---|---|---|\n|[Jones US20020166251A1](https://patents.justia.com/patent/20020166251), 2002, claims 1, 3, 4|A threaded extension opposes a spring rod. A perpendicular locking screw bears on it. Claim 3 specifies an externally controlled electric or pneumatic plunger. Claim 4 describes an LVDT alternative. **Description ¶0044** explicitly tightens the screw at contact, withdraws the bar and measures the retained span with calipers or a micrometer.|Strong direct starting point. Separate outside measurement is old. The transducer alternative does not require two simultaneous independent memories.|\n|[US7984560](https://patents.justia.com/patent/7984560), 2011, claim 1|A C-clip holds an expandable bore gauge partly compressed. After clip removal and expansion, quick-setting adhesive bonds the parts. The operator withdraws the bar and measures the ends.|Even capture by immobilizing a replica before withdrawal has a concrete precedent. Later measurement assumes retention.|\n|[Kosmek US11951581](https://patents.justia.com/patent/11951581), 2024, claims 1 and 3|Coil overlap with a magnetic output member varies with stroke. The controller stores an inductive position and “a clamp area indicating a variation range allowed for the position”, reports clamping, monitors during processing and signals excess deviation. Claim 3 adds logging.|Strongest attack on an adaptive tolerance band and continued surveillance. One transducer observes the clamp. Its signal need not prove the setting follower has separated.|\n|[Kosmek US12076889](https://patents.justia.com/patent/12076889), 2024, claims 1, 3 and 4|Opposing magnetic mold plates use reversible and non-reversible magnets. The sequence includes “next separating the opposing plates, then conducting a test whether the mold peels”. After reduced-force testing the method warns or applies normal magnetization. Claim 3 stores test adhesion force for comparison on reuse. Claim 4 recites the controlled device.|Strong reason to challenge retention before normal use. Mold separation stresses adhesion. Testing whether a free marker stayed at its original coordinate requires a different observation.|\n|[Castell US9796358](https://patents.justia.com/patent/9796358), 2017, claim 1|A coupling spur must actuate a secondary latch before it can move a primary release. Both motions condition key removal in a complementary rim and spur coupling.|The same input sequencing two interlock actions is weak ground. The two actions can be satisfied without sampling a continuous coordinate.|\n|[US7497477](https://patents.justia.com/patent/7497477), 2009, claim 1|An annular upset spreads clip legs at full insertion. A pull then releases the clip. With incomplete insertion the pull member separates from the clip.|A pull can physically discriminate valid and invalid prior contact. Successful removal alone cannot report subsequent drift.|\n|[Visteon US6810569](https://patents.justia.com/patent/6810569), 2004, claims 1–3|A detached coded tab is presented to a computer. Claim 1 requires an alert on unverified release request. Claim 2 adds tang deformation. Claim 3 expressly adds “failure to release the workpiece” as the alert.|Separate verification after removal controlling a later operation is established. A token can remain valid after connection state changes.|\n\n## GA3-004 · Drawing check\n\nI inspected the [USPTO grant drawings for US11951581](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11951581). Sheet 2, Figs. 2A–2D, shows two output arrangements, each with changed overlap L1 and L2 between output member 12 and coil 15 in hole 14. Sheet 3, Fig. 3A, sets the area at S1, determines the clamp point at S6 and memorizes at S7. Fig. 3B **starts processing at S8 before** the abnormality decision at S9 and emergency stop S10. Fig. 3C places range E2 around the work clamp point. This timing matters. Continuous monitoring is a strong precedent, yet the depicted flow does not require a distinct unloaded check before permitting processing.\n\nThe [USPTO drawings for US12076889](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12076889), sheet 3, Fig. 3A, show 80% magnetization at 21, opening at 22, a peel check at 23 and 100% at 24 on success. These percentages illustrate an embodiment. Claim 1 requires weaker magnetization without specifying 80%. Fig. 3B splits on prior history at 32. The first branch measures P0 at 34 **before** opening at 35. The reuse branch measures P1 at 39 and compares at 40. The two values thus span different operations. The drawing alone should not set the equality rule for a gauge. Its diamond says P1 > P0 while claim 3 specifies warning for a smaller measured force.\n\n## GA3-005 · Strongest combination and simplest bypass\n\nStart with Jones. A screw can shift the spring rod while tightening, and withdrawing a gauge can disturb the setting. Give the rod a position channel as suggested by Jones's direct-reading alternative, keeping the lock. Store the seated value and band as in US11951581. Require the release stroke to end and the channel to remain in band before accepting the next contact. Continue monitoring to readout. The reduced-load proof in US12076889 supplies a reason to move the initial check ahead of use. A captive key or a workstation inhibit supplies familiar enforcement. This is a proposed adaptation across fields. The mold test is a different load case and neither Kosmek system specifies this gauge.\n\nThe cheaper bypass is more damaging. If the frame can read the two endpoints directly, store the first reading with a cycle identifier, enforce release and fresh seating, and subtract the second reading. Marker slip disappears as a failure mode. The calculation still depends on stable registration, correct contact and valid pairing. Pursue a physical comparator only if it has a demonstrated practical advantage in that comparison.\n\n## GA3-006 · Smallest remaining experiment\n\nTest a passive mechanism in which the comparison tongue itself carries a thin witness vane. Independently clamp a reference fork around that vane **before jaw braking**, referenced to the fixed base. Leave clearance on both sides. The withdrawal cam operates the jaw brake and frees the follower. Only a separate follower-return stop can release the first block on a shutter. Either edge of the fork can trip a spring latch that holds a second block closed through readout, including after an excursion returns inside the gap. A reset covers the readout before releasing both clamps. Keep the force of the operator's key off the vane. Otherwise the test can simply center the marker. This is a proposed refinement to the existing fork sketch, with no novelty claim.\n\nThe potential distinction is the physical dependence on two different events, actual follower separation and preservation of the **working comparison edge** through unloading. Sensing brake pressure misses the second. Sensing a brake body misses bending of the tongue downstream. Monitor as close to its tip as practicable. Calibrate any residual vane-to-tip error with an independent reference.\n\nA two-sided clearance test has a hard feasibility condition. Let g be the nominal trip clearance per side, e the bound on combined reference setting, trip threshold and elastic errors, v the largest valid marker motion and d the smallest hazardous motion. To avoid tripping valid motion and guarantee tripping hazardous motion, require\n\n```text\nv + e < g ≤ d − e\nd − v > 2e\n```\n\nFor an illustrative bench challenge in mm, g = 0.020, v = 0.005 and d = 0.030 require e ≤ 0.010. A 0.20 N trip load on a 20 N/mm effective support would itself consume 0.010 mm by F/k, leaving no allowance for setting error. Measure the effective stiffness and threshold in both directions. These are hypothetical loads and dimensions. No time response is implied by the static inequality.\n\nAdd the following challenges to the [existing mock trial](../round2/memory.md) as separately labeled follow-ups. Retain the original test arms and record each attempt.\n\n1. Shift the marker while the brake closes, before withdrawal. A witness zeroed after braking can miss this completely.\n2. Jam the follower in contact while completing the handle stroke. Then run a clean separation with a delayed shift and return before the second read. Record actual position versus time with a separate instrument. Report the shortest excursion reliably caught at each speed.\n3. Flex the comparison tip with the brake body stationary. Then move both fork and marker together relative to the work. The latter requires independent registration or an explicit unresolved result.\n4. Stop on any invalid clearance. Drop the mechanism if the paired direct readings provide equal detection at lower effort or if the trip itself can move the measured edge across the decision boundary.\n\n## GA3-007 · Search boundary\n\nScreened US patent titles through public Justia classification listings including [33/542](https://patents.justia.com/patents-by-us-classification/33/542), [33/783](https://patents.justia.com/patents-by-us-classification/33/783), [285/93](https://patents.justia.com/patents-by-us-classification/285/93) and [439/350](https://patents.justia.com/patents-by-us-classification/439/350), plus Kosmek and Castell assignee records. Followed the US7984560 references back to Jones. Also checked [US5873175 claim 1](https://patents.justia.com/patent/5873175) for pivoting transfer stops on marked telescoping sections and [US9074620 claim 1](https://patents.justia.com/patent/9074620) for a one-direction measuring-arm pawl. Neither checked claim requires proof of post-release retention. Search coverage is selective. Older gauge catalogs, non-US families, prosecution files, legal status and freedom to operate remain open.\n",
+    "links": [
+      "LAB-C4",
+      "LAB-CX4",
+      "R3-IP3",
+      "R3-G3",
+      "PAT-US20020166251",
+      "PAT-US7984560",
+      "PAT-US11951581",
+      "PAT-US12076889",
+      "PAT-US9796358",
+      "PAT-US7497477",
+      "PAT-US6810569",
+      "CIT-0947f1ea794e",
+      "CIT-fd870298898d",
+      "CIT-d50ccda5ac7e",
+      "CIT-a7c68b98031f",
+      "CIT-ed8f193af9c4",
+      "CIT-dbebbe7b1a85",
+      "PAT-US5873175",
+      "PAT-US9074620",
+      "R3-NA3",
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "local": {
+      "../round2/memory.md": "#LAB-C4",
+      "../round2/memory-review.md": "#LAB-CX4"
+    },
+    "action": "The contact tip can drift even if the brake stays shut. Compare direct paired readings.",
+    "source": "transfer-art.md"
+  },
+  "PAT-US8468706": {
+    "id": "PAT-US8468706",
+    "title": "US8468706",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8468706",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8468706"
+  },
+  "PAT-US6473987": {
+    "id": "PAT-US6473987",
+    "title": "US6473987",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/6473987",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/6473987"
+  },
+  "PAT-US4941269": {
+    "id": "PAT-US4941269",
+    "title": "US4941269",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/4941269",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/4941269"
+  },
+  "PAT-US6505414": {
+    "id": "PAT-US6505414",
+    "title": "US6505414",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/6505414",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/6505414"
+  },
+  "PAT-US8531182": {
+    "id": "PAT-US8531182",
+    "title": "US8531182",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/8531182",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/8531182"
+  },
+  "PAT-US11733024": {
+    "id": "PAT-US11733024",
+    "title": "US11733024",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/11733024",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/11733024"
+  },
+  "PAT-US7353608": {
+    "id": "PAT-US7353608",
+    "title": "US7353608",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patent/7353608",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patent/7353608"
+  },
+  "CIT-6d2c27ec0599": {
+    "id": "CIT-6d2c27ec0599",
+    "title": "33/706",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/33/706",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/33/706"
+  },
+  "CIT-534a006403fd": {
+    "id": "CIT-534a006403fd",
+    "title": "33/831",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/33/831",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/33/831"
+  },
+  "CIT-45b468dc462f": {
+    "id": "CIT-45b468dc462f",
+    "title": "324/207.16",
+    "body": "Round three · see the linked report for examined passages, comparison and limits.\n\nhttps://patents.justia.com/patents-by-us-classification/324/207.16",
+    "links": [
+      "R3-GR3"
+    ],
+    "status": "Investigating",
+    "url": "https://patents.justia.com/patents-by-us-classification/324/207.16"
+  },
+  "R3-GR3": {
+    "id": "R3-GR3",
+    "title": "Can two opposed gauges verify a hidden edge?",
+    "body": "# GR3-001 · Can two opposed gauges verify a hidden edge?\n\n**Keep the split gauge as the baseline. Defer the mechanical differential.** Independent threshold decisions can reject one arbitrarily high bad channel if the other stays accurate. Agreement adds diagnostic information about unequal errors. A force-transmitting differential can defeat the very independence that supports that argument. This is a synthetic bench analysis, without aircraft process data or hardware results.\n\n## GR3-002 · What does the differential actually check?\n\nUse one coordinate increasing from P toward Q. Subscripts 1 and 2 denote the separate seating events. A and B are stored lengths. The same first edge x and the same second edge y are sensed by both channels for now.\n\n```text\nA = x − P₁                    B = Q₁ − x\na = A − (y − P₂)             b = (Q₂ − y) − B\na = x − y + (P₂ − P₁)        b = x − y + (Q₂ − Q₁)\na − b = A + B − (Q₂ − P₂) = (Q₁ − P₁) − (Q₂ − P₂)\n```\n\nThus a live agreement test **cannot see any shared y error**. The same check can be made by comparing stored total length against redocked span, even before touching y. With the same y and perfectly transmitted readings, a split gauge can recover b from a and that span residual. This numerical equivalence does not reproduce the fault isolation of a second physical measurement.\n\nIf tips sample different places, add (xₐ − xᵦ) − (yₐ − yᵦ) to the last expression. Agreement now also depends on edge shape and local deflection. A real taper can mimic a stop shift, or cancel one. Define whether both tips must sense the same section. Two samples cannot establish the minimum over an unobserved width.\n\n**Indistinguishable trials in mm.** Let P = 0 and Q = 100. First sense x = 52 and then y = 48.92. The observed overlap is 3.08. Now use true x = 51.72 with a shared 0.28 spacer at the first contact. Every measured length and check is unchanged while actual overlap falls to 2.80. Both channels clear 3.06. Alternatively move both stops +0.28 between events relative to stationary edges, without the spacer. Both estimates again rise by 0.28. Rigid translation of stops and work together is harmless. The dangerous motion is relative.\n\n## GR3-003 · One bad channel can move the good one\n\nLet the true overlap be t. When at least one reading r satisfies |r − t| ≤ e, requiring both readings above m + e guarantees t > m. The agreement test is unnecessary for that implication. This e must cover the **entire** valid channel including both contacts, storage, redocking and gate actuation. Two separate per-reading errors of ±e could cost 2e in subtraction. For healthy channels independently bounded by e, their difference can reach 2e. An agreement band of 0.020 with e = 0.060 can therefore hold valid pairs unless a tighter differential bound is justified.\n\nThe following conditional counterexample applies when the thresholds sense loaded tongue positions. Give each tongue reflected spring stiffness k about its unloaded reading u or v. Bridge the readings with a differential that resists disagreement with effective stiffness K, referred to the same coordinates. Static equilibrium minimizes\n\n```text\n[k(a − u)² + k(b − v)² + K(a − b)²] / 2\n(a + b)/2 = (u + v)/2\na − b = (u − v) k / (k + 2K)\n```\n\nFor true 2.95 and one +0.30 fault, u = 3.25 and v = 2.95. At K = 8k, equilibrium gives a = 3.10882 and b = 3.09118. Both exceed 3.06 and their gap 0.01765 is inside 0.020. The original good channel would have blocked release. This example assumes compliant supports and finite coupling. A low-force displacement pickup or a comparator sensing force could behave differently.\n\n**Design gate.** Latch two local pass decisions independently before bringing a check mechanism into contact. Keep each veto physically effective even if the comparator jams. A common reset must erase both on contact loss. A comparator reading already latched bits cannot detect numerical disagreement, so preserve separate coordinates for any subsequent comparison.\n\n## GR3-004 · Public patent challenge\n\n|Reference|Claim-level analogy and limit|\n|---|---|\n|[US8468706](https://patents.justia.com/patent/8468706), claim 1|A benchmark pin locates one hole, a movable test member locates another, and a perpendicular slider presents a receiving slot at the specified center distance. Slot half-width equals half the member width plus permissible error. Successful entry qualifies the distance. A physical clearance gate for a measured position is already explicit here. Its reference is a fixed specification.|\n|[US6473987](https://patents.justia.com/patent/6473987), claims 1, 2 and 4|Vacuum chucks grip a wafer. A calculator differences measured chuck position from a standard. Claim 4 places sensors 180° apart to obtain paired thickness measurements compensating axial wobble. This combines opposed readings with a reference subtraction. The objective is compensation for tilt rather than a two-channel veto.|\n|[US4941269](https://patents.justia.com/patent/4941269), claim 1|Opposed lever contacts on a C-block, unequal spring biases, arm-mounted measuring devices and a mechanism for opening the contacts. Direct mechanical comparator precedent with shared support and no redocking step in this claim.|\n|[US6505414](https://patents.justia.com/patent/6505414), claim 1|Opposed spindle and anvil, biaser, release, indicator drive and seal. The description explains master substitution and warns of soft workpiece deformation under measuring force. It supplies a familiar component comparator without two retained stop lengths.|\n|[US8531182](https://patents.justia.com/patent/8531182), claim 1|Three 120° magnetic sensors around a pivoting magnet give position and “generate a check value by summing” the signals or representatives, with a fail-safe signal past threshold. A geometric sum that removes the measured variable is a known redundancy strategy. Different magnetic geometry and electronics.|\n|[US11733024](https://patents.justia.com/patent/11733024), claims 1 and 6–9|Subsidiary circuits derive angles from different sensor subsets. Claim 7 compares to identify a faulty sensor, claim 8 adds majority voting and claim 9 uses two comparator circuits. Two opposed tongues cannot vote out a fault. This is magnetic rotation sensing.|\n|[US7353608](https://patents.justia.com/patent/7353608), claims 1 and 3|A common input gear drives multiple angular sensors. A jammed secondary path can break away to preserve the others. Claim 3 specifies a controlled-penetration laser weld. Mechanical fault isolation is already a recognized problem. Continued sensing after a jam has a different objective from retaining a veto.|\n\nStarting with [Jones's transferable length](transfer-art.md), mirror two gauges onto opposite stops and use the summed-position check of US8531182 to identify a disturbed reference. The transverse slot of US8468706 supplies a direct mechanical way to test that residual by aligning a window on one output with a tab on the other. A chamfer or excessive insertion force could drag the tab inside. An engineer trying to detect slippage has a concrete reason to do so. The claims checked do not establish the exact passive two-stage layout. This selective US search included [33/706](https://patents.justia.com/patents-by-us-classification/33/706), [33/831](https://patents.justia.com/patents-by-us-classification/33/831) and [324/207.16](https://patents.justia.com/patents-by-us-classification/324/207.16). It supplies an engineering combination challenge only.\n\n## GR3-005 · Decision experiment\n\nCompare two ordinary independent transfer gauges with the same threshold and recorded difference against the proposed linked device. Repeat the one-channel fault above on both sides. Measure each tip before, during and after engaging the differential with an independent reference. Sweep preload, stroke reversal and one jam. Add the shared spacer, common stop drift and a tapered coupon. Keep the true work coordinates independent of both stops.\n\nReject any linkage that turns one veto into a clearance. If common faults are in scope, require a separately registered work witness or leave the result unresolved. A third reading of the same obstructed edge cannot resolve the spacer example. Only pursue hardware if it preserves vetoes and demonstrates fewer pairing errors or shorter recovery time than the split gauge at equal detection. No such advantage has been demonstrated.\n",
+    "links": [
+      "R3-G3",
+      "R3-GA3",
+      "R3-IP3",
+      "DEC-0012",
+      "PAT-US8468706",
+      "PAT-US6473987",
+      "PAT-US4941269",
+      "PAT-US6505414",
+      "PAT-US8531182",
+      "PAT-US11733024",
+      "PAT-US7353608",
+      "CIT-6d2c27ec0599",
+      "CIT-534a006403fd",
+      "CIT-45b468dc462f",
+      "QUE-G3",
+      "REJ-G3"
+    ],
+    "status": "Investigating",
+    "local": {
+      "transfer-art.md": "#R3-GA3"
+    },
+    "action": "A stiff differential can erase independent evidence of a bad reading.",
+    "source": "opposed-review.md"
+  },
+  "QUE-NX3": {
+    "id": "QUE-NX3",
+    "title": "Test eight loose specimens against both controls",
+    "body": "First bound noise across pressings and choose a response without ceiling effects. Compare four, eight and sixteen at equal budget and equal cycles.",
+    "links": [
+      "R3-NX3",
+      "R3-NM3",
+      "DEC-0013"
+    ],
+    "status": "Queued",
+    "priority": 99
+  },
+  "QUE-G3": {
+    "id": "QUE-G3",
+    "title": "Look for independent evidence of marker slip",
+    "body": "Require one measured sequential task before building. Compare recorded free readings with coupled readings. Test both common errors and direction-specific faults.",
+    "links": [
+      "R3-IP3",
+      "R3-G3",
+      "R3-GR3"
+    ],
+    "status": "Queued",
+    "priority": 85
+  },
+  "REJ-G3": {
+    "id": "REJ-G3",
+    "title": "Force-coupled agreement",
+    "body": "An engaged linkage can turn a veto into apparent agreement. Reopen only with measured isolation.",
+    "links": [
+      "R3-G3",
+      "R3-GR3",
+      "DEC-0012"
+    ],
+    "status": "Rejected"
   },
   "QUE-C2": {
     "id": "QUE-C2",

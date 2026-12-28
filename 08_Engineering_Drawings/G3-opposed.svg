@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+<title id="title">G3 · Measure the first edge from two independent work stops</title>
+<desc id="desc">In the first step two bars store lengths to x. At the second seating each bar independently checks the new edge y. The outputs must not push the tongues toward each other.</desc>
+<defs>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V6" stroke="#7893a3" stroke-width="2"/></pattern>
+  <marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3 0 6Z" fill="#254156"/></marker>
+  <g id="base">
+    <rect x="105" y="0" width="790" height="95" rx="7" fill="#eaf0f4"/>
+    <path d="M94 0H115V95H94ZM885 0H906V95H885Z" fill="url(#hatch)" stroke="#345064" stroke-width="2"/>
+    <path d="M115 0V95M885 0V95" stroke="#254156" stroke-width="5"/>
+    <text x="60" y="57">P</text><text x="925" y="57">Q</text>
+  </g>
+</defs>
+<rect width="1000" height="650" fill="#fafcfd"/>
+<g font-family="DejaVu Sans,sans-serif" font-size="19" fill="#143449">
+  <text x="48" y="45" fill="#16796f" font-weight="bold" letter-spacing="2" font-size="16">G3   /   BENCH GEOMETRY</text>
+  <text x="48" y="87" font-size="32" font-weight="bold">Remember one edge from opposite stops</text>
+  <text x="48" y="132" font-weight="bold">1   Capture both distances before the first edge is hidden.</text>
+  <use href="#base" y="158"/>
+  <rect x="118" y="175" width="447" height="23" fill="#09827a"/>
+  <rect x="565" y="215" width="317" height="23" fill="#306698"/>
+  <path d="M565 150V265" stroke="#17394c" stroke-width="3"/>
+  <g font-weight="bold" fill="white" text-anchor="middle" font-size="16">
+    <text x="339" y="192">A = x − P</text><text x="723" y="232">B = Q − x</text>
+  </g>
+  <text x="580" y="176">x</text>
+  <text x="48" y="310" font-weight="bold">2   Reseat each bar and read the second edge independently.</text>
+  <use href="#base" y="340"/>
+  <rect x="118" y="355" width="317" height="23" fill="#09827a"/>
+  <rect x="435" y="395" width="447" height="23" fill="#306698"/>
+  <path d="M565 335V465" stroke="#344e62" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M435 335V465" stroke="#17394c" stroke-width="3"/>
+  <text x="410" y="351">y</text><text x="580" y="353">stored x</text>
+  <g font-weight="bold" fill="white" text-anchor="middle" font-size="16">
+    <text x="274" y="372">y − P</text><text x="704" y="412">Q − y</text>
+  </g>
+  <path d="M439 456H561" marker-start="url(#tip)" marker-end="url(#tip)" stroke="#254156" stroke-width="2"/>
+  <text x="500" y="486" text-anchor="middle">overlap x − y</text>
+  <g fill="#fff" font-weight="bold" text-anchor="middle">
+    <rect x="50" y="516" width="435" height="52" fill="#076e69" rx="6"/>
+    <text x="267" y="548">Check A − (y − P)</text>
+    <rect x="515" y="516" width="435" height="52" fill="#245580" rx="6"/>
+    <text x="732" y="548">Check (Q − y) − B</text>
+  </g>
+  <text x="50" y="604" font-size="18">Each check can block the display. A shared error in x or y can fool both.</text>
+  <text x="50" y="630" fill="#567183" font-size="15">Concept only   /   Separate lines show measurements at the same section   /   No aircraft dimensions</text>
+</g></svg>

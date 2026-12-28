@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s),main=$('main'),all=Object.values(db);
-const sections={home:'Overview',LAB:'Second round',BRF:'787 focus',INV:'Inventions',compare:'Compare',graph:'Graph',lab:'Lab',PRB:'Problems',RTE:'Routes',PAT:'Prior art',CMP:'Claims',DEV:'Engineering',timeline:'Timeline',SCI:'Principles',EXP:'Experiments',SIM:'Models',REV:'Reviews',REJ:'Rejected',OPP:'Opportunities',X:'Connections',QUE:'Queue',SRC:'Sources',CIT:'Further reading',DEC:'Decisions'};
+const sections={home:'Overview',R3:'Third round',LAB:'Second round',BRF:'787 focus',INV:'Inventions',compare:'Compare',graph:'Graph',lab:'Lab',PRB:'Problems',RTE:'Routes',PAT:'Prior art',CMP:'Claims',DEV:'Engineering',timeline:'Timeline',SCI:'Principles',EXP:'Experiments',SIM:'Models',REV:'Reviews',REJ:'Rejected',OPP:'Opportunities',X:'Connections',QUE:'Queue',SRC:'Sources',CIT:'Further reading',DEC:'Decisions'};
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const list=k=>all.filter(x=>x.id.startsWith(k+'-'));
 const options=(items,sel)=>items.map(x=>'<option value="'+esc(x)+'" '+(x===sel?'selected':'')+'>'+esc(db[x]?x+' · '+db[x].title:x)+'</option>').join('');
@@ -27,16 +27,17 @@ function body(x){
    out+='<tr>'+line.slice(1,-1).split('|').map(v=>'<'+cell+'>'+inline(v)+'</'+cell+'>').join('')+'</tr>';continue
   }
   if(table){out+='</table></div>';table=false}
-  if(line.startsWith('### '))out+='<h3>'+inline(line.slice(4))+'</h3>';
+  if(line.startsWith('- ')||line.startsWith('* '))out+='<p>• '+inline(line.slice(2))+'</p>';
+  else if(line.startsWith('### '))out+='<h3>'+inline(line.slice(4))+'</h3>';
   else if(line.startsWith('## '))out+='<h2>'+inline(line.slice(3))+'</h2>';
   else if(line)out+='<p>'+inline(line)+'</p>'
  }
  return out+(table?'</table></div>':'')
 }
 function home(){
-main.innerHTML='<section class="hero"><small>COMMERCIAL AVIATION　 /　 TOOLING</small><h1>When a depth stop<br>misses a chip</h1><p>Try a stationary gauge on five contact patterns. See why a lifted reference can give the same reading as a clean surface.</p><a href="#LAB-M4">Explore the gauge →</a><svg viewBox="0 0 400 300" fill="none" stroke="#8ad3e0"><g transform="rotate(-18 200 150)">'+Array.from({length:14},(_,i)=>'<path opacity="'+(.2+i*.05)+'" d="M30 '+(160+i*5)+' Q170 '+(5+i*4)+' 380 '+(120+i*6)+'"/>').join('')+'<path d="M60 65V132m-7 -9 7 9 7 -9M200 95V28m-7 9 7 -9 7 9M340 45V106m-7 -9 7 9 7 -9" stroke-width="3"/></g></svg></section><div class="stats">'+[['INV','Concepts'],['DEV','Technical studies'],['PAT','US documents'],['EXP','Test plans']].map(([k,t])=>'<a class="box" href="#'+k+'"><strong>'+list(k).length+'</strong>'+t+'</a>').join('')+'</div><h2>Dreamliner investigations</h2>'+cards(['LAB-A2','LAB-C2','LAB-S2'].map(id=>db[id]))+'<h2>Research funnel</h2><article>'+[['INV','Screened'],['DEV','Developed'],['CMP','Claim screens'],['REV','Eight-perspective reviews']].map(([k,t])=>{let n=list(k).filter(x=>/\d$/.test(x.id)).length;return t+' · '+n+'<progress value="'+n+'" max="'+list('INV').length+'"></progress>'}).join('')+'<p>No disclosure package cleared review. Patent coverage remains incomplete.</p></article><h2>Original scores · see second-round decisions</h2>'+cards(rankings['Weighted screen'].slice(0,3).map(id=>db[id]))}
+main.innerHTML='<section class="hero"><small>787 RESEARCH　 /　 ROUND 03</small><h1>When two gauges<br>agree by mistake</h1><p>A stiff linkage can make two readings agree even when the overlap is too short. Move the slider to see how.</p><a href="#R3-G3">Test the mechanism →</a><svg viewBox="0 0 400 300" fill="none" stroke="#8ad3e0" aria-hidden="true"><g transform="rotate(-12 200 150)"><rect x="30" y="55" width="340" height="190" rx="12" stroke-opacity=".45"/>'+Array.from({length:31},(_,i)=>'<path opacity=".52" d="M'+(50+i*10)+' 65v'+(i%5===0?25:12)+'"/>').join('')+'<path d="M55 118H240v22H55zM345 168H170v22h175z" fill="#73dace" fill-opacity=".24" stroke-width="2"/><path d="M170 98V220M240 98V220" stroke-dasharray="5 5"/><path stroke="white" stroke-width="2" d="M172 213H238m-8 -6 8 6 -8 6m-50 -12 -8 6 8 6"/></g></svg></section><div class="stats">'+[['R3','New reports'],['LAB','Round two reports'],['PAT','US patent documents'],['INV','Original concepts']].map(([k,t])=>'<a class="box" href="#'+k+'"><strong>'+list(k).length+'</strong>'+t+'</a>').join('')+'</div><h2>Dreamliner investigations</h2>'+cards(['R3-IP3','R3-NX3','R3-NP3','R3-NS3','R3-NA3','R3-NM3'].map(id=>db[id]))+'<h2>Research funnel</h2><article>'+[['INV','Screened'],['DEV','Developed'],['CMP','Claim screens'],['REV','Eight-perspective reviews']].map(([k,t])=>{let n=list(k).filter(x=>/\d$/.test(x.id)).length;return t+' · '+n+'<progress value="'+n+'" max="'+list('INV').length+'"></progress>'}).join('')+'<p>No disclosure package cleared review. Patent coverage remains incomplete.</p></article><h2>Original scores · see later decisions first</h2>'+cards(rankings['Weighted screen'].slice(0,3).map(id=>db[id]))}
 function graph(id){
-let x=db[id]||db['LAB-M4'],ns=x.links;
+let x=db[id]||db['R3-G3'],ns=x.links;
 main.innerHTML='<h1>Knowledge graph</h1><select id="focus" aria-label="Focus">'+options(Object.keys(db),x.id)+'</select> <a href="#'+x.id+'">Open record →</a><article class="graph"><svg style="max-height:none" viewBox="0 0 860 '+Math.ceil(ns.length/2)*62+'">'+ns.map((k,i)=>{let a=i%2?603:3,b=Math.floor(i/2)*62+3,h=Math.ceil(ns.length/2)*31;return '<path stroke="#94becb" d="M430 '+h+' L'+(i%2?a:a+254)+' '+(b+25)+'"/><a href="#graph/'+k+'"><rect x="'+a+'" y="'+b+'" width="254" height="51" rx="10" fill="#e6f4f7"/><text x="'+(a+10)+'" y="'+(b+19)+'" font-size="13">'+k+'</text><text x="'+(a+10)+'" y="'+(b+39)+'" font-size="13">'+esc(db[k].title.slice(0,31))+'</text></a>'}).join('')+'<rect x="325" y="50%" transform="translate(0,-23)" width="210" height="46" fill="#123853" rx="12"/><text x="430" y="50%" dy="5" fill="white" text-anchor="middle">'+x.id+'</text></svg></article>'+cards(ns.map(k=>db[k]));
 $('#focus').onchange=e=>location.hash='graph/'+e.target.value
 }
@@ -62,9 +63,11 @@ else if(k==='home')home();else if(k==='graph')graph(arg);else if(k==='compare')c
 $('#query').oninput=()=>{if(location.hash!=='#search')location.hash='search';else catalog('search')};
 window.onhashchange=render;render();
 function interactive(x){
+ if(x.id==='R3-G3')opposed(main.querySelector('article'));
+ if(x.id==='R3-NX3')couponArray(main.querySelector('article'));
  if(x.id==='LAB-C2')splice(main.querySelector('article'));
  if(x.id==='LAB-M4')sector(main.querySelector('article'));
- if(x.update)main.querySelector('article').before(Object.assign(document.createElement('div'),{innerHTML:'<a class="box" href="#'+x.update+'"><b>Second-round decision → </b>'+esc(db[x.update].action)+'</a>'}));
+ if(x.update)main.querySelector('article').before(Object.assign(document.createElement('div'),{innerHTML:'<a class="box" href="#'+x.update+'"><b>Updated decision → </b>'+esc(db[x.update].action)+'</a>'}));
  if(x.diagram){
  const el=document.createElement('article');
  el.innerHTML='<small>FUNCTIONAL PATH · Select a branch</small><h3>'+esc(x.diagram[0])+'</h3><div class="filters"><button>Upper path</button><button>Lower path</button></div><output></output>';
@@ -116,4 +119,57 @@ function splice(element){
   demo.querySelector('output').textContent='Nominal '+n+' · minimum '+worst+' · '+(worst<3?'Review splice':'Meets this example only')
  };
  demo.oninput()
+}
+
+function opposed(element){
+ const panel=document.createElement('article');
+ panel.innerHTML=`<h2>Can the linkage create a false pass?</h2>
+ <p>The true overlap is 2.95 mm. One reading is high by 0.30 mm. The other starts out correct. Increasing the linkage stiffness draws the two readings together.</p>
+ <label>Linkage stiffness ÷ local stiffness <strong id="ratioVal"></strong>
+ <input id="ratio" type="range" min="0" max="10" value="8" step=".25"></label>
+ <svg viewBox="0 0 520 176" role="img" aria-label="Separate readings and readings pulled toward one another by a linkage"></svg>
+ <output aria-live="polite"></output><p id="loaded"></p>
+ <p>In this mock test, both readings must exceed 3.06 mm and differ by at most 0.020 mm. The independent readings always flag this case. These are synthetic values from GR3-003.</p>`;
+ element.before(panel);
+ panel.oninput=()=>{
+   const r=$('#ratio').valueAsNumber, gap=.30/(1+2*r), a=3.10+gap/2,b=3.10-gap/2;
+   $('#ratioVal').textContent=r.toFixed(2);
+   const x=v=>115+(v-2.88)*850;
+   let svg='<rect x="'+x(3.06)+'" y="28" width="'+(505-x(3.06))+'" height="112" fill="#ddf3ed"/><path d="M'+x(3.06)+' 26v117" stroke="#0b756d" stroke-dasharray="5 4"/><text x="'+x(3.06)+'" y="18" text-anchor="middle" fill="#0b756d">3.06</text>';
+   for(const [label,y,u,v] of [['Free',60,3.25,2.95],['Linked',116,a,b]]){
+     svg+='<text x="4" y="'+(y+6)+'" fill="#193a53" font-size="18">'+label+'</text><path d="M108 '+y+'H505" stroke="#9eb4c3"/>';
+     for(const [t,dy,color] of [[u,-7,'#116486'],[v,7,'#a24a10']])
+       svg+='<circle cx="'+x(t)+'" cy="'+(y+dy)+'" r="7" fill="'+color+'"/>';
+   }
+   panel.querySelector('svg').innerHTML=svg+'<text x="114" y="166" fill="#567183">2.88</text><text x="505" y="166" text-anchor="end" fill="#567183">3.34 mm</text>';
+   panel.querySelector('output').textContent=a.toFixed(4)+' and '+b.toFixed(4)+' mm · gap '+gap.toFixed(4)+' mm';
+   $('#loaded').textContent=b>3.06 && gap<=.020?'False pass. The linkage moves the good reading above the threshold.':'Hold. The original error is still detectable.'
+ };
+ panel.oninput()
+}
+
+function couponArray(element){
+ const panel=document.createElement('article');
+ panel.innerHTML=`<h2>Test the eight-site layout</h2>
+ <p>Each cell lists preparations A and B. Teal pairs contribute positively to the interaction estimate. Orange pairs subtract. A single dot marks an unused site.</p>
+ <label>Press bias <select id="bias"><option>Cubic gradient</option><option>Stable fourth-order gradient</option><option>Fourth-order gradient changes sign</option></select></label>
+ <div class="grid" id="arrays"></div><output aria-live="polite"></output>
+ <p>The true interaction is zero. Reversing A cancels a stable position effect across pressings. A changing effect can survive the reversal.</p>`;
+ element.before(panel);
+ panel.oninput=()=>{
+   const positions=[-3,-1,1,3],mode=$('#bias').selectedIndex, values=[];
+   $('#arrays').innerHTML=[0,1].map(flip=>{
+     let sum=0, rows='';
+     for(const x of positions)for(const y of positions){
+       const blank=Math.abs(x)===Math.abs(y), a=Number(x>0)^flip, b=Number((y>0)===(Math.abs(y)===1));
+       const field=mode===0?x*x*y:x*x*x*y/8*(mode===2&&flip?-1:1);
+       if(!blank)sum+=(a===b?1:-1)*field/2;
+       rows+='<span style="padding:11px 0;text-align:center;border-radius:4px;background:'+(blank?'#edf2f6':a===b?'#086860':'#9f491f')+';color:'+(blank?'#758999':'white')+'">'+(blank?'·':''+a+b)+'</span>'
+     }
+     values.push(sum);
+     return '<div><h3>Press '+(flip+1)+'</h3><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px">'+rows+'</div></div>'
+   }).join('');
+   panel.querySelector('output').textContent='Press 1 = '+values[0]+' · Press 2 = '+values[1]+' · Mean = '+(values[0]+values[1])/2
+ };
+ panel.oninput()
 }

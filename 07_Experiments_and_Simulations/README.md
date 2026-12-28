@@ -32,3 +32,8 @@ K | Rate ratio | Hours
 301 | 1.222 | 2.455
 308 | 1.923 | 1.560
 313 | 2.625 | 1.143
+
+
+## Round three
+
+[Eight-site layout sheet](NX3-layout.csv) · [Design notes](../06_Technical_Development/round3/sparse.md) · [Gauge comparison](../06_Technical_Development/round3/opposed.md) · [All new models](../00_Executive_Summary/round3.md)
