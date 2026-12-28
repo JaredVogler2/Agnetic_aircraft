@@ -1,5 +1,7 @@
 # Airframe research library
 
+**Start with [the second-round 787 decisions](00_Executive_Summary/round2.md).** The initial three-pad priority was overturned. Try the [drawing checker](06_Technical_Development/round2/coverage.md), [sequential locator study](06_Technical_Development/round2/memory.md) or [stationary gauge](06_Technical_Development/round2/foot.md). The [standalone dashboard](dashboard/Airframe.html) includes interactive examples of the overlap and tooling checks. All findings are pre-experimental.
+
 **Public research record • pre-experimental • no release authority.** The owner explicitly authorized publication of this campaign despite the patent disclosure risk. Treat all published material as public. Future unpublished inventions remain subject to the confidentiality instructions in Goal.md.
 
 Start with [decisions](00_Executive_Summary/README.md), [catalog](MASTER_INDEX.md), [status](RESEARCH_STATUS.md) and [continuation instructions](AGENTS.md). The original brief is [Goal.md](Goal.md).

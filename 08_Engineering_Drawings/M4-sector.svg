@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="730" viewBox="0 0 1100 730" role="img">
+<title>Stationary contact comparator • kinematics of one sector</title>
+<desc>Separate paths carry the central load and detect neighboring height and slope. Two coupled equal spacing levers produce the predicted signed output for a narrow or wider step.</desc>
+<style>
+text{font:18px sans-serif;fill:#172f43}.title{font:bold 31px sans-serif}.sub{font:bold 19px sans-serif;fill:#145978}.small{font:16px sans-serif}.teal{fill:#007e79}.gold{fill:#ac4d19}.rule{stroke:#bfd1da;stroke-width:1.5}.dim{stroke:#738da2;stroke-dasharray:5 4;fill:none}
+</style>
+<rect width="1100" height="730" rx="18" fill="#f3f7fa"/>
+<text class="title" x="40" y="54">Can a depth stop detect a raised support?</text>
+<text x="40" y="85">M4  /  One stationary sector • conceptual linkage • not to scale</text>
+<rect x="32" y="110" width="1036" height="330" fill="white" rx="16"/>
+<text class="sub" x="55" y="146">01    Measure four neighbors around a rigid land</text>
+<text x="55" y="175" class="small">Forks clear the land in depth. Each pivot follows the mean height of its tips.</text>
+<path fill="#24465e" d="M332 201h26v140h-26z"/>
+<path d="M345 188v53m-8 -8 8 8 8 -8" fill="none" stroke="#7993a0" stroke-width="4"/>
+<path d="M345 203v31m-6 -5 6 6 6 -6" fill="none" stroke="white" stroke-width="3"/>
+<path d="M105 349V265H585V349" fill="none" stroke="#007e79" stroke-width="7"/>
+<path d="M175 349V306H515V349" fill="none" stroke="#c5652f" stroke-width="7"/>
+<g fill="white" stroke-width="4"><circle cx="345" cy="265" r="7" stroke="#007e79"/><circle cx="345" cy="306" r="7" stroke="#c5652f"/></g>
+<path stroke="#7d92a1" stroke-width="5" d="M75 351H615"/>
+<path fill="#bf552c" d="M325 341h40v8h-40z"/>
+<path class="dim" d="M105 358v37M175 358v37M345 354v41M515 358v37M585 358v37"/>
+<g text-anchor="middle"><text x="105" y="417">−λs</text><text x="175" y="417">−s</text><text x="345" y="417">0</text><text x="515" y="417">s</text><text x="585" y="417">λs</text></g>
+<path d="M360 214H672M585 265H672M515 306H672M368 344l269 29h35" class="dim"/>
+<text x="683" y="220">Stop load through fixed land</text>
+<text x="683" y="271" class="teal">Outer rocker • midpoint B</text>
+<text x="683" y="312" class="gold">Inner rocker • midpoint A</text>
+<text x="683" y="378">Raised spot beneath land</text>
+<text x="683" y="407" class="small">Exaggerated lift, flat mock coupon</text>
+<rect x="32" y="456" width="502" height="244" fill="white" rx="16"/>
+<text class="sub" x="55" y="492">02    Floating readout at λ = √2</text>
+<path class="dim" d="M90 539v84m180 -84v84m180 -84v84"/>
+<path d="M90 597L450 551" fill="none" stroke="#24465e" stroke-width="6"/>
+<circle cx="90" cy="597" r="8" fill="#007e79"/><circle cx="270" cy="574" r="8" fill="#c5652f"/><circle cx="450" cy="551" r="8" fill="#24465e"/>
+<text x="82" y="534" class="teal">B</text><text x="263" y="534" class="gold">A</text><text x="410" y="534">2A − B</text>
+<text x="55" y="650">Compare the tip to the fixed land.</text>
+<text x="55" y="677" class="small">Use separate flags for rocker angle mismatch.</text>
+<rect x="551" y="456" width="517" height="244" fill="white" rx="16"/>
+<text class="sub" x="573" y="492">03    Responses at equal step height t</text>
+<g fill="none" stroke="#24465e" stroke-width="4">
+<path d="M575 547h82v-20h26v20h82M575 598h36v-20h118v20h36M575 648h190"/>
+</g>
+<text x="779" y="544">Land alone</text><text x="983" y="544">+t</text>
+<text x="779" y="594">Land + inner pair</text><text x="983" y="594">−t</text>
+<text x="779" y="646">All contacts</text><text x="983" y="646">0</text>
+<text class="small" x="573" y="679">A flat indication can hide a broad film.</text>
+</svg>

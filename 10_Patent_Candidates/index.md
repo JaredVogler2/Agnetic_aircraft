@@ -32,7 +32,7 @@ Claim 2. The apparatus of claim 1 wherein each well receives a split of the same
 
 Other linked documents are context or citation leads. No finding of novelty.
 
-[INV-0001](../dashboard/index.html#INV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [PAT-US12559593](../dashboard/index.html#PAT-US12559593) · [PAT-US10843180](../dashboard/index.html#PAT-US10843180) · [PAT-US12631403](../dashboard/index.html#PAT-US12631403) · [PAT-US11655340](../dashboard/index.html#PAT-US11655340) · [PAT-US20260225055](../dashboard/index.html#PAT-US20260225055)
+[INV-0001](../dashboard/index.html#INV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [PAT-US12559593](../dashboard/index.html#PAT-US12559593) · [PAT-US10843180](../dashboard/index.html#PAT-US10843180) · [PAT-US12631403](../dashboard/index.html#PAT-US12631403) · [PAT-US11655340](../dashboard/index.html#PAT-US11655340) · [PAT-US20260225055](../dashboard/index.html#PAT-US20260225055) · [LAB-S2](../dashboard/index.html#LAB-S2)
 
 ## CMP-0002 · Rebound fork • feature comparison
 
@@ -172,7 +172,9 @@ Other linked documents are context or citation leads. No finding of novelty.
 
 ## CMP-0006 · Load loop bridge • feature comparison
 
-Awaiting Evidence
+Superseded
+
+Initial screen superseded. See LAB-A2 before considering development.
 
 A • an independent datum bridge sampling local gaps on both force ramps
 B • a matched load residual that inhibits transfer to a shim model
@@ -202,7 +204,7 @@ Claim 2. The apparatus of claim 1 wherein a rigid reference cycle subtracts fixt
 
 Other linked documents are context or citation leads. No finding of novelty.
 
-[INV-0021](../dashboard/index.html#INV-0021) · [RTE-0006](../dashboard/index.html#RTE-0006) · [PAT-US12775264](../dashboard/index.html#PAT-US12775264) · [PAT-US6618505](../dashboard/index.html#PAT-US6618505) · [PAT-US12754006](../dashboard/index.html#PAT-US12754006) · [PAT-US5604974](../dashboard/index.html#PAT-US5604974) · [REV-0006](../dashboard/index.html#REV-0006)
+[INV-0021](../dashboard/index.html#INV-0021) · [RTE-0006](../dashboard/index.html#RTE-0006) · [PAT-US12775264](../dashboard/index.html#PAT-US12775264) · [PAT-US6618505](../dashboard/index.html#PAT-US6618505) · [PAT-US12754006](../dashboard/index.html#PAT-US12754006) · [PAT-US5604974](../dashboard/index.html#PAT-US5604974) · [LAB-A2](../dashboard/index.html#LAB-A2) · [REV-0006](../dashboard/index.html#REV-0006)
 
 ## CMP-0007 · Reversing air mandrel • feature comparison
 

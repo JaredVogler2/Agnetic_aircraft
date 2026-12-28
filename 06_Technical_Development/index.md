@@ -122,7 +122,9 @@ Off-aircraft only. Control tool accountability, material compatibility and calib
 
 ## DEV-0006 · Load loop bridge • technical review
 
-Awaiting Experimentation
+Superseded
+
+Initial screen superseded. See LAB-A2 before considering development.
 
 Comparator • Free shape model. Datum slip and clamp history bias load-specific gaps.
 
@@ -142,7 +144,7 @@ Planning assumption • USD 85k for an exploratory study, sensitivity 0.5–2×.
 
 Off-aircraft only. Control tool accountability, material compatibility and calibration. Require independent engineering, process and certification review before any production credit.
 
-[INV-0021](../dashboard/index.html#INV-0021) · [SCI-0006](../dashboard/index.html#SCI-0006) · [EXP-0006](../dashboard/index.html#EXP-0006) · [FML-0006](../dashboard/index.html#FML-0006) · [OPP-0006](../dashboard/index.html#OPP-0006) · [SRC-0010](../dashboard/index.html#SRC-0010) · [SRC-0012](../dashboard/index.html#SRC-0012) · [SRC-0014](../dashboard/index.html#SRC-0014) · [SRC-0019](../dashboard/index.html#SRC-0019) · [SRC-0020](../dashboard/index.html#SRC-0020) · [SRC-0023](../dashboard/index.html#SRC-0023) · [PAT-US12775264](../dashboard/index.html#PAT-US12775264) · [PAT-US6618505](../dashboard/index.html#PAT-US6618505) · [PAT-US12754006](../dashboard/index.html#PAT-US12754006) · [PAT-US5604974](../dashboard/index.html#PAT-US5604974) · [RTE-0006](../dashboard/index.html#RTE-0006)
+[INV-0021](../dashboard/index.html#INV-0021) · [SCI-0006](../dashboard/index.html#SCI-0006) · [EXP-0006](../dashboard/index.html#EXP-0006) · [FML-0006](../dashboard/index.html#FML-0006) · [OPP-0006](../dashboard/index.html#OPP-0006) · [SRC-0010](../dashboard/index.html#SRC-0010) · [SRC-0012](../dashboard/index.html#SRC-0012) · [SRC-0014](../dashboard/index.html#SRC-0014) · [SRC-0019](../dashboard/index.html#SRC-0019) · [SRC-0020](../dashboard/index.html#SRC-0020) · [SRC-0023](../dashboard/index.html#SRC-0023) · [PAT-US12775264](../dashboard/index.html#PAT-US12775264) · [PAT-US6618505](../dashboard/index.html#PAT-US6618505) · [PAT-US12754006](../dashboard/index.html#PAT-US12754006) · [PAT-US5604974](../dashboard/index.html#PAT-US5604974) · [LAB-A2](../dashboard/index.html#LAB-A2) · [RTE-0006](../dashboard/index.html#RTE-0006)
 
 ## DEV-0007 · Reversing air mandrel • technical review
 

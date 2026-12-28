@@ -746,7 +746,7 @@ FIG. 1 is a schematic illustration of an exposure apparatus having features of t
 
 https://patents.justia.com/patent/20110157576
 
-[CMP-0007](../dashboard/index.html#CMP-0007) · [PRB-0007](../dashboard/index.html#PRB-0007) · [DEV-0007](../dashboard/index.html#DEV-0007) · [RTE-0007](../dashboard/index.html#RTE-0007) · [INV-0025](../dashboard/index.html#INV-0025)
+[CMP-0007](../dashboard/index.html#CMP-0007) · [PRB-0007](../dashboard/index.html#PRB-0007) · [DEV-0007](../dashboard/index.html#DEV-0007) · [RTE-0007](../dashboard/index.html#RTE-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [LAB-M3X](../dashboard/index.html#LAB-M3X)
 
 ## PAT-US11241730 · Portable test instrument for rivet nut setting tool
 
@@ -967,7 +967,7 @@ FIG. 1 illustrate a hole measurement system in an illustrative embodiment.
 
 https://patents.justia.com/patent/12693110
 
-[PAT-US4837615](../dashboard/index.html#PAT-US4837615) · [REV-ASM](../dashboard/index.html#REV-ASM)
+[PAT-US4837615](../dashboard/index.html#PAT-US4837615) · [REV-ASM](../dashboard/index.html#REV-ASM) · [LAB-A2](../dashboard/index.html#LAB-A2)
 
 ## PAT-US4837615 · U.S. Patent for Gap measuring apparatus
 
@@ -1035,7 +1035,7 @@ No caption extracted
 
 https://patents.justia.com/patent/12686755
 
-[REV-SEA](../dashboard/index.html#REV-SEA)
+[REV-SEA](../dashboard/index.html#REV-SEA) · [LAB-S2](../dashboard/index.html#LAB-S2)
 
 ## PAT-US11505702 · Controlled cure rate using polyether-coated synergists
 
@@ -1120,4 +1120,714 @@ FIG. 1 is a photograph showing a fastener and a UV-curable clear seal cap prior 
 
 https://patents.justia.com/patent/9533798
 
-[REV-SEA](../dashboard/index.html#REV-SEA)
+[REV-SEA](../dashboard/index.html#REV-SEA) · [LAB-S2](../dashboard/index.html#LAB-S2)
+
+## PAT-US12783743 · US12783743, claims 1 and 4
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12783743
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## PAT-US11847381 · US11847381, claim 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/11847381
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## PAT-US12450412 · US12450412, claim 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12450412
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## PAT-US4289037 · US4289037
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4289037
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US5892157 · US5892157
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5892157
+
+[LAB-A2](../dashboard/index.html#LAB-A2) · [LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## PAT-US20030226404 · US20030226404A1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/20030226404
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US7194916 · US7194916
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7194916
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US7047156 · US7047156
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7047156
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US8407906 · US8407906
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8407906
+
+[LAB-A2](../dashboard/index.html#LAB-A2) · [LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## PAT-US5610846 · US5610846
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5610846
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US12638368 · US12638368
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12638368
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US10823654 · US10823654
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/10823654
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## PAT-US12102498 · US12102498
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12102498
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## PAT-US12449299 · US12449299
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12449299
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## PAT-US6992482 · US6992482
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6992482
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## PAT-US8519702 · US8519702
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8519702
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## PAT-US12313592 · US12313592
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12313592
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## PAT-US12287272 · Boeing US12287272
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12287272
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## PAT-US10890642 · US10890642
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/10890642
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## PAT-US8624612 · US8624612
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8624612
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## PAT-US12429397 · US12429397, background
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12429397
+
+[LAB-W2](../dashboard/index.html#LAB-W2) · [LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US11860065 · US11860065
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/11860065
+
+[LAB-W2](../dashboard/index.html#LAB-W2) · [LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US9869627 · US9869627
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9869627
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## PAT-US10473549 · US10473549
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/10473549
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## PAT-US11774315 · US11774315
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/11774315
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## PAT-US10845292 · US10845292
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/10845292
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## PAT-US12823679 · US12823679
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12823679
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## PAT-US10895514 · US10895514, claim 1, Example 1 and Table 3
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/10895514
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US7892496 · US7892496
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7892496
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US12416542 · US12416542
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/12416542
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US4649740 · US4649740
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4649740
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US9146149 · US9146149
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9146149
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## PAT-US4941359 · US4941359
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4941359
+
+[LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## PAT-US4589288 · US4589288
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4589288
+
+[LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## PAT-US5848859 · Boeing US5848859
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5848859
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## PAT-US5161922 · US5161922
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5161922
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## PAT-US8025467 · Airbus US8025467 cl. 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8025467
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## PAT-US5947654 · McDonnell Douglas US5947654 cl. 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5947654
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## PAT-US5051933 · Boeing US5051933 cl. 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5051933
+
+[LAB-M2](../dashboard/index.html#LAB-M2) · [LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US7275331 · GM US7275331 cl. 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7275331
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## PAT-US4084324 · US4084324, Measuring instrument
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4084324
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X) · [LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US4592149 · US4592149
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4592149
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US5822877 · US5822877
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5822877
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US4718173 · US4718173
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4718173
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US5540082 · US5540082
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5540082
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US6674029 · US6674029
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6674029
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US9404779 · US9404779
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/9404779
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## PAT-US4541182 · US4541182
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4541182
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US4322887 · US4322887
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4322887
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US3959886 · US3959886
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/3959886
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US4024646 · US4024646
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4024646
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US5067250 · US5067250
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5067250
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X) · [LAB-CX4](../dashboard/index.html#LAB-CX4)
+
+## PAT-US5048195 · US5048195
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5048195
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US5269070 · US5269070
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5269070
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US7194819 · US7194819
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7194819
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US4776102 · US4776102
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4776102
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US4611408 · US4611408
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4611408
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## PAT-US4846058 · Farris US4846058
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4846058
+
+[LAB-CX2](../dashboard/index.html#LAB-CX2) · [LAB-CX3](../dashboard/index.html#LAB-CX3)
+
+## PAT-USRE36608 · Excellon USRE36608
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/RE36608
+
+[LAB-CX2](../dashboard/index.html#LAB-CX2)
+
+## PAT-US5479722 · US5479722
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5479722
+
+[LAB-CX2](../dashboard/index.html#LAB-CX2)
+
+## PAT-US6098538 · US6098538
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6098538
+
+[LAB-CX2](../dashboard/index.html#LAB-CX2)
+
+## PAT-US4039368 · US4039368
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4039368
+
+[LAB-CX2](../dashboard/index.html#LAB-CX2)
+
+## PAT-US7762004 · GE US7762004
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/7762004
+
+[LAB-CX2](../dashboard/index.html#LAB-CX2)
+
+## PAT-US6234106 · US6234106, claim 1 and Fig. 1 description
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/6234106
+
+[LAB-CX3](../dashboard/index.html#LAB-CX3) · [LAB-CX4](../dashboard/index.html#LAB-CX4)
+
+## PAT-US4196690 · US4196690, claim 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4196690
+
+[LAB-CX3](../dashboard/index.html#LAB-CX3)
+
+## PAT-US5070621 · US5070621, claim 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5070621
+
+[LAB-CX3](../dashboard/index.html#LAB-CX3)
+
+## PAT-US5609058 · US5609058, claims 1 and 4
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/5609058
+
+[LAB-CX3](../dashboard/index.html#LAB-CX3)
+
+## PAT-US8552314 · US8552314, claim 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8552314
+
+[LAB-CX3](../dashboard/index.html#LAB-CX3)
+
+## PAT-US4195589 · US4195589
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4195589
+
+[LAB-CX4](../dashboard/index.html#LAB-CX4)
+
+## PAT-US8800474 · US8800474
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/8800474
+
+[LAB-CX4](../dashboard/index.html#LAB-CX4)
+
+## PAT-US4222390 · US4222390
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patent/4222390
+
+[LAB-CX4](../dashboard/index.html#LAB-CX4)

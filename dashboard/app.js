@@ -1,13 +1,15 @@
 const $=s=>document.querySelector(s),main=$('main'),all=Object.values(db);
-const sections={home:'Overview',BRF:'787 focus',INV:'Inventions',compare:'Compare',graph:'Graph',lab:'Lab',PRB:'Problems',RTE:'Routes',PAT:'Prior art',CMP:'Claims',DEV:'Engineering',timeline:'Timeline',SCI:'Principles',EXP:'Experiments',SIM:'Models',REV:'Reviews',REJ:'Rejected',OPP:'Opportunities',X:'Connections',QUE:'Queue',SRC:'Sources',DEC:'Decisions'};
+const sections={home:'Overview',LAB:'Second round',BRF:'787 focus',INV:'Inventions',compare:'Compare',graph:'Graph',lab:'Lab',PRB:'Problems',RTE:'Routes',PAT:'Prior art',CMP:'Claims',DEV:'Engineering',timeline:'Timeline',SCI:'Principles',EXP:'Experiments',SIM:'Models',REV:'Reviews',REJ:'Rejected',OPP:'Opportunities',X:'Connections',QUE:'Queue',SRC:'Sources',CIT:'Further reading',DEC:'Decisions'};
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const list=k=>all.filter(x=>x.id.startsWith(k+'-'));
 const options=(items,sel)=>items.map(x=>'<option value="'+esc(x)+'" '+(x===sel?'selected':'')+'>'+esc(db[x]?x+' · '+db[x].title:x)+'</option>').join('');
 function card(x){return '<a class="box" href="#'+x.id+'"><small>'+x.id+' · '+(x.year||x.status)+'</small><h3>'+esc(x.title)+'</h3>'+(x.score?'<span class="tag">'+x.score+'/100 · '+(x.primary?'Study':'Screen')+'</span> ':'')+esc(x.body.replace(/^# .*?\n/,'').replaceAll('**','').trim().slice(0,115))+'…</a>'}
 const cards=items=>'<div class="grid">'+items.map(card).join('')+'</div>';
 function body(x){
- const inline=line=>esc(line).replace(/\[([^\]]+)\]\((https?:\/\/[^)]+|\.\.\/[^)]+)\)|(https?:\/\/[^\s)]+)/g,(_,label,href,url)=>{
-  let dest=href||url;
+ const inline=line=>esc(line).replace(/\[([^\]]+)\]\(([^)]+)\)|(https?:\/\/[^\s)]+)/g,(_,label,href,url)=>{
+  let dest=x.local?.[href]||href||url;
+  if(dest.startsWith('#'))return '<a href="'+dest+'">'+label+'</a>';
+  if(!dest.startsWith('https://') && !dest.startsWith('../'))return label||url;
   if(dest.startsWith('../'))return '<a href="#BRF-0787">'+label+'</a>';
   return '<a target="_blank" rel="noreferrer" href="'+dest+'">'+(label||url)+'</a>'
  }).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
@@ -16,6 +18,8 @@ function body(x){
  for(let line of x.body.split('\n').slice(1)){
   if(line.startsWith('```')){out+=code?'</pre>':'<pre>';code=!code;continue}
   if(code){out+=esc(line)+'\n';continue}
+  if(line.startsWith('!['))continue;
+  if(line.startsWith('    ')){out+='<pre>'+esc(line.trimEnd())+'</pre>';continue}
   if(line.startsWith('|')){
    if(/^\|[- :|]+$/.test(line))continue;
    if(!table)out+='<div class="scroll"><table>';
@@ -23,15 +27,16 @@ function body(x){
    out+='<tr>'+line.slice(1,-1).split('|').map(v=>'<'+cell+'>'+inline(v)+'</'+cell+'>').join('')+'</tr>';continue
   }
   if(table){out+='</table></div>';table=false}
-  if(line.startsWith('## '))out+='<h2>'+inline(line.slice(3))+'</h2>';
+  if(line.startsWith('### '))out+='<h3>'+inline(line.slice(4))+'</h3>';
+  else if(line.startsWith('## '))out+='<h2>'+inline(line.slice(3))+'</h2>';
   else if(line)out+='<p>'+inline(line)+'</p>'
  }
  return out+(table?'</table></div>':'')
 }
 function home(){
-main.innerHTML='<section class="hero"><small>COMMERCIAL AVIATION　 /　 787</small><h1>Where fit changes<br>under load</h1><p>Two joints can show the same gap and respond differently to a shift in force. Explore the evidence behind a three-pad measurement study.</p><a href="#REV-ASM">Read the assembly review →</a><svg viewBox="0 0 400 300" fill="none" stroke="#8ad3e0"><g transform="rotate(-18 200 150)">'+Array.from({length:14},(_,i)=>'<path opacity="'+(.2+i*.05)+'" d="M30 '+(160+i*5)+' Q170 '+(5+i*4)+' 380 '+(120+i*6)+'"/>').join('')+'<path d="M60 65V132m-7 -9 7 9 7 -9M200 95V28m-7 9 7 -9 7 9M340 45V106m-7 -9 7 9 7 -9" stroke-width="3"/></g></svg></section><div class="stats">'+[['INV','Concepts'],['DEV','Technical studies'],['PAT','US documents'],['EXP','Test plans']].map(([k,t])=>'<a class="box" href="#'+k+'"><strong>'+list(k).length+'</strong>'+t+'</a>').join('')+'</div><h2>Dreamliner investigations</h2>'+cards(['BRF-0787','REV-SEA','REV-TEC'].map(id=>db[id]))+'<h2>Research funnel</h2><article>'+[['INV','Screened'],['DEV','Developed'],['CMP','Claim screens'],['REV','Eight-perspective reviews']].map(([k,t])=>{let n=list(k).filter(x=>/\d$/.test(x.id)).length;return t+' · '+n+'<progress value="'+n+'" max="'+list('INV').length+'"></progress>'}).join('')+'<p>No disclosure package cleared review. Patent coverage remains incomplete.</p></article><h2>Highest weighted screens</h2>'+cards(rankings['Weighted screen'].slice(0,3).map(id=>db[id]))}
+main.innerHTML='<section class="hero"><small>COMMERCIAL AVIATION　 /　 TOOLING</small><h1>When a depth stop<br>misses a chip</h1><p>Try a stationary gauge on five contact patterns. See why a lifted reference can give the same reading as a clean surface.</p><a href="#LAB-M4">Explore the gauge →</a><svg viewBox="0 0 400 300" fill="none" stroke="#8ad3e0"><g transform="rotate(-18 200 150)">'+Array.from({length:14},(_,i)=>'<path opacity="'+(.2+i*.05)+'" d="M30 '+(160+i*5)+' Q170 '+(5+i*4)+' 380 '+(120+i*6)+'"/>').join('')+'<path d="M60 65V132m-7 -9 7 9 7 -9M200 95V28m-7 9 7 -9 7 9M340 45V106m-7 -9 7 9 7 -9" stroke-width="3"/></g></svg></section><div class="stats">'+[['INV','Concepts'],['DEV','Technical studies'],['PAT','US documents'],['EXP','Test plans']].map(([k,t])=>'<a class="box" href="#'+k+'"><strong>'+list(k).length+'</strong>'+t+'</a>').join('')+'</div><h2>Dreamliner investigations</h2>'+cards(['LAB-A2','LAB-C2','LAB-S2'].map(id=>db[id]))+'<h2>Research funnel</h2><article>'+[['INV','Screened'],['DEV','Developed'],['CMP','Claim screens'],['REV','Eight-perspective reviews']].map(([k,t])=>{let n=list(k).filter(x=>/\d$/.test(x.id)).length;return t+' · '+n+'<progress value="'+n+'" max="'+list('INV').length+'"></progress>'}).join('')+'<p>No disclosure package cleared review. Patent coverage remains incomplete.</p></article><h2>Original scores · see second-round decisions</h2>'+cards(rankings['Weighted screen'].slice(0,3).map(id=>db[id]))}
 function graph(id){
-let x=db[id]||db['INV-0021'],ns=x.links;
+let x=db[id]||db['LAB-M4'],ns=x.links;
 main.innerHTML='<h1>Knowledge graph</h1><select id="focus" aria-label="Focus">'+options(Object.keys(db),x.id)+'</select> <a href="#'+x.id+'">Open record →</a><article class="graph"><svg style="max-height:none" viewBox="0 0 860 '+Math.ceil(ns.length/2)*62+'">'+ns.map((k,i)=>{let a=i%2?603:3,b=Math.floor(i/2)*62+3,h=Math.ceil(ns.length/2)*31;return '<path stroke="#94becb" d="M430 '+h+' L'+(i%2?a:a+254)+' '+(b+25)+'"/><a href="#graph/'+k+'"><rect x="'+a+'" y="'+b+'" width="254" height="51" rx="10" fill="#e6f4f7"/><text x="'+(a+10)+'" y="'+(b+19)+'" font-size="13">'+k+'</text><text x="'+(a+10)+'" y="'+(b+39)+'" font-size="13">'+esc(db[k].title.slice(0,31))+'</text></a>'}).join('')+'<rect x="325" y="50%" transform="translate(0,-23)" width="210" height="46" fill="#123853" rx="12"/><text x="430" y="50%" dy="5" fill="white" text-anchor="middle">'+x.id+'</text></svg></article>'+cards(ns.map(k=>db[k]));
 $('#focus').onchange=e=>location.hash='graph/'+e.target.value
 }
@@ -57,6 +62,9 @@ else if(k==='home')home();else if(k==='graph')graph(arg);else if(k==='compare')c
 $('#query').oninput=()=>{if(location.hash!=='#search')location.hash='search';else catalog('search')};
 window.onhashchange=render;render();
 function interactive(x){
+ if(x.id==='LAB-C2')splice(main.querySelector('article'));
+ if(x.id==='LAB-M4')sector(main.querySelector('article'));
+ if(x.update)main.querySelector('article').before(Object.assign(document.createElement('div'),{innerHTML:'<a class="box" href="#'+x.update+'"><b>Second-round decision → </b>'+esc(db[x.update].action)+'</a>'}));
  if(x.diagram){
  const el=document.createElement('article');
  el.innerHTML='<small>FUNCTIONAL PATH · Select a branch</small><h3>'+esc(x.diagram[0])+'</h3><div class="filters"><button>Upper path</button><button>Lower path</button></div><output></output>';
@@ -64,9 +72,9 @@ function interactive(x){
  el.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>el.querySelector('output').textContent=[0,i+1,i+3,5].map(n=>x.diagram[n]).join(' → '));
  el.querySelector('button').click()
  }
- if(!['REV-ASM','INV-0021','BRF-0787'].includes(x.id))return;
+ if(!['REV-ASM','INV-0021'].includes(x.id))return;
  let panel=document.createElement('article');
- panel.innerHTML='<h2>Shift force across three pads</h2><p>Synthetic planar model · Same total load of 9 N, zero net moment. The two mock stacks differ only in their response to bending.</p><label>Load transfer δ (N)<input type="range" min="-1.4" max="1.4" step="0.1" value="1" id="trim"></label><svg viewBox="0 0 500 240" aria-label="Forces and displacements at three pads"></svg><output></output><p>Teal shows stack A. Orange shows stack B. Absolute offsets and other bending modes can escape. See <a href="#REV-ASM">ASM-0003</a> for assumptions.</p>';
+ panel.innerHTML='<h2>Shift force across three pads</h2><a href="#LAB-A2">Why this candidate was set aside →</a><p>Synthetic planar model · Same total load of 9 N, zero net moment. The two mock stacks differ only in their response to bending.</p><label>Load transfer δ (N)<input type="range" min="-1.4" max="1.4" step="0.1" value="1" id="trim"></label><svg viewBox="0 0 500 240" aria-label="Forces and displacements at three pads"></svg><output></output><p>Teal shows stack A. Orange shows stack B. Absolute offsets and other bending modes can escape. See <a href="#REV-ASM">ASM-0003</a> for assumptions.</p>';
  main.querySelector('article').before(panel);
  const range=$('#trim');
  range.oninput=()=>{
@@ -74,4 +82,38 @@ function interactive(x){
  panel.querySelector('svg').innerHTML='<rect x="30" y="95" width="440" height="10" fill="#dfe8ef"/>'+q.map((v,i)=>'<g transform="translate('+p[i]+',0)"><text y="19" text-anchor="middle">'+(3+d*v).toFixed(1)+' N</text><path d="M0 27V88m-7 -7 7 7 7 -7" stroke="#153b59" stroke-width="'+(3+d*v)+'" fill="none"/></g>').join('')+[2,5].map((k,i)=>'<polyline fill="none" stroke="'+['#007f88','#d75b21'][i]+'" stroke-width="4" points="'+p.map((x,n)=>x+','+(165+4*k*d*q[n])).join(' ')+'"/>').join('');
  panel.querySelector('output').textContent='δ = '+d.toFixed(1)+' N · central travel A '+(6-4*d).toFixed(1)+' μm · B '+(6-10*d).toFixed(1)+' μm'
  };range.oninput()
+}
+function sector(element){
+ const demo=document.createElement('article');
+ demo.innerHTML='<h2>Which raised spots disappear?</h2><p>One stationary sector on a curved coupon. Change the contact pattern and spacing. The two outputs describe the ideal geometry with no instrument noise.</p><div class="grid"><label>Raised contacts<select id="feature"><option>Fixed land only</option><option>Land and both near tips</option><option>Land and one near tip</option><option>Near tips at half height</option><option>Uniform layer</option><option>Clean surface</option></select></label><label>Outer / inner spacing<select id="span"><option value="1.4142135623730951">√2 · equal pitches</option><option>1.8</option><option>2</option></select></label><label>Step height (μm)<input id="rise" type="range" min="10" max="80" value="30"></label></div><svg viewBox="0 0 540 215" aria-label="Five sensor positions and relative contact lift"></svg><output></output><p class="verdict"></p>';
+ element.before(demo);
+ demo.oninput=()=>{
+  const t=Number($('#rise').value),k=Number($('#span').value),idx=$('#feature').selectedIndex;
+  const d=[[0,0,1,0,0],[0,1,1,1,0],[0,1,1,0,0],[0,.5,1,.5,0],[1,1,1,1,1],[0,0,0,0,0]][idx].map(v=>v*t);
+  const points=[-1,-1/k,0,1/k,1],b=1/(k*k-1);
+  const h=d[2]-(1+b)*(d[1]+d[3])/2+b*(d[0]+d[4])/2;
+  const mismatch=d[4]-d[0]-k*(d[3]-d[1]);
+  let svg='<path d="M50 136 Q270 204 490 136" fill="none" stroke="#b1c7d5" stroke-width="4"/>';
+  for(let i=0;i<5;i++){
+   const x=270+220*points[i],y=170-34*points[i]**2;
+   const color=['#087972','#b05118','#173750','#b05118','#087972'][i];
+   svg+='<g transform="translate('+x+',0)"><text y="24" text-anchor="middle" fill="'+color+'">'+['Far','Near','Land','Near','Far'][i]+'</text><rect x="-10" width="20" y="34" height="'+(y-d[i]-34)+'" rx="4" fill="'+color+'"/><rect x="-15" width="30" y="'+(y-d[i])+'" height="'+d[i]+'" fill="#ffb34a"/><text y="201" text-anchor="middle">'+d[i]+' μm</text></g>'
+  }
+  demo.querySelector('svg').innerHTML=svg;
+  demo.querySelector('output').textContent='Height '+(Math.abs(h)<1e-8?0:h).toFixed(1)+' μm · scaled angle difference '+mismatch.toFixed(1)+' μm';
+  demo.querySelector('.verdict').textContent=idx===5?'Smooth quadratic curvature cancels in both outputs.':Math.abs(h)+Math.abs(mismatch)<1e-8?'Blind spot. Both outputs are zero despite a lifted land.':Math.abs(h)<1e-8?'The height signal cancels. The independent angle reading still changes.':'The ideal geometry produces a signal. Noise, tool compliance and contact width may hide it.';
+ };
+ demo.oninput()
+}
+function splice(element){
+ const demo=document.createElement('article');
+ demo.innerHTML='<h2>Same drawing, different minimum overlap</h2><p>A locating reference can move by one tick. The fourth case adds independent play at both ends. The last case resets the locator between operations. The minimum overlap required in this example is three ticks.</p><label>Physical reference <select id="datum"><option>Separate locators</option><option>Shared locator, same motion</option><option>Shared locator, opposite motion</option><option>Shared locator + ±0.6 play per end</option><option>Reset locator + ±0.6 play per end</option></select></label><label>Nominal overlap <input id="widthTicks" type="range" min="0" max="8" value="4"></label><svg viewBox="0 0 500 148" aria-label="Model of the least overlap between two pieces"></svg><output></output><p>Illustrative translation only. No aircraft dimensions or approved limits.</p>';
+ element.before(demo);
+ demo.oninput=()=>{
+  const mode=$('#datum').selectedIndex, n=Number($('#widthTicks').value), worst=Number((n-[2,0,2,1.2,3.2][mode]).toFixed(1));
+  const a=250+worst*12, b=250-worst*12;
+  demo.querySelector('svg').innerHTML='<path d="M20 40H'+a+'" stroke="#007e79" stroke-width="36"/><path d="M'+b+' 90H480" stroke="#2a5170" stroke-width="36"/><path d="M'+a+' 15V125M'+b+' 15V125" stroke="#ae5319" stroke-width="2" stroke-dasharray="4 3"/><text x="38" y="46" fill="white">D-1</text><text x="427" y="96" fill="white">D-2</text>';
+  demo.querySelector('output').textContent='Nominal '+n+' · minimum '+worst+' · '+(worst<3?'Review splice':'Meets this example only')
+ };
+ demo.oninput()
 }

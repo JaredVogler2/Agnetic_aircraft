@@ -3,6 +3,7 @@ from pathlib import Path
 from collections import defaultdict
 import json, re, itertools
 from models import report
+from campaign import compile_round
 
 ROOT=Path(__file__).resolve().parents[1]
 def write(path,s):
@@ -159,6 +160,7 @@ for n,file,j in [('ASM','assembly',6),('SEA','sealant',1),('TEC','technology',25
     add('REV-'+n,path.read_text().splitlines()[0].strip('# '),path.read_text(),['BRF-0787',ident('PRB',j),*refs],'Investigating')
 records['DEV-0008']['links'].append('PAT-US12836241')
 records['REV-ASM']['links'].append('SRC-0023')
+compile_round(ROOT,rows("round2"),records,add)
 def group(prefix):return [x for x in records.values() if x['id'].startswith(prefix+'-')]
 leads=[x for x in group('INV') if x['primary']]
 for tag in sorted({t for x in leads for t in x["tags"]}):
@@ -177,19 +179,20 @@ for k,x in records.items():
 for prefix,num in [('PRB',1),('RTE',2),('SCI',3),('INV',4),('PAT',5),('DEV',6),('CMP',10),('REJ',12),('OPP',13),('X',14),('QUE',16),('SRC',18)]:
     items=group(prefix)
     if prefix=='QUE':items.sort(key=lambda x:-x['priority'])
-    if prefix=='DEV':items+=group('FML')
+    if prefix=="DEV":items+=group("FML")
+    if prefix=="SRC":items+=group("CIT")
     if prefix=='RTE':items+=group('HYP')
     content='# '+folder(num)[3:].replace('_',' ')+'\n\n'+''.join(table(x['id']) for x in items)
     write(folder(num)+'/index.md',content)
 write(folder(7)+'/protocols.md','# Experiment register\n\n'+''.join(table(x['id']) for x in group('EXP')))
-doc(11,'# Disclosure gate\n\nNo filing packages endorsed. Each candidate still lacks controlled performance, an adequate independent claim search across jurisdictions and documented human inventive contribution. Public disclosure may foreclose rights. The following are challenges to draft concepts.\n\n'+''.join(table(x['id']) for x in group('REV') if x['id'][-1].isdigit()))
+doc(11,'# Disclosure gate\n\nReview the [latest engineering and prior-art decisions](../00_Executive_Summary/round2.md) first.\n\nNo filing packages endorsed. Each candidate still lacks controlled performance, an adequate independent claim search across jurisdictions and documented human inventive contribution. Public disclosure may foreclose rights. The following are challenges to draft concepts.\n\n'+''.join(table(x['id']) for x in group('REV') if x['id'][-1].isdigit()))
 rankers={'Weighted screen':weights,'Patent potential':[1,0,0,0,0,0,0,0],'Economic exposure':[0,1,0,0,0,0,0,0],'Speed':[0,0,2,0,0,1,0,0],'Low cost proxy':[0,0,0,0,0,1,0,0],'Transformation proxy':[0,1,-2,1,0,0,1,0],'Scientific originality proxy':[1,0,-2,0,0,0,0,0],'Portfolio':[1,0,0,0,1,0,1,0],'Independent inventor':[1,0,0,0,0,2,0,1],'Physical prototype':[0,0,2,0,1,2,0,0],'Research value':[1,1,-1,1,0,0,0,0]}
 rankings={}
 for name,w in rankers.items():
     def key(x):return (sum(a*b for a,b in zip(x['ratings'],w)),x['score'])
     rankings[name]=[x['id'] for x in sorted(group('INV'),key=key,reverse=True)]
 write('MASTER_INDEX.md','# Research catalog\n\n[Dashboard](dashboard/index.html) · [787 focus](00_Executive_Summary/787.md) · [Rankings](09_Financial_Analysis/README.md)\n\n'+'\n'.join(f"- [{k}](dashboard/index.html#{k}) {x['title']}" for k,x in sorted(records.items())))
-doc(9,'# Scenario economics and independent screens\n\nNo observed savings. Net annual USD = uses × (hours avoided × loaded hourly rate − consumables − expected rework cost per use) − fixed support. Recover study cost only if net positive. At 1000 uses, 0.5 h, $80/h, $15 variable and $10k support, net is $15k. Halving time saved produces a $5k annual loss. Add qualification and deployment separately. Do not add labor and delay without demonstrating independence. Study envelopes are assumptions for bench planning.\n\nScores use '+', '.join(criteria)+' in order. Weights 25/20/15/15/10/5/5/5 percent. Levels and rationale are shown per invention. Scores are conservative ordinal triage only. Low feasibility in exploration lists signals research distance, not evidence of novelty. Ties use weighted screen then ID.\n\n'+'\n\n'.join('## '+n+'\n\nCoefficients '+str(rankers[n])+'\n\n'+' · '.join(map(link,ids)) for n,ids in rankings.items()))
+doc(9,'# Scenario economics and independent screens\n\nRead the [787 handoff cost comparison](../06_Technical_Development/round2/business.md) before considering tooling.\n\nNo observed savings. Net annual USD = uses × (hours avoided × loaded hourly rate − consumables − expected rework cost per use) − fixed support. Recover study cost only if net positive. At 1000 uses, 0.5 h, $80/h, $15 variable and $10k support, net is $15k. Halving time saved produces a $5k annual loss. Add qualification and deployment separately. Do not add labor and delay without demonstrating independence. Study envelopes are assumptions for bench planning.\n\nScores use '+', '.join(criteria)+' in order. Weights 25/20/15/15/10/5/5/5 percent. Levels and rationale are shown per invention. Scores are conservative ordinal triage only. Low feasibility in exploration lists signals research distance, not evidence of novelty. Ties use weighted screen then ID.\n\n'+'\n\n'.join('## '+n+'\n\nCoefficients '+str(rankers[n])+'\n\n'+' · '.join(map(link,ids)) for n,ids in rankings.items()))
 for j,labels in enumerate(rows("drawings"),1): records[ident("INV",4*j-3)]["diagram"]=labels
 write('data/graph.json',json.dumps(records,indent=2,ensure_ascii=False))
 write('dashboard/data.js','const db='+json.dumps(records,ensure_ascii=False)+', rankings='+json.dumps(rankings)+';')
@@ -202,7 +205,7 @@ for j,labels in enumerate(rows('drawings'),1):
     for (x,y),label in zip(cells,labels,strict=True):
         svg+=f'<rect x="{x}" y="{y}" width="150" height="60" rx="12" fill="#153b59"/><text fill="white" font-size="15" font-family="sans-serif" text-anchor="middle" x="{x+75}" y="{y+35}">{escape(label)}</text>'
     write(folder(8)+'/'+ident('FIG',j)+'.svg',svg+'</svg>')
-doc(8,'# Functional drawings · conceptual only\n\nRead left to right. Branches show coupled observations or controls, never approved process sequences.\n\n'+'\n\n'.join(f"## {link(ident('INV',4*j-3))} · {port[j-1][4].split(':')[0]}\n\n![{ident('FIG',j)}]({ident('FIG',j)}.svg)" for j in range(1,11)))
+doc(8,'# Functional drawings · conceptual only\n\nSecond campaign · [Stationary gauge schematic](M4-sector.svg) · [Mechanical study](../06_Technical_Development/round2/foot.md)\n\nRead the first campaign diagrams left to right. Branches show coupled observations or controls, never approved process sequences.\n\n'+'\n\n'.join(f"## {link(ident('INV',4*j-3))} · {port[j-1][4].split(':')[0]}\n\n![{ident('FIG',j)}]({ident('FIG',j)}.svg)" for j in range(1,11)))
 html=(ROOT/'dashboard/index.html').read_text()
 for asset in ('data.js','app.js'):
     js=(ROOT/'dashboard'/asset).read_text().replace('</script','<\\/script')

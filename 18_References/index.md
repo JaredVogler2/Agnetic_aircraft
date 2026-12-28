@@ -228,7 +228,7 @@ Investigating
 
 https://www.govinfo.gov/content/pkg/FR-2025-12-09/pdf/2025-22363.pdf
 
-[PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [REV-ASM](../dashboard/index.html#REV-ASM)
+[PRB-0006](../dashboard/index.html#PRB-0006) · [SCI-0006](../dashboard/index.html#SCI-0006) · [DEV-0006](../dashboard/index.html#DEV-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [INV-0021](../dashboard/index.html#INV-0021) · [REV-ASM](../dashboard/index.html#REV-ASM) · [LAB-A2](../dashboard/index.html#LAB-A2)
 
 ## SRC-0024 · FAA AD 2025-09-12
 
@@ -238,7 +238,7 @@ Investigating
 
 https://www.govinfo.gov/content/pkg/FR-2025-05-14/pdf/2025-08346.pdf
 
-[PRB-0005](../dashboard/index.html#PRB-0005) · [SCI-0005](../dashboard/index.html#SCI-0005) · [DEV-0005](../dashboard/index.html#DEV-0005) · [RTE-0005](../dashboard/index.html#RTE-0005) · [INV-0017](../dashboard/index.html#INV-0017)
+[PRB-0005](../dashboard/index.html#PRB-0005) · [SCI-0005](../dashboard/index.html#SCI-0005) · [DEV-0005](../dashboard/index.html#DEV-0005) · [RTE-0005](../dashboard/index.html#RTE-0005) · [INV-0017](../dashboard/index.html#INV-0017) · [LAB-C2](../dashboard/index.html#LAB-C2) · [LAB-W2](../dashboard/index.html#LAB-W2) · [LAB-CB2](../dashboard/index.html#LAB-CB2) · [QUE-C2](../dashboard/index.html#QUE-C2)
 
 ## SRC-0025 · FAA AD 2026-22-05
 
@@ -248,7 +248,7 @@ Investigating
 
 https://www.govinfo.gov/content/pkg/FR-2026-11-02/pdf/2026-22318.pdf
 
-[PRB-0001](../dashboard/index.html#PRB-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [REV-SEA](../dashboard/index.html#REV-SEA)
+[PRB-0001](../dashboard/index.html#PRB-0001) · [SCI-0001](../dashboard/index.html#SCI-0001) · [DEV-0001](../dashboard/index.html#DEV-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [INV-0001](../dashboard/index.html#INV-0001) · [REV-SEA](../dashboard/index.html#REV-SEA) · [LAB-S2](../dashboard/index.html#LAB-S2)
 
 ## SRC-0026 · FAA AC 43-4B
 
@@ -289,3 +289,523 @@ Investigating
 https://www.law.cornell.edu/cfr/text/14/25.1703
 
 [PRB-0002](../dashboard/index.html#PRB-0002) · [SCI-0002](../dashboard/index.html#SCI-0002) · [DEV-0002](../dashboard/index.html#DEV-0002) · [RTE-0002](../dashboard/index.html#RTE-0002) · [INV-0005](../dashboard/index.html#INV-0005) · [PRB-0019](../dashboard/index.html#PRB-0019) · [SCI-0019](../dashboard/index.html#SCI-0019) · [DEV-0019](../dashboard/index.html#DEV-0019) · [RTE-0019](../dashboard/index.html#RTE-0019) · [INV-0073](../dashboard/index.html#INV-0073) · [PRB-0020](../dashboard/index.html#PRB-0020) · [SCI-0020](../dashboard/index.html#SCI-0020) · [DEV-0020](../dashboard/index.html#DEV-0020) · [RTE-0020](../dashboard/index.html#RTE-0020) · [INV-0077](../dashboard/index.html#INV-0077)
+
+## CIT-8cbf83dad20b · Open CASCADE OCAF, topological naming
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://dev.opencascade.org/doc/overview/html/occt_user_guides__ocaf.html
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## CIT-26ea22c27e63 · NIST STEP File Analyzer
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.nist.gov/services-resources/software/step-file-analyzer-and-viewer
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## CIT-8e12e390c613 · ArcGIS Pro polyline topology rules
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://pro.arcgis.com/en/pro-app/latest/help/editing/geodatabase-topology-rules-for-polyline-features.htm
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## CIT-e68ee0d62f1c · KLayout layer checks
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.klayout.de/doc-qt5/about/drc_ref_layer.html
+
+[LAB-C2](../dashboard/index.html#LAB-C2)
+
+## CIT-92b6b092cdf1 · original drawing
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4289037
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-b115524899d0 · EP0541518B1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://data.epo.org/publication-server/rest/v1.2/patents/EP0541518NWB1/document.pdf
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-e2f35879fa32 · original drawing sheets 1–3
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5892157
+
+[LAB-A2](../dashboard/index.html#LAB-A2) · [LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## CIT-a36ece3acdfe · ASTM D4694-09(2020)
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://store.astm.org/d4694-09r20.html
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-2cae532d6b94 · ASTM D7264/D7264M-21 §1.1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://store.astm.org/d7264_d7264m-21.html
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-61ed0b8d66dc · Jonsson et al., 2010
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.4271/2010-01-1872
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-b8affff92c91 · De Mello et al., 2022 preprint
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.21203/rs.3.rs-1864576/v1
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-934e7c956f4d · Justia US class lists
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/73/812
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## CIT-23828a256446 · PPG PRC Seal Caps
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.ppg.com/en-US/aerospace/products/sealants/prc-seal-caps
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-5fb25ca9126e · technical sheet
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://assets-eu-01.kc-usercontent.com/cce44467-0106-013b-6c0b-26132a361492/1af4651c-135a-46d1-b1a2-d0c9fd12ac67/customized_Sealant_solutionsTDS.pdf
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-12673fcdaa5e · EP1236444A1, claim 1 and Fig. 1 on sheet p. 7
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://data.epo.org/publication-server/rest/v1.2/publication-dates/20020904/patents/EP1236444NWA1/document.pdf
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-e75a7c8a6911 · PyAbel comparison, Dasch onion peeling
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://pyabel.readthedocs.io/en/latest/transform_methods/comparison.html
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-96397fd0e153 · A 2024 composite study
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1186/s12903-024-04647-2
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-c844d1b1fa94 · A 2022 study
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1016/j.dental.2022.06.011
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-5f138bbd916f · An additional side-exposure study
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.3390/jfb17080383
+
+[LAB-S2](../dashboard/index.html#LAB-S2)
+
+## CIT-2e0cb8dfbb13 · FAA's 787-8 special conditions, p. 71347
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2010-11-23/pdf/2010-29409.pdf
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## CIT-b4b6a45cef34 · FAA AD 2018-11-13
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2018-06-05/pdf/2018-11816.pdf
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## CIT-6c0816e8c394 · NASA NTRS 20170007409
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://ntrs.nasa.gov/citations/20170007409
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-a7a032fadc16 · NASA 20110023745
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://ntrs.nasa.gov/citations/20110023745
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-1b28ea383ffe · Path length study
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.5731/pdajpst.2026-000121.1
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-fed82d519719 · flow-law comparison
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.5731/pdajpst.2025-000065.1
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-951f58f5c205 · USPTO Figs 1A–B
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11860065
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-106848443c12 · Fig 2
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9869627
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-614e5c5021e6 · Fig 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10473549
+
+[LAB-W2](../dashboard/index.html#LAB-W2)
+
+## CIT-575a489fdccb · EP2434264A1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://data.epo.org/publication-server/rest/v1.2/publication-dates/20120328/patents/EP2434264NWA1/document.pdf
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## CIT-6e0f8906fa5b · Independent EPDM seal modeling
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.3390/polym15143073
+
+[LAB-W2X](../dashboard/index.html#LAB-W2X)
+
+## CIT-c5150bc8edb1 · Bradtmueller et al., 1998
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1520/jte11983j
+
+[LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## CIT-04469fcc3ea8 · Robeson et al., 1998
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1177/073168449801700202
+
+[LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## CIT-66935f8d0e7b · Li et al., 2013
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.3141/2370-17
+
+[LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## CIT-e12ea7581ae2 · Justia class 73/849
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/73/849
+
+[LAB-R2X](../dashboard/index.html#LAB-R2X)
+
+## CIT-3ecfa9048f86 · Cleaveland CT360
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.cleavelandtool.com/shop/ct360-micro-stop-countersink-cage-with-nylon-foot-155
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## CIT-f7f4de5a5421 · CT365
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.cleavelandtool.com/shop/ct365-micro-stop-countersink-cage-with-needle-bearings-and-nylon-foot-154
+
+[LAB-M2](../dashboard/index.html#LAB-M2)
+
+## CIT-6cf315e5e4ce · official drawing and text
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4084324
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X) · [LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## CIT-bb9c1d3603ba · Richardson extrapolation
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://mathworld.wolfram.com/RichardsonExtrapolation.html
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-d3a49167fd18 · Finite differences
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://mathworld.wolfram.com/FiniteDifference.html
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-8246c37ca71f · USPTO sheet 1
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4592149
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-edb209e5a7c7 · SMC ISA3 digital gap sensor
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.smcusa.com/products/isa3-digital-gap-sensor-2-screen-3-color-ip67~161491
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-a26dd0967c26 · Scanning multi-probe straightness measurement, 2005
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.4028/www.scientific.net/KEM.295-296.253
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-922a4843dcd8 · Six-probe guide rail measurement, 2012
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.4028/www.scientific.net/AMM.217-219.2669
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-eeaf3a5bb700 · Zero difference elimination, 2009
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.jstage.jst.go.jp/article/jjspe/75/5/75_5_657/_article/-char/en
+
+[LAB-M3X](../dashboard/index.html#LAB-M3X)
+
+## CIT-7c6adc40628b · Fan et al., 2021
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1051/meca/2021003
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## CIT-1078ae2a2f7e · Hou et al., 2024
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://doi.org/10.1177/09544062241242666
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## CIT-de9afa7d8175 · US4541182, Fig. 6, sheet 3
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4541182
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## CIT-865083c83bab · US4322887, Fig. 3, sheet 2
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4322887
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## CIT-dedb5bc9174f · 33/533
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://patents.justia.com/patents-by-us-classification/33/533?page=6
+
+[LAB-M4X](../dashboard/index.html#LAB-M4X)
+
+## CIT-45a50799e600 · FAA and Boeing 787-8 Critical Systems Review, March 2014
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.faa.gov/sites/faa.gov/files/about/plans_reports/787_Report_Final.pdf
+
+[LAB-CB2](../dashboard/index.html#LAB-CB2)
+
+## CIT-8db27e0b85b9 · FAA AD 2020-17-13
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.govinfo.gov/content/pkg/FR-2020-09-03/pdf/2020-19387.pdf
+
+[LAB-CB2](../dashboard/index.html#LAB-CB2)
+
+## CIT-041272cfee04 · 14 CFR §21.137(a)–(f)
+
+Investigating
+
+Round two · see the linked report for examined passages, comparison and limits.
+
+https://www.law.cornell.edu/cfr/text/14/21.137
+
+[LAB-CB2](../dashboard/index.html#LAB-CB2)

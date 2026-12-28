@@ -1,5 +1,14 @@
 # Next investigations
 
+## Current order after round two
+
+1. Validate the 787-inspired drawing checker against the revised checklist plus a second, independently authored locator table. Test shared, reversed and independent shifts. Record releases and pair each seating event. Study the [break-even assumptions](06_Technical_Development/round2/business.md) before building a dedicated gauge. Stop on silent coverage failures.
+2. Verify whether the cost and frequency of seating errors could justify instrumentation. If so, use one unpowered M4 sector on a blinded plate set. Include the exact ambiguous profile and compare direct independent metrology, cleaning and reseating.
+3. Withhold the optical fixture unless the simple lamp and available cap chemistry leave a measurable deficit. Do not advance the gap, switched probe or slit certification claims without evidence addressing their specific counterexamples.
+4. Before pursuing any new inventions, resolve disclosure strategy and independent human contribution. Public release of this campaign may impair rights.
+
+## Priorities before the second campaign
+
 1. Before spending, extend the three-pad comparison to self-equilibrated deflectometers, local stiffness and panel alignment. Search CPC G01B, G01N3 and B64F5 subclasses and cited families. Kill on an earlier identical arrangement or poor incremental signal.
 2. Resolve thermal witness transfer across different boundary conductances. Compare direct thermocouple control, chemical accelerators and timed ambient baseline on identical coupons. See SEA-005. Measure actual downstream time, inspection burden and aged adhesion separately.
 3. Compare capillary references with commercial leak tapes and condensation indicators. Search diagnostic blanks and pipeline leak detection beyond airframe assignees. Run the paired microdrip test only after a plain blotter baseline.

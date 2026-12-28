@@ -20,7 +20,7 @@ with sync_playwright() as p:
         page.goto(url)
         page.locator('.hero').wait_for()
         page.screenshot(path=f'/tmp/air-{width}.png')
-        for k in page.evaluate('Object.keys(sections)')+['REV-TEC','REV-SEA','REV-ASM','BRF-0787','INV-0021']:
+        for k in page.evaluate('Object.keys(sections)')+page.evaluate("list('LAB').map(x=>x.id)")+['REV-TEC','REV-SEA','REV-ASM','BRF-0787','INV-0021']:
             page.evaluate('k=>{location.hash=k;render()}',k)
             assert page.locator('main').inner_text(),k
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(width,k)
@@ -45,6 +45,25 @@ with sync_playwright() as p:
         page.goto(url+'Airframe.html#INV-0021')
         page.locator('#trim').wait_for()
         assert page.evaluate('Object.keys(db).length')>=479
+        page.locator('nav a[href="#LAB"]').click()
+        page.locator('a[href="#LAB-C2"]').first.click()
+        assert 'minimum 2' in page.locator('output').first.inner_text()
+        page.locator('#datum').select_option(index=1)
+        assert 'minimum 4' in page.locator('output').first.inner_text()
+        for index, minimum in [(2, '2'), (3, '2.8'), (4, '0.8')]:
+            page.locator('#datum').select_option(index=index)
+            assert f'minimum {minimum} · Review splice' in page.locator('output').first.inner_text()
+        page.locator('nav a[href="#LAB"]').click()
+        page.locator('a[href="#LAB-M4"]').first.click()
+        page.locator('#feature').select_option(index=2)
+        assert 'angle reading' in page.locator('.verdict').inner_text()
+        page.locator('#feature').select_option(index=3)
+        assert 'Blind spot' in page.locator('.verdict').inner_text()
+        page.locator('#span').select_option(index=1)
+        assert 'signal' in page.locator('.verdict').inner_text()
+        page.screenshot(path=f'/tmp/sector-{width}.png')
+        page.locator('a[href="#LAB-M4X"]').first.click()
+        page.wait_for_function('location.hash==="#LAB-M4X"')
         assert not errors,errors
         page.close()
     b.close()

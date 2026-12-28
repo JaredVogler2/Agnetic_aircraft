@@ -1,12 +1,20 @@
 # Research Queue
 
-## QUE-0006 · Load loop bridge • next decision
+## QUE-C2 · Challenge the drawing handoff on synthetic revisions
 
 Queued
 
-Seed hard stops, friction and soft stacks. Compare scan-only and single-load predictions to independent gap replicas. Reject if loop filter fails to reduce held-out absolute error or rejects over 20% of sound parts
+Check the physical dependency independently. Compare to an independent checklist and a table recording each locator release and reseating. Record the permitted travel separately.
 
-[INV-0021](../dashboard/index.html#INV-0021) · [EXP-0006](../dashboard/index.html#EXP-0006) · [RTE-0006](../dashboard/index.html#RTE-0006)
+[LAB-C2](../dashboard/index.html#LAB-C2) · [LAB-CX2](../dashboard/index.html#LAB-CX2) · [LAB-C4](../dashboard/index.html#LAB-C4) · [LAB-CB2](../dashboard/index.html#LAB-CB2) · [SRC-0024](../dashboard/index.html#SRC-0024)
+
+## QUE-M4 · Screen the stationary gauge on mock hardware
+
+Queued
+
+First document a relevant seating error and compare clean and reseat. Then compare a single fork, mapped gauge and dual readout on a blind rig before miniaturization.
+
+[LAB-M4](../dashboard/index.html#LAB-M4) · [LAB-M2](../dashboard/index.html#LAB-M2) · [LAB-M3X](../dashboard/index.html#LAB-M3X)
 
 ## QUE-0003 · Guard ladder • next decision
 
@@ -28,9 +36,9 @@ Vary hose occlusion, shoe lift and chip size on enclosed mock drilling. Weigh re
 
 Queued
 
-Randomize microdrips, condensation, cleaner splash and dry controls over orientation. Compare plain blotter and electronic tape. Reject any bleed between strips or equal false alarm rate at matched sensitivity
+Compare the independent coverage check with simple drawing reconciliation.
 
-[INV-0017](../dashboard/index.html#INV-0017) · [EXP-0005](../dashboard/index.html#EXP-0005) · [RTE-0005](../dashboard/index.html#RTE-0005)
+[INV-0017](../dashboard/index.html#INV-0017) · [EXP-0005](../dashboard/index.html#EXP-0005) · [RTE-0005](../dashboard/index.html#RTE-0005) · [LAB-C2](../dashboard/index.html#LAB-C2)
 
 ## QUE-0010 · Peel drum guard • next decision
 
@@ -108,9 +116,9 @@ Blind good, short grip, tilted and malformed coupons. Compare peak force and ful
 
 Queued
 
-Randomize ambient, fixed blanket and bracket control on thick and thin aluminum and composite coupons across humidity and three lots. Section cores, measure residual heat, Shore A, peel, fuel immersion, aged adhesion and work life. Stop on any early pass or performance loss, require ≥30% median time gain at equivalent endpoint
+Require transparent material and a side-access case that a fixed lamp cannot handle.
 
-[INV-0001](../dashboard/index.html#INV-0001) · [EXP-0001](../dashboard/index.html#EXP-0001) · [RTE-0001](../dashboard/index.html#RTE-0001)
+[INV-0001](../dashboard/index.html#INV-0001) · [EXP-0001](../dashboard/index.html#EXP-0001) · [RTE-0001](../dashboard/index.html#RTE-0001) · [LAB-S2](../dashboard/index.html#LAB-S2)
 
 ## QUE-0017 · Dose peel ladder • next decision
 
@@ -199,3 +207,11 @@ Queued
 First verify incidence and baseline for composite repair mapping. Then Blind narrow seeded features at random angles against dense raster. Reject any missed extension or no time gain after full verification
 
 [INV-0097](../dashboard/index.html#INV-0097) · [EXP-0025](../dashboard/index.html#EXP-0025) · [RTE-0025](../dashboard/index.html#RTE-0025)
+
+## QUE-0006 · Load loop bridge • next decision
+
+Dormant
+
+Reopen only on evidence of irreversible seating during simpler scans.
+
+[INV-0021](../dashboard/index.html#INV-0021) · [EXP-0006](../dashboard/index.html#EXP-0006) · [RTE-0006](../dashboard/index.html#RTE-0006) · [LAB-A2](../dashboard/index.html#LAB-A2)

@@ -1,6 +1,8 @@
 # Functional drawings · conceptual only
 
-Read left to right. Branches show coupled observations or controls, never approved process sequences.
+Second campaign · [Stationary gauge schematic](M4-sector.svg) · [Mechanical study](../06_Technical_Development/round2/foot.md)
+
+Read the first campaign diagrams left to right. Branches show coupled observations or controls, never approved process sequences.
 
 ## [INV-0001](../dashboard/index.html#INV-0001) · Twin lag bridge
 

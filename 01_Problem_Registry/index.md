@@ -58,7 +58,7 @@ Comparator • Conduit flow monitor. Small intermittent drips can be obscured by
 
 Evidence scope • SRC-0024, PAT-US12723381, PAT-US20260338631, PAT-US12800422, PAT-US5971011
 
-[RTE-0005](../dashboard/index.html#RTE-0005) · [SCI-0005](../dashboard/index.html#SCI-0005) · [INV-0017](../dashboard/index.html#INV-0017) · [INV-0018](../dashboard/index.html#INV-0018) · [INV-0019](../dashboard/index.html#INV-0019) · [INV-0020](../dashboard/index.html#INV-0020) · [SRC-0024](../dashboard/index.html#SRC-0024) · [PAT-US12723381](../dashboard/index.html#PAT-US12723381) · [PAT-US20260338631](../dashboard/index.html#PAT-US20260338631) · [PAT-US12800422](../dashboard/index.html#PAT-US12800422) · [PAT-US5971011](../dashboard/index.html#PAT-US5971011) · [BRF-0787](../dashboard/index.html#BRF-0787)
+[RTE-0005](../dashboard/index.html#RTE-0005) · [SCI-0005](../dashboard/index.html#SCI-0005) · [INV-0017](../dashboard/index.html#INV-0017) · [INV-0018](../dashboard/index.html#INV-0018) · [INV-0019](../dashboard/index.html#INV-0019) · [INV-0020](../dashboard/index.html#INV-0020) · [SRC-0024](../dashboard/index.html#SRC-0024) · [PAT-US12723381](../dashboard/index.html#PAT-US12723381) · [PAT-US20260338631](../dashboard/index.html#PAT-US20260338631) · [PAT-US12800422](../dashboard/index.html#PAT-US12800422) · [PAT-US5971011](../dashboard/index.html#PAT-US5971011) · [BRF-0787](../dashboard/index.html#BRF-0787) · [LAB-C2](../dashboard/index.html#LAB-C2) · [LAB-W2](../dashboard/index.html#LAB-W2) · [LAB-CX2](../dashboard/index.html#LAB-CX2)
 
 ## PRB-0006 · Shim fit iteration
 
@@ -82,7 +82,7 @@ Comparator • Reflected image scan. Illumination and surface finish bias edges.
 
 Evidence scope • SRC-0010, SRC-0012, PAT-US10775162, PAT-US20110157576, PAT-US12670580, PAT-US12789269
 
-[RTE-0007](../dashboard/index.html#RTE-0007) · [SCI-0007](../dashboard/index.html#SCI-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [INV-0026](../dashboard/index.html#INV-0026) · [INV-0027](../dashboard/index.html#INV-0027) · [INV-0028](../dashboard/index.html#INV-0028) · [SRC-0010](../dashboard/index.html#SRC-0010) · [SRC-0012](../dashboard/index.html#SRC-0012) · [PAT-US10775162](../dashboard/index.html#PAT-US10775162) · [PAT-US20110157576](../dashboard/index.html#PAT-US20110157576) · [PAT-US12670580](../dashboard/index.html#PAT-US12670580) · [PAT-US12789269](../dashboard/index.html#PAT-US12789269) · [BRF-0787](../dashboard/index.html#BRF-0787)
+[RTE-0007](../dashboard/index.html#RTE-0007) · [SCI-0007](../dashboard/index.html#SCI-0007) · [INV-0025](../dashboard/index.html#INV-0025) · [INV-0026](../dashboard/index.html#INV-0026) · [INV-0027](../dashboard/index.html#INV-0027) · [INV-0028](../dashboard/index.html#INV-0028) · [SRC-0010](../dashboard/index.html#SRC-0010) · [SRC-0012](../dashboard/index.html#SRC-0012) · [PAT-US10775162](../dashboard/index.html#PAT-US10775162) · [PAT-US20110157576](../dashboard/index.html#PAT-US20110157576) · [PAT-US12670580](../dashboard/index.html#PAT-US12670580) · [PAT-US12789269](../dashboard/index.html#PAT-US12789269) · [BRF-0787](../dashboard/index.html#BRF-0787) · [LAB-M4](../dashboard/index.html#LAB-M4) · [LAB-M2](../dashboard/index.html#LAB-M2)
 
 ## PRB-0008 · Ply compaction bridges
 
@@ -298,4 +298,4 @@ Comparator • Uniform raster. Fine pitch everywhere consumes time.
 
 Evidence scope • SRC-0014
 
-[RTE-0025](../dashboard/index.html#RTE-0025) · [SCI-0025](../dashboard/index.html#SCI-0025) · [INV-0097](../dashboard/index.html#INV-0097) · [INV-0098](../dashboard/index.html#INV-0098) · [INV-0099](../dashboard/index.html#INV-0099) · [INV-0100](../dashboard/index.html#INV-0100) · [SRC-0014](../dashboard/index.html#SRC-0014) · [REV-TEC](../dashboard/index.html#REV-TEC)
+[RTE-0025](../dashboard/index.html#RTE-0025) · [SCI-0025](../dashboard/index.html#SCI-0025) · [INV-0097](../dashboard/index.html#INV-0097) · [INV-0098](../dashboard/index.html#INV-0098) · [INV-0099](../dashboard/index.html#INV-0099) · [INV-0100](../dashboard/index.html#INV-0100) · [SRC-0014](../dashboard/index.html#SRC-0014) · [REV-TEC](../dashboard/index.html#REV-TEC) · [LAB-T2](../dashboard/index.html#LAB-T2)

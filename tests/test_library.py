@@ -55,3 +55,23 @@ class TestLibrary(unittest.TestCase):
                 target,_,anchor=href.partition('#')
                 self.assertTrue((p.parent/target).exists(),(p,href))
                 if target.endswith('index.html') and anchor:self.assertIn(anchor,db)
+
+class SecondRound(unittest.TestCase):
+    def test_frozen_decisions(self):
+        for k in ('INV-0021','REV-ASM','REV-TEC'):
+            self.assertEqual(db[k]['status'],'Superseded')
+            self.assertEqual(db[db[k]['update']]['status'],'Rejected')
+        self.assertEqual(db['QUE-0006']['status'],'Dormant')
+        self.assertIn('LAB-M4',db['QUE-M4']['links'])
+
+    def test_studies(self):
+        base=ROOT/'06_Technical_Development/round2'
+        reports={x['source']:x for x in db.values() if x['id'].startswith('LAB-')}
+        self.assertEqual(set(reports),{p.name for p in base.glob('*.md')})
+        for file,study in reports.items():
+            self.assertEqual((base/file).read_text(),study['body'])
+            for link in study['local'].values():
+                if link.startswith('#'):
+                    self.assertIn(link[1:],db)
+            for url in re.findall(r'\]\((https://[^)]+)\)',study['body']):
+                self.assertTrue(any(db[i].get('url')==url for i in study['links']),url)

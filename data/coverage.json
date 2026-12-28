@@ -1,0 +1,11 @@
+{
+  "required": [
+    {"id":"B-1","joint":"demo","side":"upper","layer":"tape","variant":"sample","start":0,"end":100,"overlap":3},
+    {"id":"B-2","joint":"demo","side":"upper","layer":"seal","variant":"sample","start":0,"end":100,"overlap":0}
+  ],
+  "pieces": [
+    {"id":"D-1","joint":"demo","side":"upper","layer":"tape","variant":"sample","order":1,"mapped":true,"start":[0,{}],"end":[52,{"left":1}]},
+    {"id":"D-2","joint":"demo","side":"upper","layer":"tape","variant":"sample","order":2,"mapped":true,"start":[48,{"right":1}],"end":[100,{}]},
+    {"id":"D-3","joint":"demo","side":"upper","layer":"seal","variant":"sample","order":1,"mapped":true,"start":[0,{}],"end":[100,{}]}
+  ]
+}

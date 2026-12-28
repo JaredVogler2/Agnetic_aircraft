@@ -39,3 +39,27 @@ Rejected
 Deadheading can maintain suction with no chip transport. Require mass balance.
 
 [INV-0013](../dashboard/index.html#INV-0013)
+
+## REJ-A2 · Do we need the three-pad fixture?
+
+Rejected
+
+Reopen only on evidence of irreversible seating during simpler scans.
+
+[LAB-A2](../dashboard/index.html#LAB-A2)
+
+## REJ-T2 · Directional inspection without a wired secondary
+
+Rejected
+
+Drop switched sensing. Keep a direct-drive comparator if a supplier gap emerges.
+
+[LAB-T2](../dashboard/index.html#LAB-T2)
+
+## REJ-R2 · Five-land leak artifact with a shared drive and readout
+
+Rejected
+
+Input compliance cannot certify a slit opening.
+
+[LAB-R2](../dashboard/index.html#LAB-R2)

@@ -1,0 +1,17 @@
+M4|foot|Awaiting Experimentation|INV-0013 PRB-0007 LAB-M2 LAB-M3X LAB-M4X|Build one stationary sector only after a severity and cost denominator is established.
+C2|coverage|Investigating|PRB-0005 SRC-0024 LAB-W2 BRF-0787|Compare the independent coverage check with simple drawing reconciliation.
+A2|assembly|Rejected|INV-0021 REV-ASM DEV-0006 CMP-0006 SRC-0023 BRF-0787|Reopen only on evidence of irreversible seating during simpler scans.
+S2|sealants|Awaiting Evidence|INV-0001 REV-SEA CMP-0001 SRC-0025 BRF-0787|Require transparent material and a side-access case that a fixed lamp cannot handle.
+T2|technology|Rejected|REV-TEC PRB-0025 BRF-0787|Drop switched sensing. Keep a direct-drive comparator if a supplier gap emerges.
+W2|barrier|Awaiting Evidence|INV-0017 PRB-0005 SRC-0024 BRF-0787 LAB-W2X LAB-R2|Check a porous spacer, independently verify open flow and a blocked branch.
+W2X|barrier-challenge|Investigating|LAB-W2 LAB-R2|Challenge contact errors and leaks around the reference.
+R2|reciprocal|Rejected|LAB-R2X LAB-W2 LAB-M3X|Input compliance cannot certify a slit opening.
+R2X|reciprocity-review|Rejected|LAB-A2 LAB-R2|Use the passive counterexample before designing a fixture.
+M2|tooling|Awaiting Experimentation|INV-0013 LAB-M4 PRB-0007|Use a single moving fork as the passive baseline.
+M3X|foot-art|Investigating|LAB-M2 LAB-M4|Check earlier multi-probe gauges and pneumatic seating sensors.
+M4X|foot-review|Investigating|LAB-M4 LAB-M3X|Invalidate the floating bar before funding the mechanical prototype.
+CX2|coverage-art|Investigating|LAB-C2 PRB-0005|Challenge the physical carrier against a basic independent datum table.
+C4|memory|Awaiting Evidence|LAB-C2 LAB-CX2 LAB-CX3 LAB-CX4 LAB-CB2|Use the seating event in every reference record. A manual paired log matches the ideal mechanism in the tested model.
+CX3|memory-art|Investigating|LAB-C2 LAB-C4 LAB-CX2|Challenge the release-linked gauge against known peak capture and state-specific memory.
+CX4|memory-review|Investigating|LAB-C4 LAB-CX3|Check reference loss and cheaper substitutes before considering a dedicated gauge.
+CB2|business|Awaiting Evidence|LAB-C2 LAB-C4 BRF-0787|Do not buy tooling without distinct review counts, incremental catches and priced alternatives.

@@ -1,5 +1,7 @@
 # Disclosure gate
 
+Review the [latest engineering and prior-art decisions](../00_Executive_Summary/round2.md) first.
+
 No filing packages endorsed. Each candidate still lacks controlled performance, an adequate independent claim search across jurisdictions and documented human inventive contribution. Public disclosure may foreclose rights. The following are challenges to draft concepts.
 
 ## REV-0006 · Shim fit iteration • red team
