@@ -1378,3 +1378,700 @@ the-boeing-company 9 20260336788 CAM DRIVEN LATCH PIN WITH BACKUP LOCK
 the-boeing-company 9 20260337441 POLYMERIC SCHIFF BASE WITH KETONIC RESINS
 the-boeing-company 9 20260338631 WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT
 the-boeing-company 9 20260343380 NETWORK TOPOLOGY CONTROL TO AVOID RADIO FREQUENCY INDISCRETIONS
+116/273 1 10080475 Indicators of cleaning effectiveness of vacuum cleaners and systems to facilitate comparisons of cleaning effectiveness of vacuum cleaners
+116/273 1 10161618 Stage light fixture
+116/273 1 10314988 Gas flow indicator
+116/273 1 10690527 Gas flowmeter
+116/273 1 11002585 Liquid flow indicator device and method of use
+116/273 1 11180230 Disposable Inflator
+116/273 1 11344695 Gas flow arrestor
+116/273 1 12287107 Indoor air quality monitors for HVAC systems
+116/273 1 20090071392 FLUID FLOW RESTRICTION INDICATOR
+116/273 1 4603707 Purge block for gas systems
+116/273 1 4745877 Rotary sight flow indicator
+116/273 1 4758827 Duct smoke detector
+116/273 1 4819577 Fluid flow indicator
+116/273 1 4915975 Method of fluid flow visualization
+116/273 1 4931776 Fluid flow sensor with flexible vane
+116/273 1 4963857 Translatable dual magnets
+116/273 1 4993460 Sight glass incorporated into fuel dispensing nozzle
+116/273 1 5012840 Fluid flow indicator system
+116/273 1 5174964 Gas testing apparatus
+116/273 1 5176173 Backflow valve
+116/273 1 5186118 Windage-gauging method and apparatus for hunters
+116/273 1 5189979 Fluid pressure indicator
+116/273 1 5207467 Monitor for detecting the absence of an electronic component on a vacuum pickup
+116/273 1 5244017 Fuel and vapor flow signaling process
+116/273 1 5273087 Vapor recovery nozzle with flow indicators
+116/273 1 5291182 Fluid flow direction detector
+116/273 1 5343826 Fluid indicator assemblies for sight flow apparatus
+116/273 1 5347847 Test apparatus employing pneumatic bridge for testing pneumatic flow resistance and related methods
+116/273 1 5410298 Fluid flow direction detector
+116/273 1 5419360 Fluid supply system with leak detection device
+116/273 1 5536394 End of life mechanism for water treatment cartridge
+116/273 1 5577538 Liquid dispensing nozzles having improved view glass/flow indicators
+116/273 1 5645011 Fluid flow indicator
+116/273 1 5661461 Exhaust/supply direction indicator
+116/273 1 5798697 Exhaust/supply direction indicator
+116/273 1 5845597 Separation medium efficiency indicator
+116/273 1 5882507 Water filter cartridge end-of-life mechanism
+116/273 1 5890515 Flow control valve with a flow meter
+116/273 1 5924446 Control apparatus for liquid medium
+116/273 1 6331820 Explosion proof water flow detector
+116/273 1 6386196 Warning device for oxygen delivery system failure
+116/273 1 6604486 Restriction indicator
+116/273 1 6649045 Filter cartridge assembly for water treatment device
+116/273 1 6881327 Water treatment device with fill-counting cartridge
+116/273 1 6976448 Restriction indicator
+116/273 1 7891311 Fluid flow indicator
+116/273 1 8573147 Pipe direction and size indicator
+116/273 1 9032805 High pressure visual indicator
+116/273 1 9670052 Fuel dispensing nozzle having attitude sensing arrangement
+116/273 1 9946222 Air flow sensor and optional device that is for electrical machine and that includes the air flow sensor
+156/379.6 1 10168561 Device and method for stripping flexible substrate
+156/379.6 1 10183458 Insulated packaging and method of making same
+156/379.6 1 10208429 Adhesive having insulative properties
+156/379.6 1 10502356 Liner for lateral pipe line
+156/379.6 1 10557979 Substrate for wire grid polarizer, wire grid polarizer, manufacturing method for wire grid polarizer, and display device including wire grid polarizer
+156/379.6 1 10688729 Machine for sealing plastic profiled elements
+156/379.6 1 10730230 Method for curing a liner tube
+156/379.6 1 10894368 Method and device for welding two hollow profiled rods made of plastic
+156/379.6 1 11028956 Liner for lateral pipe line
+156/379.6 1 11090921 Peeling method of resin sheet
+156/379.6 1 11102881 Flat harness
+156/379.6 1 11135779 Ultrasonic bonding apparatus and ultrasonic bonding method using the same
+156/379.6 1 11212921 Method for repairing a fine line
+156/379.6 1 11358381 Method for attaching and detaching substrates during integrated circuit manufacturing
+156/379.6 1 11541579 Method and apparatus for forming a composite fuselage structure
+156/379.6 1 12069789 Tool for annealing of magnetic stacks
+156/379.6 1 12811106 Surface modifying method and surface modifying apparatus
+156/379.6 1 12836092 Ultrasonic welding apparatus and method
+156/379.6 1 20140345798 RE-USABLE UV CURING INSERT FOR MACHINING THIN WALLED CONSUMER ELECTRONIC SYSTEMS
+156/379.6 1 20140360662 SUBSTRATE BONDING APPARATUS AND METHOD OF MANUFACTURING DISPLAY DEVICE
+156/379.6 1 20140367021 METHOD FOR PRODUCING A CORD-SHAPED COMPOSITE MATERIAL AND SYSTEM
+156/379.6 1 20140367030 APPARATUSES AND METHODS TO PROCESS FLEXIBLE GLASS LAMINATES
+156/379.6 1 20140367031 METHOD FOR TRANSVERSELY DEPOSITING FIBERS
+156/379.6 1 20150013883 Thermoplastic Sandwich Structures
+156/379.6 1 20150020951 VIBRATION WELDING MACHINE AND METHOD FOR OPERATING A VIBRATION WELDING MACHINE
+156/379.6 1 20150020959 MULTI-LAYER 3D PATTERN MANUFACTURING METHOD AND MANUFACTURING APPARATUS THEREOF
+156/379.6 1 20150027639 DEVICES FOR PRODUCING A TAPE PRODUCT HAVING DIAGNOSTIC AIDS
+156/379.6 1 20150034239 SYSTEM AND METHOD FOR SEALING OPEN ENDS OF MULTI-WALL SHEETS
+156/379.6 1 20150059983 Traction Means Tensioner, Vibration Welding Device Having A Traction Means Tensioner As Well As Production Method For A Traction Means Tensioner
+156/379.6 1 20150087093 METHOD AND SYSTEM FOR MANUFACTURING DISPLAY DEVICE
+156/379.6 1 20150114557 METHOD AND DEVICE FOR FITTING INSERTS BY BONDING BY WAY OF CONTROLLED POLYMERIZATION
+156/379.6 1 20150144260 DEVICE AND METHOD FOR ADHERING DIFFERENT KINDS OF MATERIALS
+156/379.6 1 8893757 Apparatus for applying labels to containers
+156/379.6 1 8905104 Adhesive fastening elements for holding a workpiece
+156/379.6 1 8919405 Manual and automatic fastening device for a bonding element and method therefor
+156/379.6 1 8973638 Systems and methods for manufacturing composite wood products to reduce bowing
+156/379.6 1 9004131 Plasmonic assisted systems and methods for interior energy-activation from an exterior source
+156/379.6 1 9015930 Substrate bonding apparatus
+156/379.6 1 9028636 Method for manufacturing an adhesive tape, particularly suited for longitudinal wrapping of elongated goods
+156/379.6 1 9028641 Method for manufacturing label and apparatus for manufacturing the label
+156/379.6 1 9167845 Apparatus, method and product for ultrasonic extrusion of a flowable substrate
+156/379.6 1 9278331 Systems and methods for interior energy-activation from an exterior source
+156/379.6 1 9427912 Ultrasonic welding apparatus having plurality of sonotrodes
+156/379.6 1 9429692 Optical components
+156/379.6 1 9484238 Attachment method
+156/379.6 1 9643393 Sealing apparatus and method for fabricating display device using the same
+156/379.6 1 9647189 Methods for adhesive bonding of electronic devices
+156/379.6 1 9802361 Apparatus and method for making an object
+156/379.6 1 9938032 Modular ultrasonic device for use in package sealing systems
+156/379.6 1 9950823 Apparatus for ultrasonic welding
+156/64 1 12365504 Label printing system and method
+156/64 1 12368129 Temperature controllable bonder equipment for substrate bonding
+156/64 1 12372826 Single substrate polarizer and touch sensor for display screens
+156/64 1 12379442 Method and system for calibrating a controller that determines a resistance of a load
+156/64 1 12396897 Absorbent article with channels and method for manufacturing thereof
+156/64 1 12406890 Method for measuring overlay shift of bonded wafers
+156/64 1 12409081 Disposable diaper and method for manufacturing the same
+156/64 1 12415322 Apparatus and a method for bonding webs of non-woven plastic material
+156/64 1 12420490 Split bus assembly for heat-seal tool
+156/64 1 12422831 Property prediction for unconsolidated composite materials
+156/64 1 12434444 Method for assessing a sealing of a carton package and an apparatus thereof
+156/64 1 12447701 Quick-repair patch for renovating external damage, and quick-repair method
+156/64 1 12448167 Method for operating a labelling system
+156/64 1 12466101 Plywood panel repairing solution
+156/64 1 12485640 Warp detection and correction in traveling multi-layer product
+156/64 1 12486049 Display apparatus and method for monitoring the structural integrity of a repair location
+156/64 1 12492031 Sealing device for a packaging machine, packaging machine having a sealing device and method of operating a sealing device
+156/64 1 12496784 Shimming welded interface(s) between thermoplastic components
+156/64 1 12504367 Method for determining resin penetration into at least one porous coating material
+156/64 1 12511514 RFID medium and RFID medium continuous body
+156/64 1 12521975 Printer with laminating function
+156/64 1 12552582 Bottles
+156/64 1 12565350 Label printing system and method
+156/64 1 12569949 Substrate processing apparatus
+156/64 1 12571753 End-of-life sensors for fabrics
+156/64 1 12578268 Method for determining adhesive penetration into at least one porous coating material
+156/64 1 12598939 Substrate bonding device, calculation device, substrate bonding method, and calculation method
+156/64 1 12611855 Apparatus and a method for bonding webs of non-woven plastic material
+156/64 1 12631518 Array lens module calibration equipment and calibration method thereof
+156/64 1 12636746 Substrate processing apparatus
+156/64 1 12636794 Method and system for controlling the application of a patch
+156/64 1 12643296 Facility and method for pairing a shield to a preform for the production of an aircraft turbine engine vane
+156/64 1 12660566 Bonding method, substrate bonding device, and substrate bonding system
+156/64 1 12662281 High-rate label applicator method and apparatus
+156/64 1 12667917 Method and system of producing microstructured components
+156/64 1 12679082 Application device designed to apply a seal to a body element of a vehicle and method
+156/64 1 12691587 Automatic labeling system
+156/64 1 12691697 Media application system with autonomous media replenishment
+156/64 1 12699819 Methods and system for determining fiber placement start locations for manufacturing a laminated composite component
+156/64 1 12705722 Real time inconsistency detection during composite material manufacturing
+156/64 1 12712195 Adhesive applying apparatus, adhesive applying method, and battery processing device
+156/64 1 12716849 Inspection apparatus, recording medium, and inspection system
+156/64 1 12759247 Fiber bundle cutting method in automated fiber bundle placement apparatus and automated fiber bundle placement apparatus
+156/64 1 12765305 Separating apparatus, separating system and separating method
+156/64 1 12766802 Method for controlling a laying head of a tire component with a simplified path
+156/64 1 12767474 Device and method for processing base paper roll and device for manufacturing corrugated cardboard sheet
+156/64 1 12789536 Peel and perforate roller
+156/64 1 12806856 Device and method for additive component manufacture
+156/64 1 12813206 Bonding apparatus, bonding system, bonding method, and recording medium
+156/64 1 12838410 Optical assembly that operates at extreme temperatures and rapid temperature transients
+29/243.53 1 10053234 Device positioning two aircraft pieces relative to one another, such as a crossbeam and a fuselage frame
+29/243.53 1 10087968 Metallic-composite joint
+29/243.53 1 10146202 Method and device for performing automated operations on a workpiece
+29/243.53 1 10189075 Method of riveting involving ultrasonic pulses
+29/243.53 1 10500632 Self-piercing rivet installation apparatus
+29/243.53 1 10593926 Energy storage device including a rigidity changing part disposed in a vicinity of a joint portion of a first member and a second member
+29/243.53 1 10654093 Riveting apparatus with moveable nose portion to match an adjoining rivet feed track
+29/243.53 1 10898943 Self-piercing rivet device and method of operating a self-piercing rivet device to inhibit incorrect die usage
+29/243.53 1 10954931 Linear displacement pump with position sensing and related systems and methods
+29/243.53 1 11007565 Fastening tool
+29/243.53 1 11045861 Fastening tool
+29/243.53 1 11065674 Fastening tool
+29/243.53 1 11260993 Aircraft fuselage assembling jig and method of using the same
+29/243.53 1 11267042 End effector
+29/243.53 1 11267043 Tool and method for pressing an auxiliary joining element together with a workpiece formed separately from the auxiliary joining element, in particular for producing a motor vehicle
+29/243.53 1 11345282 Camera arm of a camera-based mirror substitute system for a motor vehicle
+29/243.53 1 11414213 Low cost, high performance, multi-head drill and fill machine
+29/243.53 1 11717896 Lower drill tool for precision forming of openings in a bracket, and methods of use
+29/243.53 1 11850649 Assembly module, assembly apparatus, and method of operating the assembly module
+29/243.53 1 11865604 Assembly module
+29/243.53 1 11969776 Assembly module
+29/243.53 1 12076778 Adapter element for attaching a die holder to a tool clamp
+29/243.53 1 12319441 Referential positioning device intended to position relative to each other at least one cabin floor grid and one side shell of an aircraft in order to assemble a fuselage barrel of the aircraft
+29/243.53 1 20140217227 CONTINUOUS FASTENER FEEDING APPARATUS AND METHOD
+29/243.53 1 20140283362 METHOD AND DEVICE FOR PRODUCING A CLINCH-RIVET CONNECTION BY MEANS OF A ROTARY OSCILLATING MOVEMENT
+29/243.53 1 20140331478 METHOD FOR JOINING WORKPIECE LAYERS AND CONNECTING ELEMENT AND JOINING DEVICE
+29/243.53 1 20150052719 FASTENER INSTALLATION TOOL
+29/243.53 1 20150074963 MANUFACTURING METHOD AND ROBOTIC ASSEMBLY SYSTEM
+29/243.53 1 20150082607 PUNCH RIVET AND ALSO A METHOD AND APPARATUSES FOR ATTACHMENT OF INDIVIDUAL COMPONENTS TO ONE ANOTHER OF WHICH AT LEAST ONE COMPONENT IS FORMED BY A WORKPIECE OF COMPOSITE MATERIAL
+29/243.53 1 20150128394 Positioning System for Electromagnetic Riveting
+29/243.53 1 8819907 System for loading collars onto bolts in large-scale manufacturing operations
+29/243.53 1 8850677 Rivet setting system
+29/243.53 1 8850685 Method for delivering fasteners via an intermediate buffer
+29/243.53 1 8869365 Rivet guide head
+29/243.53 1 8869372 Reusable temporary fastening device for preassembling at least two previously perforated structural members
+29/243.53 1 8869374 Method and a device for the formation of an overlap joint
+29/243.53 1 8887364 Rivet setter
+29/243.53 1 8893363 Blind rivet tool
+29/243.53 1 8898883 Singulation for an apparatus for feeding a connecting element
+29/243.53 1 8973247 Method and device for supply of connecting elements to a processing apparatus
+29/243.53 1 8978220 Tool and die for a riveting tool
+29/243.53 1 9003621 Hand-held rivet nut (rivet bolt) tool with quick-change mandrel
+29/243.53 1 9015920 Riveting system and process for forming a riveted joint
+29/243.53 1 9027220 Rivet setting machine
+29/243.53 1 9501104 Invisible screw device and fastening method, and terminal using same
+29/243.53 1 9505051 Mobile platforms for performing operations along an exterior of a fuselage assembly
+29/243.53 1 9868549 Method for the assembly of an aircraft fuselage and fuselage manufacturing station
+29/243.53 1 9880545 System and method for self-contained self-calibrating modular manufacturing tool
+29/243.53 1 9937549 Two-stage riveting
+29/243.53 1 RE50861 Two-stage riveting
+72/391.8 1 11241730 Portable test instrument for rivet nut setting tool
+72/391.8 1 11292049 Electric rivet nut machine
+72/391.8 1 11548127 Blind rivet fastening apparatus
+72/391.8 1 12318836 Multi-purpose and simple riveting tool
+72/391.8 1 20040118176 Quick release/eject drive assembly
+72/391.8 1 20090249601 EXTREME OFFSET NOSE ASSEMBLY
+72/391.8 1 6212931 Rivet setting tool with rotation reversal device
+72/391.8 1 6272899 Pneumatic-hydraulic rivet gun
+72/391.8 1 6427514 Installation tool for deformable head fasteners
+72/391.8 1 6474129 Setting tool for expanding wall anchors
+72/391.8 1 6490905 Spin pull module for threaded inserts
+72/391.8 1 6539768 Riveting tool for fastening a hollow rivet to a curved workpiece
+72/391.8 1 6662420 Hydraulic installation tool
+72/391.8 1 6684470 Electroportable device for placing clinch-on nuts or break-off stem blind rivets
+72/391.8 1 6705149 Universal backup mandrel with retractable sleeve and shock absorbing means
+72/391.8 1 6732563 Rivet tool head
+72/391.8 1 6735843 Spin pull module for threaded inserts
+72/391.8 1 6739170 Offset nose assembly with improved deflector and guard assemblies
+72/391.8 1 6792657 Method and apparatus for connecting a fastener element to a wall
+72/391.8 1 6834420 Device for producing a riveted joint and corresponding rivet
+72/391.8 1 6840075 Quick release/eject drive assembly
+72/391.8 1 6892431 Hand held spin-pull tool for installing threaded inserts and method for using same
+72/391.8 1 6907649 Setting apparatus for nut-type fastener such as blind nut
+72/391.8 1 6962068 Nut insert installation system and method of use
+72/391.8 1 6990722 Method and apparatus for connecting a fastener element to a wall
+72/391.8 1 7155953 Anvil driving assembly
+72/391.8 1 7216520 Cross-threading prevention apparatus for installing nut inserts
+72/391.8 1 7228607 Pneumatic hydraulic riveter
+72/391.8 1 7237413 Setting tool
+72/391.8 1 7284404 Intake distributing device of a rivet-nut gun
+72/391.8 1 7458245 Extreme offset nose assembly
+72/391.8 1 7467451 Offset pulling head
+72/391.8 1 7631534 Extreme offset nose assembly
+72/391.8 1 7665342 Compact universal offset pulling head for fasteners
+72/391.8 1 7681429 Structure of rivet fixing device
+72/391.8 1 8266941 Fastener installation tool
+72/391.8 1 8381565 Multifunctional multipositional precision hand mechanical rivet setting device
+72/391.8 1 8468668 Positioning assembly of a hand rivet nut tool
+72/391.8 1 8485011 Tool for installing rivet nuts
+72/391.8 1 8650731 Rivet tool capable of measuring size of blind rivet
+72/391.8 1 9003621 Hand-held rivet nut (rivet bolt) tool with quick-change mandrel
+73/159 1 10054506 Tension measuring apparatus having a heat flow sensor that detects a heat flow caused by an elastic deformation of an elastic body
+73/159 1 10054568 System and method for damage diagnosis
+73/159 1 10102704 Bill softness recognition method and device
+73/159 1 10283015 Device and method for simulation of surface bleedings
+73/159 1 10288505 Lashing tension verification tool
+73/159 1 10302537 Impeller high-precision static performance simulation device, testing machine and impeller performance simulation testing method
+73/159 1 10330557 Device and method for testing airtightness of fuel cell stack
+73/159 1 10365252 Method and apparatus for sensing a sample
+73/159 1 10473517 Acoustic emission source expansion apparatus integrated hydraulic engineering construction behavior fiber sensing device
+73/159 1 10520475 Fiber acoustic emission sensing apparatus and method for service behavior of hydraulic concrete structure
+73/159 1 10662584 Method, system and a computer program product for condition monitoring of a continuous element moving in a fiber web or paper finishing machine
+73/159 1 10794873 Signal processing for ultrasound imaging systems
+73/159 1 10845267 Fatigue fuse mounting systems and methods
+73/159 1 10876882 Online grade selection for weight measurements of composite sheets
+73/159 1 10908125 Apparatus and method for arranging concrete structure service condition optical fiber acoustic emission sensing device
+73/159 1 11181453 Apparatus for testing the strength of sheets made of hard brittle material under tensile stress
+73/159 1 11181460 Apparatus and method for measuring permeation of contaminants through a complex protective material swatch
+73/159 1 11243151 Device for carrying out bending tests on panel-shaped or beam shaped samples
+73/159 1 11286125 Measuring device, image forming apparatus, and measuring method
+73/159 1 11307112 Simply-supported fixture used for circular plate in dynamics or statics experiment
+73/159 1 11353607 Ultrasonic sensor, electronic apparatus, and method of driving ultrasonic sensor
+73/159 1 11366092 Automatic fabric folding device
+73/159 1 11385272 Millimeter wave material test system
+73/159 1 11442040 Apparatus and method for ultrasonic shear wave inspection
+73/159 1 11460447 Inspection apparatus
+73/159 1 11519710 High accuracy and high stability magnetic displacement sensor in the presence of electromagnetic interferences
+73/159 1 11520026 Ultrasonic packaging material flaw detection with time-limited response detection
+73/159 1 11524438 Apparatus and method for film production and/or film processing
+73/159 1 11570849 Wireless instrument area network node with internal force sensor
+73/159 1 11599055 Image forming apparatus that identifies sheet thickness
+73/159 1 11602231 Breast motion simulator
+73/159 1 11660818 High-throughput testing system and method for additive manufacturing
+73/159 1 11662285 Device and method for ascertaining mechanical properties of a test body
+73/159 1 11699127 System and method for tracking staple fiber throughout a textile supply chain
+73/159 1 11760597 Web-tension-measuring device, use of such and a roller comprising a web-tension-measuring device
+73/159 1 11879765 Apparatus for composite sheet weight determinations
+73/159 1 11879873 Flexural-rigidity measuring apparatus and method for measuring flexural rigidity
+73/159 1 11931998 Moveable and wearable items, and systems and methods for monitoring or controlling such items
+73/159 1 12076769 Flatness roller, system for measuring flatness and line for associated rolling operations
+73/159 1 12087932 Secondary battery electrode production system
+73/159 1 12117368 Device and method for detecting a leak
+73/159 1 12196547 Method and apparatus for detecting the configuration of elongated elements
+73/159 1 12332219 Sample stretch test device and sample strech test system including same
+73/159 1 12352672 Methods and systems for automated analysis of aerosol sampling filters
+73/159 1 12359993 Force measuring device for measuring web tensions of a running material web
+73/159 1 12421070 Measurement device and method for detecting local thickenings in a film web
+73/159 1 12422351 Pump-probe photothermal spectroscopy having passive phase detection and an optical waveguide
+73/159 1 12455215 System, method and apparatus for generating randomly aligned fiber beards for object evaluation
+73/159 1 12611833 Detection device and electrode plate calendering apparatus
+73/159 1 12768105 Mini-scan for dynamic correlation
+73/37 1 10259696 Machine and method for processing filled containers having an invertible diaphragm
+73/37 1 10307915 Inspection method
+73/37 1 10337969 High speed vacuum cycling excitation system for optical inspection systems
+73/37 1 10415750 System and method to provide lubrication for a plug-in hybrid
+73/37 1 10473549 Fluid leak measurement test device and methods
+73/37 1 10525961 System and method for the diagnosis, evaluation and prediction of leakages in different hydraulic circuits, quickly and safely for the operator
+73/37 1 10585014 System and method for testing high pressure fluid control products
+73/37 1 10605691 System and method for testing high pressure fluid control products
+73/37 1 10627315 Fatigue to fracture medical device testing method and system
+73/37 1 10709589 Accelerated aging for polymeric scaffolds
+73/37 1 10737429 Method of delivering a liquid volume and associated apparatus
+73/37 1 10738918 Manifold connection assembly
+73/37 1 10823654 Falling weight deflectometer
+73/37 1 10837892 Apparatus for testing a prosthesis
+73/37 1 10942082 Wire bundle fitting test apparatus, system and method therefor
+73/37 1 10950112 Wrist fall detector based on arm direction
+73/37 1 11022156 Actuator-operation detecting apparatus
+73/37 1 11052350 Method for determining a permeation property of hollow fibre membrane bundles
+73/37 1 11087453 Automated failure detection for medical device testing systems and methods
+73/37 1 11112329 Apparatus and method for testing package integrity
+73/37 1 11150232 Laboratory device and method for simulating cement sheath consolidation in frozen soil strata
+73/37 1 11177184 Method of manufacturing a flip chip package and an apparatus for testing flip chips
+73/37 1 11249065 Testing petro-physical properties using a tri-axial pressure centrifuge apparatus
+73/37 1 11280296 Test method for testing a solid-propellant rocket engine, solid-propellant rocket engine and system for implementing the method
+73/37 1 11287350 Fuel, communications, and power connection methods
+73/37 1 11333591 Tri-axial mechanical test apparatus and method for simulating the process of freezing high-pressure water into ice
+73/37 1 11467111 Crack detection device
+73/37 1 11484410 Modular and multifunctional apparatus for accelerated durability assessment of medical devices under cyclic pressure loading
+73/37 1 11519560 System and method for corrosion detection
+73/37 1 11698017 System and method for detecting defects in a honeycomb body
+73/37 1 11784100 Method of manufacturing a molded flip chip package to facilitate electrical testing
+73/37 1 11808684 French press permeameter
+73/37 1 11815388 Method and system for timely detecting gas pressure irregularities using a gas meter in a power efficient manner
+73/37 1 11828730 Vacuum bag having integral ultrasonic transducers
+73/37 1 11906479 Portable self-contained pressure testing manifold and associated methods
+73/37 1 11969688 Filtration device, method for assembling a modular filtration device, and method for characterizing a filter medium and/or a medium to be filtered
+73/37 1 12013498 Low-frequency acoustic wave generating device for detecting pipeline blockage
+73/37 1 12031673 Method for manufacturing tank unit
+73/37 1 12039885 Systems and methods for modeling veins and associated blood vessel components
+73/37 1 12044361 Risk-free relief valve depressurization
+73/37 1 12072272 Method for determining a relation between an initial saturation and a residual saturation in a first fluid in a porous sample and related assembly
+73/37 1 12216094 Material testing systems including improved component cooling
+73/37 1 12399094 Fluid free hydrostatic pressure testing
+73/37 1 12422105 Pressure pulse generation
+73/37 1 12510434 Gas pressure monitoring device of gas insulated switchgear, gas pressure monitoring method thereof, and gas leak position identification method
+73/37 1 12571665 Air detection system and method for detecting air in a pump of an infusion system
+73/37 1 12644823 Top-of-line corrosion simulator
+73/37 1 12663332 Portable self-contained pressure testing manifold and associated methods
+73/37 1 12680926 Ultra-large bottom opening and closing type three-dimensional loading apparatus and test method
+73/37 1 12766035 Surgical system priming with pressure calibration
+73/37.5 1 10352796 Protective cover for pressure sensor nozzle
+73/37.5 1 10414243 Vehicular ventilation module for use with a vehicular HVAC system
+73/37.5 1 10775162 Pneumatic plug gauge and measuring system
+73/37.5 1 10883907 Multiaxial fatigue machine
+73/37.5 1 10988875 Apparatus for treating a mineral fiber mat by detecting and removing localised defects, and corresponding method
+73/37.5 1 11561090 Contact monitoring on a spindle of a machine tool
+73/37.5 1 11652007 Metrology method
+73/37.5 1 11781962 Characterization method of closed pores and connectivity of coal measure composite reservoirs
+73/37.5 1 11852615 One-way rapid electromagnetic unloading device suitable for true triaxial testing machine
+73/37.5 1 12075790 Intestine selection
+73/37.5 1 12472294 Peritoneal dialysis system and method for minimizing patient drain pain
+73/37.5 1 12584835 Computer numerically controlled machine systems and methods for mechanically testing additive manufactured specimens
+73/37.5 1 12639805 Method to automate gas leak detection in battery manufacturing using data from optical gas imaging system
+73/37.5 1 12782114 Device and method for measuring sealing gap for secondary battery
+73/37.5 1 12800301 Surface measuring device, processing device, and surface measuring method
+73/37.5 1 20100116029 Gas Gauge, Lithographic Apparatus and Device Manufacturing Method
+73/37.5 1 20100162796 Device for Analyzing Size and Location of Conductive Item
+73/37.5 1 20110023584 MEASURING HEAD FOR AIR MICROMETER
+73/37.5 1 20110069291 PHYSICAL SENSOR FOR AUTOFOCUS SYSTEM
+73/37.5 1 20110107818 Sensor Head for Film Measurements
+73/37.5 1 20110157576 FLUID GAUGE WITH MULTIPLE REFERENCE GAPS
+73/37.5 1 20110197658 ACCUMULATOR PISTON POSITION-MEASURING DEVICE
+73/37.5 1 20110209529 Measuring Apparatus and Method
+73/37.5 1 20110265556 Apparatus for Measuring Film Bubbles
+73/37.5 1 20110266218 DETERMINING BIOFILM THICKNESS IN A MEMBRANE SUPPORTED BIOFILM REACTOR
+73/37.5 1 20120072133 Testing Apparatus and Method
+73/37.5 1 20130141571 AIRTIGHTNESS INSPECTION METHOD AND AIRTIGHTNESS INSPECTION APPARATUS FOR SEALED BATTERY
+73/37.5 1 20130340504 MEASURING HEAD OF A PNEUMATIC MEASURING DEVICE
+73/37.5 1 20140088493 AUTOMATED PERITONEAL DIALYSIS CYCLER AND METHODS OF USE
+73/37.5 1 20140320832 POSITION-MEASUREMENT SYSTEMS
+73/37.5 1 20150013433 AIR MICROMETER
+73/37.5 1 20150015870 Overlay Abnormality Gating by Z Data
+73/37.5 1 7690243 Method and apparatus for measurement of the thickness of thin layers by means of measurement probe
+73/37.5 1 7694549 Pneumatic gauging system A.K.A. air gauging system A.K.A. air electric converter
+73/37.5 1 7708938 Method and device for measuring and controlling the circulation of fluids in endoscope channels
+73/37.5 1 7797985 Method and system for operating an air gauge at programmable or constant standoff
+73/37.5 1 7862752 Apparatus and method for checking mold vent condition
+73/37.5 1 8220315 Gas gauge, lithographic apparatus and device manufacturing method
+73/37.5 1 8245977 Apparatus for the pivotal fastening of an active surface, in particular a spoiler on a wind tunnel model of an aircraft
+73/37.5 1 8316693 Surface analysis and measurement method based on flow resistance of fluid and atomic force microscope using the method
+73/37.5 1 8464575 Device and method for measuring the geometry of a workpiece
+73/37.5 1 8485021 Measuring head for air micrometer
+73/37.5 1 8561455 Sensor head for film measurements
+73/37.5 1 8584512 Method and apparatus for inspecting airfoils
+73/37.5 1 9172220 Configurable modular power control system
+73/37.5 1 9321666 Wastewater treatment with modular membrane bioreactor cartridges
+73/37.5 1 9358696 Low and high pressure proximity sensors
+73/37.5 1 9404779 Position detecting device
+73/37.5 1 9529282 Position-measurement systems
+73/37.5 1 RE42650 Fluid gauge proximity sensor and method of operating same using a modulated fluid flow
+73/37.6 1 20030024301 Method and measuring device for measuring at least one property of moving web
+73/37.6 1 6200422 Method and apparatus for controlling a moving paper web
+73/37.6 1 6318153 Non-contact film thickness gauging sensor
+73/37.6 1 6895811 Detection of small holes in laminates
+73/37.6 1 7010959 Device and method for measuring mechanical path lengths by means of pneumatic pressure, in particular for sliding carbon contacts
+73/37.6 1 7856333 Method for commissioning actuators
+73/37.6 1 8212574 Film thickness sensor having a porous blower
+73/37.7 1 10400332 Deposition system with interlocking deposition heads
+73/37.7 1 10422038 Dual gas bearing substrate positioning system
+73/37.7 1 11403743 Cable detection apparatus
+73/37.7 1 20090113993 NON-CONTACT SHAPE SENSOR AND DEVICE
+73/37.7 1 6264793 Method and apparatus for measuring caliper of paper
+73/37.7 1 6352615 Method and equipment in a paper/board machine for regulation of the difference of draw
+73/37.7 1 6494081 Method of measuring properties of paper, and arrangement in a paper measuring apparatus
+73/37.7 1 6604418 Liquid-level detection method and device thereof
+73/37.7 1 6662630 Method for measuring slide bearing pressure in a deflection-compensated roll with a fixed shell
+73/37.7 1 6743338 Method and measuring device for measuring at least one property of moving web
+73/37.7 1 6769297 Method and equipment for measuring tension of moving web
+73/37.7 1 6895811 Detection of small holes in laminates
+73/37.7 1 6998021 Arrangement for paper machine, and blow box
+73/37.7 1 7204126 Blown installation of optical fibres and method and apparatus for determining the length of a passage along which an optical fibre is to be blown
+73/37.7 1 7207208 Blown installation of optical fibres and method and apparatus for determining the length of a passage along which an optical fibre is to be blown
+73/37.7 1 7918124 Non-contact shape sensor and device for moving sheet material
+73/37.7 1 9320361 Apparatus and method for testing a climate controlled vehicle seat
+73/37.8 1 6430991 Method for monitoring closed containers
+73/37.8 1 7117719 Hole shape measuring method and apparatus
+73/37.8 1 7231277 Surface shape determining device for a machining apparatus and surface shape determining method
+73/37.8 1 7412344 System for synchronously controlling the testing of pluralities of devices and the method of the same
+73/37.8 1 8474151 Method and device for measuring the thickness of thin layers over large-area surfaces to be measured
+73/37.9 1 10704935 Fluid flow detector with tethered drag block
+73/37.9 1 11169091 Surface enhanced luminescence analyte interrogation stage shipping and storage package
+73/37.9 1 12031885 Leak detection for gas sticks
+73/37.9 1 12253351 Optical palpation device and method for evaluating a mechanical property of a sample material
+73/37.9 1 20030024301 Method and measuring device for measuring at least one property of moving web
+73/37.9 1 20040050145 Method and device for measuring inner diameter dimension of work
+73/37.9 1 20040231401 Blown installation of optical fibres and method and apparatus for determining the length of a passage along which an optical fibre is to be blown
+73/37.9 1 20110290005 DYNAMIC THREE-DIMENSIONAL IMAGING OF EAR CANALS
+73/37.9 1 20130152670 IMAGING SHAPE CHANGES IN EAR CANALS
+73/37.9 1 20130303999 Needle Cannula with a Collapse Zone
+73/37.9 1 20140048460 METHOD AND SYSTEM FOR DETECTING OR VERIFYING A BLOOD CIRCUIT CONNECTED TO AN EXTRACORPOREAL BLOOD TREATMENT CONSOLE
+73/37.9 1 6227035 Gas module orifice automated test fixture
+73/37.9 1 6243962 Boring apparatus with shaft mounted diameter gage
+73/37.9 1 6352615 Method and equipment in a paper/board machine for regulation of the difference of draw
+73/37.9 1 6675632 Inside diameter measuring method and apparatus
+73/37.9 1 6889541 Apparatus for measuring bore distortion of a cylinder block
+73/37.9 1 6895806 Hooped tube dimensioning method
+73/37.9 1 7055373 Method and device for measuring inner diameter dimension of works
+73/37.9 1 7117719 Hole shape measuring method and apparatus
+73/37.9 1 7204126 Blown installation of optical fibres and method and apparatus for determining the length of a passage along which an optical fibre is to be blown
+73/37.9 1 7207208 Blown installation of optical fibres and method and apparatus for determining the length of a passage along which an optical fibre is to be blown
+73/37.9 1 7219533 Small hole diameter automatic measuring apparatus, small hole diameter measurement method, and shower plate manufacturing method
+73/37.9 1 7231277 Surface shape determining device for a machining apparatus and surface shape determining method
+73/37.9 1 7325440 Hole inspection system for a pierced container
+73/37.9 1 7861432 Method and apparatus for hole measurement
+73/37.9 1 8479564 Air-micrometer calibration device
+73/37.9 1 9427843 Measuring apparatus and method
+73/40 1 12366498 Method for detecting the presence of water
+73/40 1 12379048 Electrical actuator
+73/40 1 12379060 Robot ball detection device
+73/40 1 12385590 Flushable pill sensor
+73/40 1 12399048 Remote metering system using an ultrasonic water meter
+73/40 1 12442712 Liquid cooling system leak detection improvements
+73/40 1 12445320 Control apparatus, conference system, and recording medium
+73/40 1 12452335 Methods and smart gas internet of things systems for determining gas abnormity for safe gas use
+73/40 1 12478727 Compensation of pressure driven leakage while using high precision volumetric pumps
+73/40 1 12487142 Apparatus and method for automatic leak detection
+73/40 1 12492959 Method for monitoring an oil flow in an oil cooling circuit
+73/40 1 12498130 Systems and methods for refrigerant leak management
+73/40 1 12504369 Vertical emissions monitoring manifold
+73/40 1 12517000 Method of determining a container tightness
+73/40 1 12517528 Technologies for isolating regions of a water distribution network
+73/40 1 12523145 Chemical tracer spool for casing-casing annulus leak source detection
+73/40 1 12529371 Method for ascertaining leaks of a displacement pump
+73/40 1 12540932 Method of analyzing a functional layer of an electrochemical cell or an electrochemical sensor application
+73/40 1 12546207 Method, analysis device and pumping system for detecting an oil leak in a beam pump
+73/40 1 12560507 Systems and methods for predicting pipeline leaks based on pressure data
+73/40 1 12584815 Leak detection of fluid devices using sensor technology
+73/40 1 12625042 Method for checking quality of heat exchanger
+73/40 1 12638357 Toilet leak detection device and method
+73/40 1 12687448 Methods, systems, and devices for detecting and locating fluid leaks along a resistance cable
+73/40 1 12691305 Method to calculate fit factor and protection factor with a dynamically changing background challenge
+73/40 1 12693186 System and method for detecting leaks with a leak detection cable
+73/40 1 12710332 Methods and systems for detecting fluidic levels and flow rate and fluidic equipment malfunctions
+73/40 1 12716411 Systems and methods for simulating water intrusion in a structure and testing sump pump performance
+73/40 1 12730083 Bend navigating insertion tool for pipes
+73/40 1 12742700 Method and apparatus for testing vent caps
+73/40 1 12754096 Leak detection device
+73/40 1 12761101 Liquid leakage detection sheet and liquid cooling device
+73/40 1 12768468 Solenoid valve monitor using hall effect sensors
+73/40 1 12782221 Smartphone application for calculating pressure
+73/40 1 12782224 Leak detection apparatus
+73/40 1 12782225 Vacuum leak detection using multiple vacuum connections and a common pump volume
+73/40 1 12782227 Leakage detecting device of hydrogen storing system
+73/40 1 12783757 Fluid leakage detection system, fluid leakage detection device, and learning device
+73/40 1 12791417 Capacitive leak sensing with discrete fourier transform-based capacitance measurements
+73/40 1 12791424 Tower deterioration detection device, tower deterioration detection system, and tower deterioration detection method
+73/40 1 12797651 Respirator negative pressure fit check devices and methods
+73/40 1 12799859 Pressure pulse injector for flowline
+73/40 1 12800222 Leakage detection system of reliquefaction system for ship
+73/40 1 12800421 Leak detector with clamp for enclosing a section of pipe
+73/40 1 12808371 Monitoring system for reciprocating pumps
+73/40 1 12823679 Leak testing and/or leakage measurement of a multi-channel component using selectable input and output channel configurations
+73/40 1 12829257 Method and device for detecting a disconnection state of a pipe forming part of a pumping system of a fuel collector of an aircraft
+73/40 1 12830730 Inspection of tanks using liner and vacuum
+73/40 1 12838060 Inline battery electrolyte leak detection
+73/40 1 12840283 Aspiration based measurement and analysis of multipoint gases
+73/49.1 1 10567090 Use of high speed radio frequency protocols for communication with pipeline pigs and inspection tools
+73/49.1 1 10597997 Well tool pressure testing
+73/49.1 1 10911158 Use of high speed radio frequency protocols for communication with pipeline pigs and inspection tools
+73/49.1 1 11215524 Gas leak monitoring system
+73/49.1 1 11231145 Real time integrity monitoring of on-shore pipes
+73/49.1 1 11454565 Seal apparatus
+73/49.1 1 11506050 Hydraulic pressure testing system, and method of testing tubular products
+73/49.1 1 11649155 Test port for fuel dispenser
+73/49.1 1 11840922 Blow-out preventer test spool system
+73/49.1 1 11841293 In line inspection strain device method and apparatus for performing in line joint inspections
+73/49.1 1 11844973 Remote monitoring of a pipe network by means of sensors
+73/49.1 1 11960335 Leak detection and prevention system
+73/49.1 1 11967537 Semiconductor apparatus and semiconductor apparatus leak inspection method
+73/49.1 1 12000755 Watertight testing device for a pipe joint part
+73/49.1 1 12001200 Gas network and method for detecting leaks in a gas network under pressure or under vacuum
+73/49.1 1 12055447 Systems and methods of pressure testing coiled tubing
+73/49.1 1 12152671 Seal assembly and method of testing
+73/49.1 1 12158397 Systems and methods for conditional time near ambient monitoring and detection of leaks
+73/49.1 1 12163928 Detection device and detection method for node detection
+73/49.1 1 12196644 Watertightness testing method and assembling device
+73/49.1 1 12216025 Advanced sealing structure for liquid cooling
+73/49.1 1 12480834 System for detecting leaks and associated method
+73/49.1 1 12596029 Acoustic sensor system
+73/49.1 1 12616924 Leak detection and response system for a pressure vessel
+73/49.1 1 12650411 Defect detection method and system using high frequency waves
+73/49.1 1 12669248 Gas leak detector in gas appliances
+73/49.1 1 20140130577 Leak Detection Apparatus
+73/49.1 1 20140260555 SYSTEMS AND METHODS FOR DETECTING AND COMMUNICATING MOISTURE LEAKS IN FLUID CONDUITS
+73/49.1 1 20150000382 METHOD AND SYSTEM FOR DETECTING A LEAK OF FLUID FROM A FLUID-CARRYING DUCT
+73/49.1 1 20150082869 DETECTION METHOD AND DETECTION DEVICE FOR PIPELINES IN MACHINE-CONTROLLED LEAKAGE AND COMPLIANCE TESTS OF ANESTHETIC MACHINE
+73/49.1 1 20150082870 DEVICE FOR DETECTING FLUID LEAKAGE
+73/49.1 1 8646314 Externally engaging test barrier
+73/49.1 1 8650934 Testing system for connectors
+73/49.1 1 8701467 Flange fitting with leak sensor port
+73/49.1 1 8714236 Embedded heat exchanger for heating, ventilatiion, and air conditioning (HVAC) systems and methods
+73/49.1 1 8739607 Fixture for evaluating a metal-to-metal seal between tubular components and method of use of same
+73/49.1 1 8746040 Device for tightness control and marking of holes and/or other damages on hose, and optional automatic detection of holes
+73/49.1 1 8746042 Methods and apparatus for subsea pipeline integrity testing
+73/49.1 1 8763446 Tube weld steam test device and method
+73/49.1 1 8776580 System and process for detecting leakage in umbilicals
+73/49.1 1 8820143 Leak detection system
+73/49.1 1 8851099 Pipe monitoring system and method
+73/49.1 1 8881576 Test device for performing leak detection at a plurality of test sites
+73/49.1 1 8893542 Fueling system vapor recovery and containment performance monitor and method of operation thereof
+73/49.1 1 8899099 Method and device for determining leakage
+73/49.1 1 8935951 Test tool
+73/49.1 1 9097378 Insulated pipe junction jacket for freezing the contents of a pipe junction and methods of using same
+73/49.1 1 9278033 Contactless passive sensing for absorbent articles
+73/49.1 1 9301258 Geophysical data acquisition and power transfer method apparatus and system
+73/49.1 1 9459175 Method and device for inspecting flexible container
+73/49.2 1 10013968 Method of estimating path(s) of acoustic or thermal leakage of an object and method of estimating path(s) of transmission loss of an object, using a sound focusing mechanism
+73/49.2 1 10024749 Method and system for leak rate testing of pressurized containers
+73/49.2 1 10071011 Compression garment inflation
+73/49.2 1 10107711 Reducing thermal effects during leak testing
+73/49.2 1 10119883 Evacuable flexible leakage test chamber
+73/49.2 1 10151799 Detection of bending effects in the case of electric drives
+73/49.2 1 10190298 Pressure testing device and related methods
+73/49.2 1 10240686 Methods and apparatus for conducting in-service testing of pneumatic signal amplifiers
+73/49.2 1 10274972 Method of inspecting gas supply system
+73/49.2 1 10378486 Systems and methods for diagnosing a vehicle fuel system and evaporative emissions control system
+73/49.2 1 10422716 Method and system for leak testing
+73/49.2 1 10429265 Component device and method for detecting a damage in a bonding of a component device
+73/49.2 1 10444109 Methods for detecting leaks for pharmaceutical packages such as parenteral packages and bulk pharmaceutical bags
+73/49.2 1 10461355 Assembly device for battery component
+73/49.2 1 10466136 Leak hole leak rate detection device and method
+73/49.2 1 10473562 Corrugated-tube constant-pressure cylinder apparatus having no microleakage and method for using same
+73/49.2 1 10612993 Testing device for checking the leak tightness of containers, and method therefor
+73/49.2 1 10629969 Batteries and battery manufacturing methods
+73/49.2 1 10655554 Vehicle and engine-off timer diagnosis method thereof
+73/49.2 1 10866156 Sensing system for monitoring the integrity of a structure
+73/49.2 1 10895514 Device and method for container closure integrity testing
+73/49.2 1 10989623 Leaking tank testing device
+73/49.2 1 11032931 Electrical housing and process for testing the sealed nature of the electrical housing
+73/49.2 1 11079302 Vacuum decay leak detection with correction for interferences
+73/49.2 1 11169044 Hardening annulus seal test head systems and methods
+73/49.2 1 11181410 Measurement device for ascertaining a fluid variable relating to a fluid and/or a fluid flow
+73/49.2 1 11192723 Hygienic hollow frame assembly
+73/49.2 1 11196067 Leakage monitoring of a fuel cell system
+73/49.2 1 11300475 Tank testing apparatus and method
+73/49.2 1 11402291 Method of assessing damage to composite members
+73/49.2 1 11408795 Sealability evaluation method and the like and standard artificial leak device
+73/49.2 1 11506564 Pressure testing device and method of testing using same
+73/49.2 1 11566963 Fluid storage testing apparatus, systems, and methods
+73/49.2 1 11740152 Method and system for detecting and diagnosing fluid line leakage for industrial systems
+73/49.2 1 11840399 Gas blanketing management of low-pressure hydrocarbon tanks
+73/49.2 1 11874199 Device and process for determining the size of a leak hole in a sample
+73/49.2 1 12163866 Adapter part for connecting a medical hollow body to a tension/compression measuring device, test assembly, method for testing a tightness of a medical hollow body, and use of a tension/compression measuring device
+73/49.2 1 12360001 Pressure testing and refilling devices, systems, and methods
+73/49.2 1 12420641 Leak detection system for vehicle battery environment and related methodology
+73/49.2 1 12429397 Embossed film bioprocessing containers and integrity testing of bioprocessing containers
+73/49.2 1 12535378 Fluid consumption meter and leak detection system
+73/49.2 1 12674716 Method for leak testing a sealed and thermally insulating tank for storing a fluid
+73/49.2 1 12736430 Swimming pool light and drain leak detection devices
+73/49.2 1 12838063 Leak detection system for immersive-cooled rack-mounted assemblies
+73/49.2 1 9637716 Bioreactor container and integrity check method for bioreactor containers
+73/49.2 1 9675917 Protective housings for a system
+73/49.2 1 9731593 Fuel storage system
+73/49.2 1 9732705 Latching canister vent valve
+73/49.2 1 9784639 Tightness test during the evacuation of a film chamber
+73/49.2 1 9927321 Film chamber and method for leak detection on a non-rigid specimen
+73/49.3 1 11105703 Retaining internal pressure in a data storage device in a vacuum
+73/49.3 1 11473999 Leak inspection device and leak inspection method
+73/49.3 1 11480494 Seal tester apparatus and method
+73/49.3 1 11486789 Bag engaging device
+73/49.3 1 11630024 Method for leak testing using a film chamber with ventilated measuring volume
+73/49.3 1 11633328 Bag containing a biopharmaceutical product and probe holder port for such a product
+73/49.3 1 11740153 Method and apparatus for performing container closure integrity testing
+73/49.3 1 11761842 Systems and methods of detecting leakage within a chassis
+73/49.3 1 11774315 Flexible lid seal integrity sensor
+73/49.3 1 11852268 Flange connection set
+73/49.3 1 11860065 Method for leak testing and reference leak device for leak testing
+73/49.3 1 11866243 Vacuum-insulated container body, container and methods associated
+73/49.3 1 11885716 Test method of a semiconductor device and manufacturing method of a semiconductor device
+73/49.3 1 11898940 Leak detection system and inspection method for the system
+73/49.3 1 11921010 Display assemblies with differential pressure sensors
+73/49.3 1 11965804 Display assemblies with differential pressure sensors
+73/49.3 1 12050156 Sealing device and method for detecting a possible gas leak at a fitting connection for biopharmaceutical product
+73/49.3 1 12061135 Medical fluid cassette leak detection methods and devices
+73/49.3 1 12066352 Method and apparatus for detecting a leakage of a vacuum assembly
+73/49.3 1 12066354 Leak detection device
+73/49.3 1 12073648 Wetness detection with biometric sensor device for use in blood treatment
+73/49.3 1 12117369 System and method for leak testing a sealed package
+73/49.3 1 12169180 Optical leak detection of liquid cooling components within an electronic system
+73/49.3 1 12226804 Support for transporting containers in a microwave inspection device and a device and method of inspection of containers using the support
+73/49.3 1 12259301 System and method for dynamic signal processing for vacuum decay leak detection
+73/49.3 1 12287310 Method for classifying a package
+73/49.3 1 12332145 Apparatus for monitoring a power capacitor and adapter for such an apparatus
+73/49.3 1 12366501 Leak detection method and system
+73/49.3 1 12392275 Water supply module integrated with reservoir tank
+73/49.3 1 12416542 Method and apparatus for testing the tightness of a container closed by a membrane
+73/49.3 1 12451549 Energy storage device
+73/49.3 1 12510433 Leak detection system including photo ionization detector
+73/49.3 1 12571773 Method of evaluating tank, and evaluation device for tank
+73/49.3 1 12586822 System and method for leak testing a battery cell
+73/49.3 1 12596050 Device and method for leakage detecting of crude oil tank floor
+73/49.3 1 12606369 System for preventing the formation of fuel vapor
+73/49.3 1 12607401 Method and device for drying a component interior
+73/49.3 1 12607535 Apparatus for detecting leakage of a gas and a method and a system thereof
+73/49.3 1 12631515 Leak inspection apparatus and method for secondary battery cell
+73/49.3 1 12631540 Bottle-mouth package permeability test system
+73/49.3 1 12655593 Suction pile equipment
+73/49.3 1 12656207 Customizable vacuum test systems and methods
+73/49.3 1 12687450 Functionally testing a leak detection device for checking the sealing tightness of an inspection object filled with a liquid
+73/49.3 1 12710330 Evaluation of the measurement signal from a vacuum leak detector
+73/49.3 1 12710334 Method and apparatus for gas leak detection
+73/49.3 1 12722831 Device for the packaging of products, particularly of the food type
+73/49.3 1 12761103 Film chamber comprising a carrier gas supply, and method for leak testing
+73/49.3 1 12768503 Device and method for filling an enclosure with a pressurized fluid and then for emptying this enclosure, with recovery of the fluid
+73/49.3 1 12768742 Seal inspecting device and container inspecting method
+73/49.3 1 12830733 System and method for leak detection and vacuum control in double-walled tank and piping systems
+73/865.9 1 11227681 Device for monitoring the use of blister packaged contents at a distance
+73/865.9 1 11251059 Method and apparatus for substrate transport apparatus position compensation
+73/865.9 1 11264291 Sensor device and etching apparatus having the same
+73/865.9 1 11285262 Fluid flow measurement and control
+73/865.9 1 11341831 Device and system for ultrasonic transmission of accelerometer data
+73/865.9 1 11378485 Structural monitoring system
+73/865.9 1 11448023 Screen break detector
+73/865.9 1 11453350 Support structure for automatic vehicle driving device
+73/865.9 1 11460290 Measuring method and semiconductor structure forming method
+73/865.9 1 11478671 Surrogate foam test system
+73/865.9 1 11536762 System for detecting circuit anomalies in trailer wiring
+73/865.9 1 11548579 Methods for validating manufacturing equipment for use during production of a motor vehicle
+73/865.9 1 11572033 Rider holder and vehicle having at least one such rider holder for an amusement ride, method for operating a vehicle, and amusement ride having at least one such vehicle
+73/865.9 1 11586170 Numerical controller and numerical control system
+73/865.9 1 11644561 Method of operating a radar sensor system for vital sign detection with elimination of signals excited by interfering movements
+73/865.9 1 11663912 Method, apparatus, and system for automatic road closure detection
+73/865.9 1 11692625 Continuously variable transmission and control method for continuously variable transmission
+73/865.9 1 11697395 Intrusion detection system for a vehicle and associated vehicle and method
+73/865.9 1 11698000 Damage evaluation device, damage evaluation method
+73/865.9 1 11725930 Vessel load measurement system
+73/865.9 1 11802451 Screen break detector
+73/865.9 1 11807187 Magnetic seat belt alignment
+73/865.9 1 11821542 Remote fault monitoring system for electric valve
+73/865.9 1 11852394 System, method and apparatus for remotely monitoring inventory
+73/865.9 1 11876670 Diagnostic apparatus
+73/865.9 1 11885710 Oil nozzle health detection using liquid flow test
+73/865.9 1 11897220 Method for measuring or calibrating utensils used in a press
+73/865.9 1 11948442 Device and system for ultrasonic transmission of accelerometer data
+73/865.9 1 12055498 Data processing method and system for detection of deterioration of semiconductor process kits
+73/865.9 1 12066232 Automatic maintenance and flow control of heat exchanger
+73/865.9 1 12123269 Screen break detector
+73/865.9 1 12128696 Technique for marking a prolate object
+73/865.9 1 12153729 Head property detection in display-enabled wearable devices
+73/865.9 1 12203785 Measuring system and pressure medium cylinder comprising a measuring system
+73/865.9 1 12214235 Surrogate foam test system
+73/865.9 1 12236301 Systems and methods to generate power for a contactless card via a piezoelectric component
+73/865.9 1 12257973 Haptic cues to help locate seat controls and belt buckles
+73/865.9 1 12345588 Dynamometer system for testing performance of drilling tools
+73/865.9 1 12372437 Device and method for testing starting characteristics of refrigeration compressor with adjustable system volume
+73/865.9 1 12419761 System and method for verification of location during surgery
+73/865.9 1 12483624 Method and internet of things (IoT) system for managing gas data
+73/865.9 1 12525853 Synchronous sampling
+73/865.9 1 12545363 Bicycle component
+73/865.9 1 12569387 Balance assist and fall prevention assembly
+73/865.9 1 12596354 Abnormality information estimation system, operation analysis system, motor control device, abnormality information estimation method, and program
+73/865.9 1 12687711 Microscopic imaging systems
+73/865.9 1 12715263 Method and test arrangement for testing an air-conditioning unit
+73/865.9 1 12797013 System and method for optical sensor measurement control
+73/865.9 1 12808895 Device and system for ultrasonic transmission of accelerometer data
+73/865.9 1 12830598 System, method and apparatus for remotely monitoring inventory

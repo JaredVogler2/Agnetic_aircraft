@@ -218,5 +218,305 @@
     "cited": "20160099587",
     "owner": "THE AEROSPACE CORPORATION",
     "date": "Jul 14, 2026"
+  },
+  "11655340": {
+    "title": "Dual cure sealants",
+    "url": "https://patents.justia.com/patent/11655340",
+    "claim": "1. A composition comprising: a polythiol, wherein the polythiol comprises a thiol-terminated polythioether prepolymer, wherein the thiol-terminated polythioether prepolymer comprises a moiety having the structure of Formula (2c): \u2014S\u2014R1\u2014[S-A-S\u2014R1-]n\u2014S\u2014 (2c) wherein, n is an integer from 1 to 60; each R1 is independently selected from C2-10 alkanediyl, C6-8 cycloalkanediyl, C6-14 alkanecycloalkanediyl, C5-8 heterocycloalkanediyl, and \u2014[(CHR3)p\u2014X\u2014]q(CHR3)\u2014, wherein, p is an integer from 2 to 6; q is an integer from 1 to 5; r is an integer from 2 to 10; each R3 is independently selected from hydrogen and methyl; and each X is independently selected from O, S, and NR, wherein R is selected from hydrogen and methyl; and each A is independently a moiety derived from a polyvinyl ether of Formula (3) and a polyalkenyl polyfunctionalizing agent of Formula (4): CH2\u2550CH\u2014O\u2014(R2\u2014O)m\u2014CH\u2550CH2 (3) B(\u2014R70\u2014CH\u2550CH2)z (4) wherein, m is an integer from 0 to 50; each R2 is independently selected from C1-10 alkanediyl, C6-8 cycloalkanediyl, C6-14 alkanecycloalkanediyl, and \u2014RCHR)p\u2014X\u2014WCHR3),\u2014, wherein p, q, r, R3, and X are as defined for R1; B represents a core of a z-valent, polyalkenyl polyfunctionalizing agent B(\u2014R70\u2014CH\u2550CH2)z wherein, z is an integer from 3 to 6; and each R70 is independently selected from C1-10 alkanediyl, C1-10 heteroalkanediyl, substituted C1-10 alkanediyl, and substituted C1-10 heteroalkanediyl; a polyalkenyl, wherein the polyalkenyl comprises an alkenyl-terminated prepolymer, a polyalkenyl monomer, or a combination thereof; a metal complex; and an organic peroxide.",
+    "figure": "FIG. 1 shows a reaction scheme for a UV-initiated free radical reaction between a thiol and a alkenyl.",
+    "related": "20200199300",
+    "cited": "3517082",
+    "owner": "PRC-DESOTO INTERNATIONAL, INC.",
+    "date": "May 23, 2023"
+  },
+  "10288410": {
+    "title": "U.S. Patent for Method and system for identifying wire contact insertion holes of a connector",
+    "url": "https://patents.justia.com/patent/10288410",
+    "claim": "1. A method implemented by a computing device for identifying wire contact insertion holes defined by a connector, the method comprising: analyzing each of a plurality of pixels of an image of the connector to identify one or more candidate contact insertion holes for the connector, wherein the plurality of pixels are analyzed by identifying a first pixel of the plurality of pixels that has an intensity value that satisfies a first predefined criteria and, following identification of the first pixel that satisfies the first predefined criteria, determining whether the first pixel is at least partially surrounded by a ring of pixels that satisfy a second predefined criteria by having intensity values that differ from an intensity value of the first pixel by at least a predetermined threshold, wherein the ring of pixels has a radius between an inner diameter and an outer diameter, wherein the outer diameter of the ring of pixels is defined based upon a size of an outer diameter of the candidate contact insertion holes for the connector; determining whether the one or more candidate contact insertion holes are to be consolidated and, if so, consolidating the one or more candidate contact insertion holes; and following consolidation, assigning contact identification (ID) numbers of the connector to the one or more candidate contact insertion holes.",
+    "figure": "FIG. 1 is a perspective view of a rubber grommet connector; FIG.",
+    "related": "20180130218",
+    "cited": "6704102",
+    "owner": "THE BOEING COMPANY",
+    "date": "May 14, 2019"
+  },
+  "9833981": {
+    "title": "U.S. Patent for Vacuum bag sealing system and method for composite parts",
+    "url": "https://patents.justia.com/patent/9833981",
+    "claim": "1. A vacuum bag sealing system comprising: a composite bagging sheet comprising a sealing surface and a perimeter edge defined by a first lengthwise edge, an opposing second lengthwise edge, a first widthwise edge and an opposing second widthwise edge; and an interlocking strip connected to said sealing surface of said composite bagging sheet extending along an entirety of said perimeter edge; wherein said composite bagging sheet is configured to be folded about a central fold line to form a first section of said composite bagging sheet and a second section of said composite bagging sheet, and to position a first portion of said sealing surface and a second portion of said sealing surface facing one another, and wherein said interlocking strip is configured to join said first section of said composite bagging sheet and said second section of said composite bagging sheet along said entirety of said perimeter edge to form a sealed vacuum bag around a composite part positioned between said first portion of said sealing surface and said second portion of said sealing surface.",
+    "figure": "FIG. 1 is a top plan view of one embodiment of the disclosed vacuum bag sealing system; FIG.",
+    "related": "20150107775",
+    "cited": "4287015",
+    "owner": "The Boeing Company",
+    "date": "Dec 5, 2017"
+  },
+  "4541886": {
+    "title": "U.S. Patent for Automatic tape laying apparatus",
+    "url": "https://patents.justia.com/patent/4541886",
+    "claim": "1. Automatic tape laying apparatus including surface means onto which portions of tape are laid for profiling to shape and size, tool means on which the profiled portions are laid-up to form an article to be cured, and transfer means for transferring the profiled portions from the surface means to the tool means and effecting laying-up thereon, the transfer means comprising carrier means having a generally arcuate surface region, drive means to roll the carrier means over a portion of tape upon the surface means, holding means arranged to hold the tape portion against the arcuate surface of the carrier means as the carrier means is rolled over said portion, traversing means to traverse the carrier means to a laying-up position over the tool means, said drive means effective to both urge the carrier means against and to roll over the tool means, and means to progressively release regions of the carried portion of tape as those regions lie between the arcuate surface and the tool means whereby the tape portion is progressively laid-up upon the tool means.",
+    "figure": "FIG. 1 is a diagrammatic perspective view of automatic tape laying apparatus suitable for laying expoxy resin impregnated carbon fibre tape, FIG.",
+    "related": "",
+    "cited": "3810805",
+    "owner": "British Aerospace PLC",
+    "date": "Sep 17, 1985"
+  },
+  "4059981": {
+    "title": "U.S. Patent for Blind riveting tools",
+    "url": "https://patents.justia.com/patent/4059981",
+    "claim": "1. A pull-through blind riveting tool comprising a housing, a rivet-setting mandrel having a head and a stem and movable toward and from an operating position in the housing, mandrel-pulling means reciprocably mounted in the housing, an assembly for movably supporting the mandrel and including abutment means openable to allow axial passage of a head of a rivet on the mandrel and closeable to abut the rivet head during relative mandrel retraction, and means interconnecting the assembly and the housing permitting their limited relative separation and approach to allow a rivet to be assembled on the mandrel stem when the mandrel head is engaged and positioned by the relatively separated assembly.",
+    "figure": "FIG. 1 is a view in side elevation of an upper portion of the illustrative tool, the tool being in the ready-to-set condition; FIG.",
+    "related": "",
+    "cited": "2340066",
+    "owner": "USM Corporation",
+    "date": "Nov 29, 1977"
+  },
+  "5971011": {
+    "title": "U.S. Patent for Water shut-off valve and leak detection system",
+    "url": "https://patents.justia.com/patent/5971011",
+    "claim": "1. A water shut-off and leak detection system for use with a conduit, comprising: (a) a microprocessor including a program memory and an alterable data memory; (b) an elapsed time clock coupled to said microprocessor, said elapsed time clock adapted to be reset by said microprocessor; (c) a primary setting consisting of a predetermined quantity of water and a predetermined period of elapsed time, said primary setting supplied to said microprocessor; (d) a valve adapted to be disposed intermediate said conduit, said valve including a first position adapted to permit the flow of water therein to occur and a second position adapted to prevent the flow of water therein, and including means for electrically connecting said microprocessor to said valve, said means for electrically connecting including means for urging said valve from said first position to said second position in response to a control signal from said microprocessor; and (e) a flowmeter operably attached to said valve, said flowmeter adapted to provide a continuous indication of the rate of fluid flow to said microprocessor; wherein said control signal is generated by said microprocessor in response to a continuous flow of water exceeding said predetermined quantity of water within said predetermined period of time, and wherein said elapsed time clock is reset to zero to begin accumulating anew subsequent to accumulating a duration of time equal to said predetermined period of time during a continuous flow of water that has not exceeded said predetermined quantity of water within said predetermined period of time and correspondingly, said quantity of fluid flow is reset to zero to begin accumulating anew when said elapsed time clock is reset to zero.",
+    "figure": "FIG. 1 is a cross sectional view of a valve combined with a block diagrammatic view of a water shut-off and leak detection system disposed in a first position allowing water to flow through the valve.",
+    "related": "",
+    "cited": "2926690",
+    "owner": "",
+    "date": "Oct 26, 1999"
+  },
+  "6618505": {
+    "title": "U.S. Patent for Method, apparatus and computer program product for determining shim shape",
+    "url": "https://patents.justia.com/patent/6618505",
+    "claim": "1. An apparatus for determining a shape of a shim that can be inserted between a first body and a second body, the apparatus comprising: a processing element for receiving a plurality of measured points that define a surface of the first body, said processing element also using an engineering surface and creating a vector passing through respective points of a group of the measured points and normal to the engineering surface, said processing element determining, for each point of the group, a distance between the engineering surface and a point that is local to the respective point in the group and is most outboard from the engineering surface, said processing element also constructing a plurality of new points with each new point associated with a respective point of the group and displaced the respective distance along the respective vector, said processing element further constructing a second surface of the second body from the plurality of new points so that the shape of the shim is defined between the plurality of measured points and the first surface.",
+    "figure": "FIG. 1 is a schematic diagram of a shim constructed using a shape determined by the present invention; FIG.",
+    "related": "20010046323",
+    "cited": "4649752",
+    "owner": "The Boeing Company",
+    "date": "Sep 9, 2003"
+  },
+  "5604974": {
+    "title": "U.S. Patent for Apparatus for positioning a wing panel for riveting",
+    "url": "https://patents.justia.com/patent/5604974",
+    "claim": "1. Apparatus for raising and lowering an elongated member comprising a plurality of spaced hydraulic cylinders each having a piston rod for raising the member from a first position at which the member is loadable thereon to a second position and for lowering the member to the first position, and means for controlling hydraulic fluid flow to and from said hydraulic cylinders for synchronizing the movements of said piston rods so that each of said piston rods bears its share of the member load throughout raising and lowering of the member, the apparatus further comprising means for individually operating said plurality of hydraulic cylinders for movement in turn of said piston rods downwardly for passage of tooling below the member while remaining ones of said hydraulic cylinders support the member in the second position and for movement in turn of said piston rods upwardly to the second position after passage of the tooling.",
+    "figure": "FIG. 1 is a schematic view of apparatus including riveting machine heads and a plurality of hydraulic cylinders which embodies the present invention in the process of riveting a stringer to a wing panel.",
+    "related": "",
+    "cited": "3536316",
+    "owner": "Gemcor Engineering Corporation",
+    "date": "Feb 25, 1997"
+  },
+  "9292726": {
+    "title": "U.S. Patent for System and method for imaging evidence deposited on curved surfaces",
+    "url": "https://patents.justia.com/patent/9292726",
+    "claim": "1. A system for generating an integrated image of a fingerprint present on a curved surface of an object, the system comprising: an imaging assembly including a light source and an image capturing device, the imaging assembly enabling selective illumination of the fingerprint on the curved surface of the object to selectively create specular reflections of different aspects of the fingerprint for capture by the image capturing device; a memory storing a set of instructions; and at least one processor configured to execute the set of instructions to: receive first image information corresponding to a first image captured by the image capturing device, the first image information including pixel values for pixels of the captured first image, and wherein a first representation of the fingerprint appears within a first set of pixels of the captured first image, and the captured first image includes data representing a specular reflection from a first aspect of the fingerprint; receive second image information corresponding to a second image captured by the image capturing device, the second image information including pixel values for pixels of the captured second image, and wherein a second representation of the fingerprint appears within a second set of pixels of the captured second image, and the captured second image includes data representing a specular reflection from a second aspect of the fingerprint, the second aspect of the fingerprint being different than the first aspect of the fingerprint, and the second set of pixels of the captured second image occupying substantially a same region of the captured second image as the first set of pixels occupies in the captured first image; compare a first plurality of pixel values from the first set of pixels with a corresponding second plurality of pixel values from the second set of pixels; determine, for each compared pixel, whether a selected pixel from the first set of pixels or a corresponding pixel from the second set of pixels has a higher pixel value; and for each compared pixel, store in a pixel value set the pixel value of the selected pixel from the first set of pixels if the selected pixel has a higher pixel value than the corresponding pixel from the second set of pixels, and store in the pixel value set the pixel value of the corresponding pixel from the second set of pixels if the corresponding pixel has a higher pixel value than the selected pixel from the first set of pixels, wherein the pixel value set provides an integrated image of the fingerprint formed from detail obtained in the specular reflection from the first aspect of the fingerprint and the specular reflection from the second aspect of the fingerprint.",
+    "figure": "FIG. 1 is a diagrammatic illustration of an exemplary disclosed imaging system for capturing images of latent evidence; FIG.",
+    "related": "20150178545",
+    "cited": "5099131",
+    "owner": "SYNTRONICS, LLC",
+    "date": "Mar 22, 2016"
+  },
+  "11130329": {
+    "title": "U.S. Patent for Apparatus and method for peeling a liner away from a substrate",
+    "url": "https://patents.justia.com/patent/11130329",
+    "claim": "1. An apparatus for peeling a liner away from a substrate, the apparatus comprising: a first member rotatable about an axis; a second member disposed on the first member and for generating a suction force to be applied to the liner to peel a portion of the liner away from the substrate when the suction force of the second member is applied to the liner and the first member is rotating about its axis; and a third member synchronized to rotation of the first member about its axis such that the third member pivotably moves into engagement with and clamps the peeled portion of the liner against the first member while the second member is applying suction force to the liner and the first member is rotating about its axis.",
+    "figure": "FIG. 1 is a block diagram of an example system that includes an apparatus in accordance with the present disclosure.",
+    "related": "20210245491",
+    "cited": "4732642",
+    "owner": "The Boeing Company",
+    "date": "Sep 28, 2021"
+  },
+  "4721593": {
+    "title": "U.S. Patent for Process for molding and curing a composite skin-stiffeners assembly",
+    "url": "https://patents.justia.com/patent/4721593",
+    "claim": "1. A process for molding and curing a composite skin-stiffeners assembly of the single-skin type, comprising the steps of: (i) providing a stiffener mold part having a corrugated curing face formed with at least one stiffener-shaping ridge and valleys formed on the opposite sides of each ridge; (ii) laying a piece of stiffener forming composite material in stiffener shape of open cross-section over each ridge against the opposite sides thereof to form a stiffener upon each said ridge with interspacing gaps between the laid pieces of stiffener forming composite material; (iii) placing an expandable molding device in each valley formed by the corrugated curing face of the stiffener mold part and over the gaps between the laid pieces of stiffener forming material; (iv) laying a skin of composite material over a skin curing face of a skin mold part; (v) positioning the skin curing face of the skin mold part and the corrugated stiffener curing face of the stiffener mold part in face to face juxtaposition, with said valleys defining longitudinal mold enclosures along each side of each ridge, with at least a portion of the skin material on the skin mold part coming in molding contact with at least a portion of each piece of the stiffener forming composite material laid over each ridge; (vi) expanding said expandable molding devices to apply appropriate molding pressure against the skin material and the stiffener forming composite material extending into the mold enclosures to press the same in position against the corresponding curing face; and (vii) co-curing said skin and stiffener composite material under appropriate heat and pressure.",
+    "figure": "FIG. 1 is a cross-section view illustrating the construction of a mold for co-curing a composite skin-stiffeners assembly in accordance with the process of the present invention; FIG.",
+    "related": "",
+    "cited": "2451131",
+    "owner": "Canadair Inc.",
+    "date": "Jan 26, 1988"
+  },
+  "20180186475": {
+    "title": "U.S. Patent Application for SYSTEM AND METHOD FOR REFURBISHING AIRCRAFT STRUCTURES Patent",
+    "url": "https://patents.justia.com/patent/20180186475",
+    "claim": "1. A system for refurbishing an aerostructure, comprising: a structure assembly comprising a holding fixture and a structure supported by the fixture; an imaging device; and an image projection apparatus, wherein the imaging device and the image projection apparatus are electrically coupled to a central processing unit, wherein the imaging device may include one or more digital cameras positioned at various locations about the structure assembly to capture images of the structure along various lines of sight, and wherein the captured images are transmitted to the central processing unit where the images are stored as data and a three-dimensional surface model representing the external surfaces of the structure is generated by computer-aided design software executed by the central processing unit.",
+    "figure": "FIG. 1 is a schematic view of an exemplary system for refurbishing a structure, according to the teachings of the present disclosure.",
+    "related": "",
+    "cited": "",
+    "owner": "",
+    "date": "Jul 5, 2018"
+  },
+  "8760094": {
+    "title": "U.S. Patent for Power system protection",
+    "url": "https://patents.justia.com/patent/8760094",
+    "claim": "1. An apparatus comprising: a condition detector configured to identify a condition at an input to a power converter from an alternating current bus, wherein the alternating current bus receives alternating current power from a generator, the power converter converts the alternating current power on the alternating current bus to direct current power on a direct current bus, the direct current power on the direct current bus powers a load, and the condition is caused by at least one of the power converter, the direct current bus, or the load; and a breaker controller configured to disconnect the power converter from the alternating current bus in response to identifying the condition for at least a first time period, wherein the first time period is selected such that the breaker controller disconnects the power converter from the alternating current bus before the alternating current bus is disconnected from the generator due to the condition, determine whether the condition includes an unbalanced voltage condition on the alternating current bus, determine whether the unbalanced voltage condition is less than a threshold for more than a second time period, and reconnect the power converter to the alternating current bus in response to a determination that the unbalanced voltage condition is less than the threshold for more than the second time period.",
+    "figure": "FIG. 1 is an illustration of a block diagram of a power system in accordance with an illustrative embodiment; FIG.",
+    "related": "20130147412",
+    "cited": "4617501",
+    "owner": "The Boeing Company",
+    "date": "Jun 24, 2014"
+  },
+  "20160099587": {
+    "title": "U.S. Patent Application for METHOD FOR CELL BALANCING FOR A PLURALITY OF BATTERY CELLS, AND BATTERY SYSTEM FOR PERFORMING SUCH A METHOD Pate",
+    "url": "https://patents.justia.com/patent/20160099587",
+    "claim": "1. A method for cell balancing for a plurality of battery cells, having the method steps of: a) determining the state of charge of each battery cell in the plurality of battery cells at a time t1 on condition that predefined constraints for ascertaining the states of charge of the battery cells exist; b) determining the state of charge of each battery cell in the plurality of battery cells at a time t2, there being a selectable period between t1 and t2, on condition that predefined constraints for ascertaining the states of charge of the battery cells exist; c) determining a relative difference for the self-discharge rates of the plurality of battery cells on the basis of the states of charge ascertained under method steps a) and b); d) determining the state of charge of each battery cell in the plurality of battery cells at a time t3; and e) carrying out cell balancing for the plurality of battery cells, wherein e1) the cell balancing for the battery cells is effected on the basis of a need that is ascertained by directly taking account of the states of charge of the battery cells at the time t3 when the state of charge of the battery cells at a time t3 can be ascertained on condition that predefined constraints for ascertaining the states of charge of the battery cells exist; or wherein e2) the cell balancing for the battery cells is effected on the basis of a need that is ascertained by taking account of the relative difference in the self-discharge rates of the plurality of battery cells when the state of charge of the battery cells at a time t3 cannot be ascertained on condition that predefined constraints for ascertaining the states of charge of the battery cells exist.",
+    "figure": "FIG. 1 shows a schematic illustration of cell balancing for two battery cells having different capacities in five different states; FIG.",
+    "related": "",
+    "cited": "",
+    "owner": "",
+    "date": "Apr 7, 2016"
+  },
+  "12800422": {
+    "title": "Active leakage detection",
+    "url": "https://patents.justia.com/patent/12800422",
+    "claim": "1. A reaction transmitting device, comprising: an emission generating compound provided as an elongate transmitting structure that has a first end and a second end; wherein the emission generating compound is arranged reaching from the first end to the second end; wherein the emission generating compound is configured to be exposed to a local thermal energy release at a trigger location along the elongate transmitting structure, the trigger location being at the first end or between the first end and the second end, the local thermal energy release resulting from a substance leaked or leaking from an enclosure configured to encapsulate the substance from surroundings; wherein the emission generating compound is configured to provide an emission reaction upon being triggered by the local thermal energy release, the emission reaction comprising a chemical reaction of the emission generating compound; wherein the emission generating compound is configured to relay the emission reaction from the trigger location along the elongate transmitting structure to the second end by propagating the chemical reaction of the emission generating compound along the elongate transmitting structure; and wherein the second end is configured to be exposed to a sensor configured to detect a transmitted emission reaction as a signal indicative of the substance leaked or leaking from the enclosure.",
+    "figure": "FIG. 1 schematically shows an example of a reaction transmitting device and its application.",
+    "related": "20240418594",
+    "cited": "3472629",
+    "owner": "Airbus Operations GmbH",
+    "date": "Nov 17, 2026"
+  },
+  "12836241": {
+    "title": "Method and tool system for manufacturing a component from a fiber-reinforced plastic",
+    "url": "https://patents.justia.com/patent/12836241",
+    "claim": "1. A tool system for producing a component from a fiber-reinforced plastic, comprising: a molding tool with a tool surface having a peripheral edge; a compensating body having a coefficient of thermal expansion which is greater than a coefficient of thermal expansion of the molding tool; a closure device shaped to correspond to the molding tool; and a heating device for heating the molding tool as required; wherein the tool surface is configured to receive, at a first temperature, at least one ply of a semifinished fiber product having a peripheral contour which lies within the peripheral edge, and of the compensating body, along the peripheral edge, such that the compensating body extends from the peripheral edge in a direction of the peripheral contour; wherein the compensating body is narrower at longitudinal edges than at transverse edges of the molding tool before being arranged on the molding tool; wherein the closure device is configured to close the molding tool to form a closed mold and, at a same time, to enclose the at least one ply of the semifinished fiber product and the compensating body; and wherein the closed mold comprises at least one resin conduit for receiving resin.",
+    "figure": "FIG. 1 shows a schematic block-based illustration of a method.",
+    "related": "20250033300",
+    "cited": "5204042",
+    "owner": "Airbus Operations GmbH",
+    "date": "Dec 22, 2026"
+  },
+  "20260225055": {
+    "title": "FLOW RESTRICTORS FOR INTRODUCING ACCELERATORS INTO SEALANT MIXING CARTRIDGES",
+    "url": "https://patents.justia.com/patent/20260225055",
+    "claim": "1. A sealant cartridge mixing assembly comprising: a sealant cartridge structured and arranged to contain a sealant formulation; a hollow dasher rod structured and arranged to receive a liquid accelerator therein, and to engage a sealant mixing impeller located inside the sealant cartridge; and a flow restrictor located at an accelerator dispensing end of the dasher rod, the flow restrictor comprising: an outer wall; a top surface; and a central delivery tube extending in an axial direction of the flow restrictor comprising a delivery tube outlet opening in the top surface, wherein the central delivery tube provides fluid flow communication between the hollow dasher rod and an interior of the sealant cartridge.",
+    "figure": "FIGS. 1 - 3 are side sectional views of a sealant cartridge mixing assembly with a dasher rod and impeller positioned at varying stroke positions within a sealant cartridge.",
+    "related": "",
+    "cited": "",
+    "owner": "PRC-Desoto International, Inc.",
+    "date": "Aug 6, 2026"
+  },
+  "12695991": {
+    "title": "Automated foreign object debris detection system using generative AI",
+    "url": "https://patents.justia.com/patent/12695991",
+    "claim": "1. A computer-implemented method for detecting foreign object debris (FOD), the method comprising: using a number of processors to perform: receiving images captured by a number of imaging devices in a defined inspection area; generating, by a pre-trained generative artificial intelligence (AI) model, a natural language text caption in complete sentences describing the images to enable easier interpretation of objects in the images, wherein the caption is newly generated and includes a position and condition of the objects in relation to their immediate surroundings in the images; classifying, by a text classifier AI model, FOD in the images based on the natural language text caption, and a confidence determination of whether FOD is present in the natural language text caption; identifying, by an explainable AI model, words and phrases within the natural language text caption according to which the text classifier AI model made the classification and the confidence determination of whether FOD is present in the natural language text caption; and displaying, in a user interface, a report including, for each identified FOD, a location where the FOD was identified in the inspection area, the captured image with the natural language text caption, and color coded highlighting of the key words and phrases identified by the explainable AI model to determine whether FOD is present in the natural language text caption.",
+    "figure": "FIG. 1 depicts a block diagram of an FOD detection system in accordance with an illustrative embodiment; FIG.",
+    "related": "20250391184",
+    "cited": "10606904",
+    "owner": "The Boeing Company",
+    "date": "Jul 28, 2026"
+  },
+  "12638405": {
+    "title": "X-ray line scan for foreign object debris detection",
+    "url": "https://patents.justia.com/patent/12638405",
+    "claim": "1. A system for radiographic inspection of a structure to detect foreign object debris comprising: a first movable platform; a line source coupled to the first movable platform, wherein the line source comprises an x-ray tube with a voltage ranging from 30 kV to 450 kV, and wherein the line source emits a fan shaped beam of x-rays; a second movable platform; a linear x-ray detector coupled to the second movable platform, wherein the linear x-ray detector is positioned to detect the fan shaped beam of x-rays and is configured to discriminate between atomic numbers of materials to detect the foreign object debris, wherein the linear x-ray detector is a multi-energy linear x-ray detector comprising a plurality of linear x-ray detectors stacked on top of each other and separated by one or more filters; a position sensor and an encoder to synchronize movement of the first movable platform and second movable platform, and a display configured to show an image of the structure being inspected, wherein the image is based on detection, by the linear x-ray detector, of x-rays transmitted through the structure being inspected, and wherein the image shows whether a structural defect, damage, or debris is present in the structure being inspected.",
+    "figure": "FIG. 1 schematically illustrates a system for radiographic inspection of a structure, according to an implementation.",
+    "related": "20240310306",
+    "cited": "5033073",
+    "owner": "THE BOEING COMPANY",
+    "date": "May 26, 2026"
+  },
+  "11828730": {
+    "title": "Vacuum bag having integral ultrasonic transducers",
+    "url": "https://patents.justia.com/patent/11828730",
+    "claim": "1. A method comprising: placing a laminate comprising uncured fiber reinforced polymer onto a mandrel; laying up a vacuum bag, which includes integral ultrasonic transducers encapsulated within, integral with, and directly in contact with a vacuum bagging material of a gas-impermeable layer, atop the laminate; sealing the vacuum bag to the mandrel; drawing a vacuum on the laminate via the vacuum bag, removing gas between the integral ultrasonic transducers and the laminate; and interrogating the laminate with the integral ultrasonic transducers, wherein the integral ultrasonic transducers comprise Micro-Electro-Mechanical Systems (MEMS) transducers that are mechanically coupled to the gas-impermeable layer via carbon nanotubes that are grown onto the MEMS transducers.",
+    "figure": "FIG. 1 is a perspective view of a vacuum bag that includes integral ultrasonic transducers in an illustrative embodiment.",
+    "related": "20190257797",
+    "cited": "5844349",
+    "owner": "The Boeing Company",
+    "date": "Nov 28, 2023"
+  },
+  "10775162": {
+    "title": "Pneumatic plug gauge and measuring system",
+    "url": "https://patents.justia.com/patent/10775162",
+    "claim": "1. A pneumatic plug gauge (M), comprising: a first measurement channel (1) that is configured to be connected to a pressure medium source (7a, 7b) and that opens into a first outlet (1a) for the pressure medium that can be directed at a surface of a workpiece to be checked (3), wherein the plug gauge (M) is configured for determining the angle of inclination (\u03b1-\u03b2) between a path (A) on a surface of the plug gauge (M) and a region (1b, 2b, B) on the surface of the workpiece (3) opposite said path (A) by the first outlet (1a) being disposed at one end of the path (A) and by the first outlet (1a) being movable to the other end of the path (A) or at least one second outlet (2a) being provided that is disposed at the other end the path (A), characterized in that the plug gauge is of a rotation symmetrical form about an axis of rotation, and wherein the plug gauge has a circular cross-section perpendicular to the axis of rotation, and wherein the plug gauge is of a conical form, at least in a region in which the path (A) runs between the first outlet (1a) and the at least one second outlet (2a).",
+    "figure": "FIG. 1 : shows an exemplary embodiment of the measurement system according to the invention.",
+    "related": "20170328707",
+    "cited": "3046778",
+    "owner": "Robert Bosch GmbH",
+    "date": "Sep 15, 2020"
+  },
+  "20110157576": {
+    "title": "FLUID GAUGE WITH MULTIPLE REFERENCE GAPS",
+    "url": "https://patents.justia.com/patent/20110157576",
+    "claim": "1. A fluid gauge for measuring the position of a work piece along an axis, the fluid gauge comprising: a gauge body that includes a measurement conduit, a first reference conduit, and a second reference conduit, the gauge body is adapted to be positioned so that an outlet of the measurement conduit is positioned adjacent to and spaced apart from the work piece; a fluid source assembly that directs a fluid into the measurement conduit, the first reference conduit and the second reference conduit; and a gauge control system that determines the position of the work piece along the axis based on information about the fluid in the conduits.",
+    "figure": "FIG. 1 is a schematic illustration of an exposure apparatus having features of the present invention; FIG.",
+    "related": "",
+    "cited": "",
+    "owner": "",
+    "date": "Jun 30, 2011"
+  },
+  "11241730": {
+    "title": "Portable test instrument for rivet nut setting tool",
+    "url": "https://patents.justia.com/patent/11241730",
+    "claim": "1. A portable test instrument for a rivet nut setting tool, comprising: a shell body; a circuit module disposed inside the shell body; a strain gauge having a part located inside the shell body and electrically connected to the circuit module, wherein an end of the strain gauge is exposed to the shell body and configured to mount with the rivet nut setting tool, and the strain gauge changes a value of a signal transmitted to the circuit module when being forced to deform, the strain gauge comprising a support assembly, a strain measuring unit, a support member and a pull pin, the support assembly comprising a head support, a plurality of lateral rods, and a tail support, two ends of the plurality of lateral rods respectively connected to the head support and the tail support, and around to form an accommodation area, two ends of the strain measuring unit serving as a fastening end and a force receiving end, respectively, and the strain measuring unit disposed in the accommodation area and the fastening end being fastened with the tail support, and a gap formed between the force receiving end and the head support, the head support comprising an inner side and a support side, the inner side facing toward the strain measuring unit, the head support having a fastening hole in communication with the inner side and the support side, the support member comprising a support part and a connection part connected to each other, the connection part connected to the fastening hole, the support part disposed on the support side, and the support member having a through hole in communication with the inner side and the connection part, the pull pin comprising a pin part and a pin connection part connected to each other, the pin connection part connected to the force receiving end, the pin part movably inserted into the through hole, the pin part having a connection hole in communication with the pin connection part and configured to mount with the rivet nut setting tool, wherein when being forced, the pull pin pulls the strain measuring unit to move and deform toward the head support, so as to reduce the gap between the force receiving end and the head support, and the pin part is moved in the through hole; and at least one display device disposed inside the shell body and electrically connected to the circuit module, and configured to display data measured by the strain gauge.",
+    "figure": "FIG. 1 is a perspective view of a portable test instrument for a rivet nut setting tool, according to the present invention.",
+    "related": "20210291257",
+    "cited": "3008598",
+    "owner": "SOL AL TECHNOLOGY CO., LTD.",
+    "date": "Feb 8, 2022"
+  },
+  "8650731": {
+    "title": "Rivet tool capable of measuring size of blind rivet",
+    "url": "https://patents.justia.com/patent/8650731",
+    "claim": "1. A rivet tool capable of measuring size of blind rivet, comprising: a body having: multiple rivet body measuring holes formed therein, each rivet body measuring hole having a diameter being different from those of other rivet body measuring holes and adapted to match a rivet body of a corresponding blind rivet by inserting the rivet body of the blind rivet into the rivet body measuring holes to match a corresponding rivet body measuring hole; a text associated with a diameter of the rivet body of a matching blind rivet marked beside each rivet body measuring hole; and a drawing of rivet body of blind rivet with a diameter symbol marked beside the rivet body measuring holes for indicating that the rivet body measuring holes are adapted to measure and match the rivet bodies of the corresponding blind rivets; and multiple nosepieces interchangeably mounted on the body, each nosepiece having an insertion hole being different from those of other nosepieces in diameter and adapted to receive a rivet mandrel of a corresponding blind rivet with the rivet body matching a corresponding rivet body measuring hole.",
+    "figure": "FIG. 1 is a perspective view of a first embodiment of a rivet tool capable of measuring size of blind rivet in accordance with the present invention; FIG.",
+    "related": "20110209341",
+    "cited": "3328985",
+    "owner": "Karat Industrial Corporation",
+    "date": "Feb 18, 2014"
+  },
+  "10080475": {
+    "title": "Indicators of cleaning effectiveness of vacuum cleaners and systems to facilitate comparisons of cleaning effectiveness of vacuum cleaners",
+    "url": "https://patents.justia.com/patent/10080475",
+    "claim": "1. An indicator of cleaning effectiveness for deployment in an environment where samples of different vacuum cleaners are displayed for consideration by potential purchasers or renters of such vacuum cleaners, to facilitate comparisons of cleaning effectiveness between or among the different vacuum cleaners, comprising: a vacuum response unit comprising a vertically extending elongate tube containing a plurality of items; and an air conduit comprising a first end that is selectively connectable to an input port of any one of at least two of the different vacuum cleaners, and a second end that is connected to the vacuum response unit, wherein the plurality of items are adapted to rise in the tube when sufficient suction power is provided by the any one of at least two of the different vacuum cleaners after being connected to the air conduit.",
+    "figure": "FIG. 1 illustrates a system to facilitate comparisons of cleaning effectiveness between or among different vacuum cleaners by potential purchasers or renters of such vacuum cleaners according to one embodiment of the present invention.",
+    "related": "20160166125",
+    "cited": "1227842",
+    "owner": "LOWE'S COMPANIES, INC.",
+    "date": "Sep 25, 2018"
+  },
+  "10314988": {
+    "title": "Gas flow indicator",
+    "url": "https://patents.justia.com/patent/10314988",
+    "claim": "1. A gas flow indicator apparatus comprising: a housing having first and second adjacent portions that together define a gas flow chamber extending between first and second opposite ends of the housing; an inlet port at the first of the opposite ends and an outlet port at the second of the opposite ends; the first portion of the housing is nearer to the inlet port and (i) is an opaque portion or (ii) contains a concealment member, and the second portion is nearer to the outlet port and is transparent; and a gas flow signal device comprising a bellows device that is disposed within the gas flow chamber and is movable in response to gas flow through the gas flow chamber away from the inlet port towards the outlet port; wherein: the gas flow signal device is located within the first portion or within the concealment member whereby the bellows device is concealed by the opaque portion or by the concealment member with: no gas flow through the gas flow chamber, or gas flow through the gas flow chamber at less than a predetermined gas flow rate; and the bellows device is movable by being extended, in response to gas flow through the bellows device that comprises: a gas flow achieving, and/or a gas flow maintaining, the predetermined gas flow rate whereby part of the bellows device is disposed within and visible through the transparent second portion to make the predetermined flow rate of gas visually apparent.",
+    "figure": "FIG. 1 , or for permanent attachment thereto during production; FIG.",
+    "related": "20150196723",
+    "cited": "828108",
+    "owner": "VPAS Group Pty Ltd",
+    "date": "Jun 11, 2019"
+  },
+  "12631403": {
+    "title": "Method of making and a method of using a thermal transfer blanket system",
+    "url": "https://patents.justia.com/patent/12631403",
+    "claim": "1. A method of making a non-powered thermal transfer blanket, the method comprising: inserting a thermal energy storage media into a flexible container, the flexible container comprising a thermally insulating material and a thermally transparent layer; and optionally attaching a thermocouple to the thermal energy storage media so as to be in thermal communication with the thermal energy storage media, wherein the thermal energy storage media comprises a heat sink material for storing and releasing thermal energy with no electrical power and is configured to be charged with thermal energy from a high temperature heat source from 120\u00b0 F. to 1700\u00b0 F., wherein the thermal energy storage media comprises at least one of AlN, BeO, BN, and Al2O3, wherein the thermally transparent layer is in direct thermal communication with the thermal energy storage media to allow thermal energy stored in the thermal energy storage media to be released through the thermally transparent layer, and wherein the thermally insulating material maintains thermal energy within the thermal energy storage media to reduce heat loss and can withstand temperatures of about 300\u00b0 F. or more.",
+    "figure": "FIG. 1 illustrates a block diagram of a thermal transfer blanket, according to an example of the present disclosure.",
+    "related": "20220120513",
+    "cited": "5451743",
+    "owner": "THE BOEING COMPANY",
+    "date": "May 19, 2026"
+  },
+  "12623449": {
+    "title": "Composite backing layer peel starter",
+    "url": "https://patents.justia.com/patent/12623449",
+    "claim": "1. A method of beginning removal of a backing layer from a composite material, the method comprising: separating a corner of the backing layer away from the composite material by impacting, cyclically along a rotational axis of a first cylindrical rod, a polymeric material forming a contact surface of a striker connected to an end of the first cylindrical rod into the backing layer at a frequency breaking an adhesion between the backing layer and the composite material, wherein the first cylindrical rod is: rigid and applies a force along the rotational axis at a frequency breaking an adhesion between a backing layer and a composite material; and is connected to a second cylindrical rod that is rigid and comprises a diameter, greater than a diameter of the first cylindrical rod, that tapers to connect with the first cylindrical rod, wherein the second cylindrical rod comprises a contact surface, on an end of the second cylindrical rod opposite a tapered end connected to the first cylindrical rod, that comprises a polymeric material that comprises a flexibility and an adhesive property; and applying, from the second cylindrical rod, a lifting force pulling the backing layer away from the composite material.",
+    "figure": "FIG. 1 is an illustration of an aircraft in accordance with an illustrative embodiment; FIG.",
+    "related": "20250128509",
+    "cited": "20120330453",
+    "owner": "The Boeing Company",
+    "date": "May 12, 2026"
+  },
+  "10662584": {
+    "title": "Method, system and a computer program product for condition monitoring of a continuous element moving in a fiber web or paper finishing machine",
+    "url": "https://patents.justia.com/patent/10662584",
+    "claim": "1. A method for monitoring the condition of a continuous loop of fabric moving in a fiber web machine or paper finishing machine, comprising the steps of: installing a continuous loop of fabric, in a fabric run, to travel via a rotating machine element which is equipped with a sensor assembly measuring force or pressure and against which the continuous fabric moves; after installing the continuous loop of fabric in the fabric run, rotating the machine element against the continuous loop of fabric such that the sensor assembly produces a measurement signal measuring force or pressure; forming a reference cross-directional profile of force or pressure after installing the continuous loop of fabric in the fabric run with the sensor assembly; storing the reference cross-directional profile; during operation of the continuous loop of fabric in the fabric run, after the reference cross-directional profile is formed and stored, comparing the reference profile with another cross-directional profile formed from the measurement signal and representing force or pressure generated between the machine element and the continuous loop of fabric, to form a comparison; and monitoring the condition of the continuous loop of fabric with the comparison.",
+    "figure": "FIG. 1 shows a rough diagrammatic view of one example of a fiber web machine and a reel, FIG.",
+    "related": "20190048526",
+    "cited": "7444862",
+    "owner": "Valmet Technologies Oy",
+    "date": "May 26, 2020"
+  },
+  "11264651": {
+    "title": "Method to detect current leakage from a vehicle battery",
+    "url": "https://patents.justia.com/patent/11264651",
+    "claim": "1. An apparatus configured to determine the leakage resistance in respect of a positive terminal and/or a negative terminal of a vehicle battery or battery pack; said apparatus comprising circuitry comprising: a first switch M1 and a first pair of serially arranged resistors connected between said terminals with the first switch connected between said first pair of serially arranged resistors, the first pair comprising a first resistor and a second resistor, the first resistor having one terminal thereof electrically connected to said positive terminal or said negative terminal, and the other terminal thereof connected to one terminal of said first switch, and where said second resistor has one terminal connected to the other terminal of said first switch, wherein the other terminal of the second resistor is connected to said negative terminal when said one terminal of said first resistor is electrically connected to said positive terminal or is connected to said positive terminal when said one terminal of said first resistor is electrically connected to said negative terminal, and wherein a voltage Vy is at a point between said first and second resistors; a second switch M2 and a second pair of serially arranged resistors connected between a chassis of the vehicle/nominal ground and said negative terminal or said positive terminal, with the second switch connected between said second pair of serially arranged resistors, the second pair comprising a third resistor having one terminal electrically connected to said vehicle chassis/nominal ground, and the other terminal connected to one terminal of said second switch, and a fourth resistor having one terminal connected to the other terminal of said second switch, wherein the other terminal of the fourth resistor is connected to said negative terminal when said one terminal of said first resistor is electrically connected to said positive terminal or is connected to said positive terminal when said one terminal of said first resistor is electrically connected to said negative terminal; and wherein a voltage Vx is at a point between said third and fourth resistors; a third switch M3, and a further fifth resistor connected, via the third switch, between said vehicle chassis/nominal ground and said negative terminal when said one terminal of said first resistor is electrically connected to said positive terminal or is connected to said positive terminal when said one terminal of said first resistor is electrically connected to said negative terminal; and a control block configured to selectively control said switches; and configured to process the values of Vy and Vx to determine the said values of leakage resistance(s).",
+    "figure": "FIG. 1 shows a schematic figure of a prior art arrangement for leak resistance determination; FIG.",
+    "related": "20210273269",
+    "cited": "5382946",
+    "owner": "DELPHI TECHNOLOGIES IP LIMITED",
+    "date": "Mar 1, 2022"
   }
 }
