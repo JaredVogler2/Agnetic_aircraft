@@ -42,5 +42,9 @@ with sync_playwright() as p:
         assert '-10,000' in page.locator('#f0 output').inner_text()
         assert not errors,errors
         print(width,'passed')
+        page.goto(url+'Airframe.html#INV-0021')
+        page.locator('#trim').wait_for()
+        assert page.evaluate('Object.keys(db).length')>=479
+        assert not errors,errors
         page.close()
     b.close()

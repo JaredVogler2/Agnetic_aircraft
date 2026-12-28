@@ -14,6 +14,16 @@ PAT-US10843180 · claim 1 • Polyurea encapsulated amine core delays cure chemi
 
 PAT-US12631403 · claim 1 • Heat storage blanket with optional thermocouple supplies thermal analogy, no paired dose gate
 
+A • A thermocouple in storage medium is already contemplated by US12631403. Two different backing masses must do more than duplicate that sensor.
+
+B • Separate thermal cutouts and timer controls could implement the proposed logic with standard parts.
+
+C • Same-batch splitting controls formulation variance but cannot represent interfacial contamination.
+
+Adverse case • US12559593 identifies parent 16/620,759, confirmed as US11655340, via PCT/US2018/036746 and provisional 62/517,648. Count once. Parent claim 1 specifies a structural moiety, child claim 1 a vinyl ether combination and concentration windows. Neither gives permission to use a formulation.
+
+Search next • hot bonder witness transfer and thermal impedance matching.
+
 Combination challenge • Combining conventional cure witnesses with high/low controls seems predictable. Require evidence that paired limits catch inversions missed by direct thermocouples. Chemical acceleration already crowded
 
 Working claim 1. A test apparatus comprising two matched bead wells on unequal thermal masses, coupled to a slow-dose permissive in series with a fast-temperature veto.
@@ -37,6 +47,16 @@ PAT-US12770241 · claim 1 • Camera at observation face estimates depth, differ
 PAT-US12711591 · claim 1 • Housing template recognition from imagery can identify a cavity but supplies no recoil test
 
 PAT-US10288410 · claim 1 • Image based contact hole identification addresses location rather than time response
+
+A • The retainer in US12770241 already fixes a shell datum. Mechanical rear access is the meaningful distinction.
+
+B • US12711591 already compares pre and post insertion. Sample timing must resolve a physically distinct recoil phase rather than merely repeat images.
+
+C • An optical fiducial risks recreating much of the camera approach.
+
+Adverse case • Both Boeing grants cite US10288410. Shared citations alone do not establish common priority. Test an aged seal at two temperatures. If three time constants fit as well as latch slip, reject the estimator.
+
+Search next • connector proof pull displacement and seal relaxation.
 
 Combination challenge • A standard retention pull plus displacement logging may be enough. Require held-out separation across seal ages before treating two windows as useful
 
@@ -62,6 +82,16 @@ PAT-US11828730 · claim 1 • Embedded ultrasonic transducers interrogate lamina
 
 PAT-US9833981 · claim 1 • Earlier composite sealing sheet supplies reusable boundary, no sequential reference logic identified
 
+A • US12679050 and its citation US9833981 put perimeter sealing into the baseline. Chambers must remain mutually isolated under actual curvature.
+
+B • US11828730 interrogates a laminate with integrated ultrasonics. The 2022 electrical analogy paper raises separate localization risk.
+
+C • Simple reversal of scan order may only expose pump drift. Cross-leak identification needs known stimulus and neighbor response.
+
+Adverse case • US12679050 references EP application 24174833.4 in its listed search report. Verify priority at EPO. Compare a single traveling reference cup at identical observation time.
+
+Search next • tracer gas guard volume interspace isolation.
+
 Combination challenge • Leak localization itself is old. Combining sectional isolation and differential decay is plausible. Only reciprocal coupling diagnosis merits further search against pipeline testing
 
 Working claim 1. A test apparatus comprising isolated equal volume perimeter chambers outside the process seal, coupled to sequential pressure decay comparison to a sealed blind cell.
@@ -85,6 +115,16 @@ PAT-US12703028 · claim 1 • Vacuum jig with insert and discrete clamp supplies
 PAT-US10314988 · claim 1 • Flow driven bellows moves from concealed region into view. Strong overlap on indication, no two paths or reset challenge
 
 PAT-US10080475 · claim 1 • Consumer vacuum effectiveness display makes a general visual cleaning indicator weak
+
+A • US12703028 already provides an aperture and vacuum jig with an insert. A sole orifice would add little.
+
+B • US10314988 uses a concealed bellows exposed by flow. US10080475 lifts objects in a tube. Both supply visible flow analogies.
+
+C • A spring return alone is routine. Independence of the reset path must be demonstrated.
+
+Adverse case • US12605759 adds autoloading rivet tooling. Test a tight upstream obstruction with downstream bypass air, which can keep an indicator healthy while chips remain behind.
+
+Search next • industrial dust extractor flow alarms and blocked port diagnostics.
 
 Combination challenge • Add a flow indicator to a jig and much of the value survives. Drop broad flag claim. Challenge whether paired paths detect clogged taps better than one flow switch
 
@@ -110,6 +150,16 @@ PAT-US20260338631 · claim 1 • Uninterrupted flow timing and shutoff valves us
 
 PAT-US12800422 · claim 1 • Airbus elongate chemical emission relay propagates a leak event, unlike two isolated capillaries
 
+A • US12723381 senses conduit flow or pressure, so a local passive detector would remove the need for an instrumented supply.
+
+B • Airbus US12800422 transmits a chemical event along an elongated path. Two capillary paths serve an analogous remote readout function.
+
+C • An inconclusive legend is informational and unlikely to protect hardware. Evaluate physical isolation against single-strip condensation artifacts.
+
+Adverse case • US20260338631 claim 1 couples uninterrupted flow thresholds to shutoff. Claim 3 introduces door state. External strips cannot supply comparable automatic mitigation. Earlier US5971011 already couples leak detection and a valve.
+
+Search next • condensation compensated leak sensing and liquid exposure labels.
+
 Combination challenge • Comparison blanks are ordinary diagnostic practice. Reject single strip and assume paired version obvious unless shielding changes measured specificity materially
 
 Working claim 1. A test apparatus comprising a joint contact wick and sheltered ambient wick on one removable saddle, coupled to isolated paths to an adjacent comparison window.
@@ -133,6 +183,16 @@ PAT-US12775264 · claim 1 • Aligned surface model split at a virtual plane mak
 PAT-US6618505 · claim 1 • Shape determination from measured surface points already links metrology to shimming, no matched ramp veto identified
 
 PAT-US12754006 · claim 1 • Flange and displacement indicator establish datum measurement for support indexes, no load history
+
+A • US12754006 uses a flange datum and indicator. Boeing US12693110 supplies an alternative noncontact hole profile at clamp-up.
+
+B • US12775264 already takes aligned geometry into fabrication. The proposed screen must test a load state missing from the model.
+
+C • Subtracting reference drift is routine measurement practice. Include an independent step, since force reversal hides rigid offsets.
+
+Adverse case • US6618505 addresses surface points and shim shape. Combine that baseline with GM flexible clamping and a conventional bend fixture. Prefer the redistribution experiment in ASM-0003 to further optical refinements.
+
+Search next • self-equilibrated loading and structural compliance identification.
 
 Combination challenge • GM clamp optimization plus ordinary mechanical hysteresis testing threatens combination. Reject a single loop as sufficient, compare slope and reference drift against a simple loaded scan
 
@@ -158,6 +218,16 @@ PAT-US20110157576 · claim 1 • Multiple reference conduits provide gap referen
 
 PAT-US12670580 · claim 1 • Inserted optical scanner corrects reflections in images rather than reversing pressure paths
 
+A • US10775162 claim 1 already measures inclination with outlet separation on a conical plug. Claim 2 adds a channel.
+
+B • US20110157576 claim 3 compares reference pressure differences. Numerical subtraction alone offers little.
+
+C • Rotation appears in US10775162 claim 4. Check whether an external master reduces path-specific drift during switching.
+
+Adverse case • Exchange removes fixed additive offsets but unequal channel gain survives. Challenge the valve with known asymmetric restrictions and compare against one traversing jet. US12670580 is an optical substitute.
+
+Search next • air micrometer commutation and reversal error separation.
+
 Combination challenge • Standard reversal metrology applied to a plug is a strong obviousness attack. Valve settling may outweigh cancellation. Reject broad taper claim
 
 Working claim 1. A test apparatus comprising two axial outlet groups on a bore plug with switchable feeds, coupled to antisymmetric extraction after exchanging restrictions.
@@ -181,6 +251,16 @@ PAT-US12762300 · claim 1 • Prior compaction history adapts roller path files,
 PAT-US10662584 · claim 1 • Web roller cross-direction force profiles compare with baseline, similar differential monitoring but no yaw subtraction
 
 PAT-US12611823 · claim 1 • Angled tool insert compacts a feature, no moving measurement pair
+
+A • US12762300 uses a roller and adaptive path files. US10662584 collects a cross-directional web profile. Local sensing is already motivated.
+
+B • Relative wheel travel on a bend follows directly from differential odometry. A nominal cam risks merely encoding the known path.
+
+C • Separate bearings can leave an imprint. A contact-free encoder could avoid the cam entirely.
+
+Adverse case • US12611823 instead uses tooling inserts. Compare a passive conforming roller first. Require incremental detection at matched pressure and no tow damage before advancing the instrumented design.
+
+Search next • split roller web tension and curvature compensation.
 
 Combination challenge • Wheel odometry plus web monitoring suggests correction. Ring imprint risk may dominate. Require superiority to optical tracking on tight radii
 
@@ -206,6 +286,16 @@ PAT-US20260411428 · claim 1 • Overlay inspection of backside bulb through acc
 
 PAT-US11241730 · claim 1 • Strain gauge and display already measure setting tool force, partially overlaps sensing, no normalized return integral
 
+A • US11241730 already places a strain gauge in a setting-tool instrument. A separate skin datum must reject tool compliance demonstrably.
+
+B • US12687505 reads completed geometry radiographically. Energy ratio cannot resolve all internal defects. Restrict to process alerts.
+
+C • Masking a break transient is conventional filtering. A competing peak-force monitor might suffice.
+
+Adverse case • US20260411428 uses neighboring access for a bulb check. Compare with destructive measurements at each grip. A ratio can be identical for a good and a bad joint if both energies scale together.
+
+Search next • blind rivet setting force stroke energy acceptance.
+
 Combination challenge • Force-displacement monitoring is mature. Incremental integration likely routine and no proof of equivalent defect coverage. Limit to process alert
 
 Working claim 1. A test apparatus comprising a floating skin reference and synchronized nose force and travel capture, coupled to a grip conditioned ratio of returned to late input work.
@@ -229,6 +319,16 @@ PAT-US12759101 · claim 1 • Deflectable unequal fingers frictionally engage a 
 PAT-US12623449 · claim 1 • Cyclic impact starts a backing corner. A starter alone has little value, no seal guard or winding control
 
 PAT-US12752407 · claim 1 • Pivot levers and jaws engage fastener, no collection path or tension-limited winding
+
+A • US12759101 rotates friction fingers. A rotary tool alone has no credible distinction. Require a physical shield and enclosed path.
+
+B • US12623449 uses cyclic impact and lifting to start peeling. A lift stage can bypass much of the proposed mechanism.
+
+C • Changing winding radius changes tension at fixed torque. A slip clutch alone cannot bound coating energy without a radius range.
+
+Adverse case • US12752407 gives a lever and jaw route in a different removal context. Compare a manual guarded scraper against the enclosed reel under brittle fracture. Stop if added access space dominates.
+
+Search next • torque compensated take-up reel and guarded adhesive stripping.
 
 Combination challenge • Guarded scrapers and label rewinders combine predictably. Drop generic guard and demonstrate radius compensation before extending to brittle material
 

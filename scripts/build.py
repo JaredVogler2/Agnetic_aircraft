@@ -78,6 +78,9 @@ for j,(p,e,score) in enumerate(zip(port,eng,scores),1):
         patents_here=['PAT-US'+v for v in nos.split()]
         search='Justia title and claim screen • '+terms+' (term cluster). See collection log for limits.'
         chart='\n\n'.join(f'{x} · claim 1 • {t}' for x,t in zip(patents_here,[r1,r2,r3]))
+        if j<=10:
+            ca,cb,cc,attack,next_terms=rows('challenges')[j-1]
+            chart+=f'\n\nA • {ca}.\n\nB • {cb}.\n\nC • {cc}.\n\nAdverse case • {attack}.\n\nSearch next • {next_terms}.'
         draft=f'Working claim 1. A test apparatus comprising {a}, coupled to {b}.\n\nClaim 2. The apparatus of claim 1 wherein {c}.'
         add(ident('CMP',j),concepts[0].split(':')[0]+' • feature comparison',f'A • {a}\nB • {b}\nC • {c}\n\n{chart}\n\nCombination challenge • {assessment}\n\n{draft}\n\nOther linked documents are context or citation leads. No finding of novelty.',[lead,rt,*patents_here],'Awaiting Evidence')
     evidence=sources[j]+patents_here
@@ -200,3 +203,8 @@ for j,labels in enumerate(rows('drawings'),1):
         svg+=f'<rect x="{x}" y="{y}" width="150" height="60" rx="12" fill="#153b59"/><text fill="white" font-size="15" font-family="sans-serif" text-anchor="middle" x="{x+75}" y="{y+35}">{escape(label)}</text>'
     write(folder(8)+'/'+ident('FIG',j)+'.svg',svg+'</svg>')
 doc(8,'# Functional drawings · conceptual only\n\nRead left to right. Branches show coupled observations or controls, never approved process sequences.\n\n'+'\n\n'.join(f"## {link(ident('INV',4*j-3))} · {port[j-1][4].split(':')[0]}\n\n![{ident('FIG',j)}]({ident('FIG',j)}.svg)" for j in range(1,11)))
+html=(ROOT/'dashboard/index.html').read_text()
+for asset in ('data.js','app.js'):
+    js=(ROOT/'dashboard'/asset).read_text().replace('</script','<\\/script')
+    html=html.replace(f'<script src="{asset}"></script>',f'<script>{js}</script>')
+write('dashboard/Airframe.html',html)
