@@ -1,0 +1,1380 @@
+320/136 1 12627160 Lithium ion battery cell balancing system and method, and a battery charging device with lithium ion battery cell balancing
+320/136 1 12627163 Apparatus and method for protecting battery pack
+320/136 1 12627164 Portable power case with heat-resistant material
+320/136 1 12629789 Power tool dust collector
+320/136 1 12632024 Systems and methods for managing capacity of an energy storage system
+320/136 1 12640415 Fluid-cooled battery system
+320/136 1 12646762 Battery module, battery pack, and electric vehicle
+320/136 1 12668151 Power storage system
+320/136 1 12671257 Hybrid electrical power generator and battery charging system
+320/136 1 12673575 Battery abnormality prediction notification system, battery abnormality prediction system, battery abnormality prediction method, and non-transitory recording medium storing battery abnormality prediction program
+320/136 1 12673581 Vehicle battery cell balancing
+320/136 1 12681052 Systems and methods for overcurrent detection of charge pumps
+320/136 1 12681105 Monitoring self-discharge in operating battery cells
+320/136 1 12683378 Switch device, electronic device and vehicle
+320/136 1 12683399 System and methods for managing the load profile of a low to medium voltage electric network including an energy storage system
+320/136 1 12704539 Battery apparatus and battery management system for measuring insulation resistance
+320/136 1 12716956 Method and apparatus for estimating aging of satellite battery
+320/136 1 12719295 Power supply circuit for independent control and monitoring of multi-battery charging
+320/136 1 12724081 Diagnosis method and diagnosis apparatus of power storage system, power storage system, and non-transitory storage medium
+320/136 1 12725782 Method of manufacturing negative electrode
+320/136 1 12725850 Battery system coolant inflow management device and method using the same
+320/136 1 12732004 Battery circuit, cell balance control system, and state estimation apparatus
+320/136 1 12734933 Battery control apparatus for electric vehicle
+320/136 1 12748477 Multi-battery electronic device and protection method thereof
+320/136 1 12749722 Battery protection methods and systems
+320/136 1 12752139 Systems and methods for battery thermal management on a vehicle
+320/136 1 12754242 Power bank having function for providing rechargeable range of battery pack, battery pack charging system comprising same, and method therefor
+320/136 1 12754249 Battery balancing apparatus using piezoelectric transformers and related device
+320/136 1 12756210 Charging device and charging system
+320/136 1 12756338 Forced discharge apparatus and method for high voltage component
+320/136 1 12759405 High-voltage component and methods of use
+320/136 1 12763271 Self-testing solid state circuit breaking components in circuit breakers
+320/136 1 12763380 Battery pack and control method for battery pack
+320/136 1 12763571 Power supply equipped with battery unit
+320/136 1 12763579 Power conversion device for an electric vehicle
+320/136 1 12766971 Computer-implemented method of brake management
+320/136 1 12771147 Energy storage system and vehicle
+320/136 1 12771225 Method, controller and circuit for operating a converter within an operating range
+320/136 1 12773016 Power supply unit for aerosol generation device
+320/136 1 12775032 Measuring an open circuit voltage of a battery
+320/136 1 12775320 System and method for dynamic switching between batteries in a dual battery system
+320/136 1 12780125 Extended-use mode for an ancillary vehicle function
+320/136 1 12785425 Battery pack for electric bicycle and electric bicycle equipped with battery pack
+320/136 1 12800632 Battery current estimation
+320/136 1 12803068 Battery system with embedded charging coil
+320/136 1 12811423 System and method for active power flow control and equalization for electrochemical accumulators connected to the electrical grid
+320/136 1 12830924 Abnormality diagnosis system and method for a battery cell
+320/136 1 12832983 Storage battery system
+320/136 1 12833166 Power storage management device, power storage device, and method for managing power storage unit
+320/136 1 12840487 Method, system, device and medium for recharging battery module
+320/136 2 12255460 Power conversion device for an electric vehicle
+320/136 2 12263756 Bi-material electric vehicle battery disconnect
+320/136 2 12266026 Facility plan evaluation device and facility plan evaluation method
+320/136 2 12266956 Electric tool powered by a plurality of battery packs and adapter therefor
+320/136 2 12272798 Battery module for detecting high temperature of battery cell
+320/136 2 12278395 Overcurrent protection element and battery system
+320/136 2 12294231 Portable power case with heat-resistant material
+320/136 2 12322827 Distribution system for unswitched high voltage power
+320/136 2 12334764 Battery depletion prevention system, battery depletion prevention method, and non-transitory recording medium
+320/136 2 12339327 Battery monitoring system
+320/136 2 12341374 Power conversion system
+320/136 2 12344116 Messaging for targeted battery unit degredation
+320/136 2 12348063 Systems and methods for fail-safe battery protection independent from battery management system
+320/136 2 12362406 Battery system
+320/136 2 12366608 Method for detecting electrical fault states of a removable battery pack and/or an electrical device that can be connected to the removable battery pack, and system for carrying out the method
+320/136 2 12374726 Battery management system with state of power prediction for an accumulator
+320/136 2 12374911 Control of a display panel of a barcode reader to indicate a battery level
+320/136 2 12375882 Battery management of wireless communication devices
+320/136 2 12385978 Battery pack diagnosing apparatus and method
+320/136 2 12388276 Portable power case with heat-resistant material
+320/136 2 12397662 Battery monitoring method in a rail vehicle
+320/136 2 12401216 Battery charging circuit, battery pack and battery pack charging system
+320/136 2 12413083 Systems and methods for bidirectional charging
+320/136 2 12415436 Non-wire alternatives grid deferrals
+320/136 2 12418054 Smart battery device and fast charging method thereof
+320/136 2 12431728 Systems and methods for electrochemical device charging and discharging
+320/136 2 12438205 Battery system with heating element and method of controlling the same
+320/136 2 12447914 Vehicle-mounted control device
+320/136 2 12451705 Method of battery balancing and battery system providing the same
+320/136 2 12476634 Electronic current control and monitoring
+320/136 2 12479335 Device for powering an electric motor of a motor vehicle
+320/136 2 12483344 Systems, methods, and devices for early wildfire detection and network protocol configuration
+320/136 2 12485794 In-vehicle battery management device
+320/136 2 12494525 Lithium battery system and overhead working truck
+320/136 2 12519331 Control method of power supply and portable electronic device including reserved battery capacity control
+320/136 2 12542445 Charge/discharge control method of battery storage system
+320/136 2 12542456 Wireless power transfer apparatus
+320/136 2 12547326 Electronic device power management
+320/136 2 12549029 Charger circuit with thermal regulation circuit
+320/136 2 12555836 Battery management apparatus and method for setting discharge current based on resistance ratios
+320/136 2 12560657 Battery state of health estimation method, battery management apparatus, and battery management system
+320/136 2 12571845 Method and apparatus for calculating relative state-of-charge of battery
+320/136 2 12579882 Communication device, voltage detection method, and computer-readable storage medium
+320/136 2 12581693 Semiconductor device
+320/136 2 12587024 Control method of power supply and portable electronic device including reserved battery capacity control
+320/136 2 12590915 Systems and methods for determining thermal characteristics of electrochemical cells in an energy storage system
+320/136 2 12608063 Power supply circuit and electronic device comprising same
+320/136 2 12609543 Battery management system and over-voltage protection method thereof
+320/136 2 12614776 Method for preheating a switchable battery device
+320/136 2 RE50385 System and method for maximizing battery capacity while in long term storage
+320/136 3 11830991 Method and apparatus based on neural network for pre-diagnosing defect and fire in battery cell
+320/136 3 11837914 Electric drive system
+320/136 3 11858378 Battery discharge control system including a battery saver for motor-driven vehicle and battery discharge control method using the battery saver for motor-driven vehicle
+320/136 3 11876236 Regenerative electrical power system with state of charge management in view of predicted and-or scheduled stopover auxiliary power requirements
+320/136 3 11888339 Method and control unit for monitoring an energy accumulator
+320/136 3 11909236 Electric tool powered by a plurality of battery packs and adapter therefor
+320/136 3 11923721 Voltage regulation in a DC uninterruptible power supply
+320/136 3 11931219 Method of charging a battery and a system having a dental light irradiation device and a battery charging device
+320/136 3 11933851 Device and method for controlling charging on basis of battery charging or discharging time
+320/136 3 11933860 System for forming and testing batteries in parallel and in series
+320/136 3 11942607 Systems and methods to improve battery pack shelf-life
+320/136 3 11942807 Riding-type mower and current-limiting protection method thereof
+320/136 3 11942814 Smart battery device and operation method thereof
+320/136 3 11962179 Control of a display panel of a barcode reader to indicate a battery level
+320/136 3 11967841 Method for operating an electrical energy store
+320/136 3 11967842 Smart battery disconnect and protection architecture for airborne high-power modular multi-string battery pack
+320/136 3 11976983 Temperature sensing circuit including multiple thermistors
+320/136 3 11979111 DC-DC converter for solar-related energy storage system, and control method thereof
+320/136 3 11984747 Electric power station
+320/136 3 11994889 Overcurrent protection circuit, switch device, electronic apparatus, and vehicle
+320/136 3 11997566 Battery management of wireless IOT devices for asset tracking and monitoring
+320/136 3 11999258 Method for detecting state of battery installed in vehicle, and vehicle-mounted battery-monitoring device
+320/136 3 12009679 Method for operating an electrical energy store
+320/136 3 12017542 Safety circuit for a power system of a vehicle and method for controlling the safety circuit
+320/136 3 12024058 Method for operating a battery of a parked motor vehicle, and motor vehicle
+320/136 3 12044737 Fast screening of rechargeable batteries using sectional constant-current impulse ratio (SCCIR) calibration with constant-current followed by constant-voltage charging
+320/136 3 12046724 Method for reasonably adjusting end-of-discharge voltage of lithium battery with attenuation of battery life
+320/136 3 12051789 Battery pack
+320/136 3 12061239 Battery system, vehicle including the same, and method for monitoring secondary battery
+320/136 3 12062931 Charge protection circuit, charger, electronic device, and charge protection method
+320/136 3 12066494 Method for identifying a measure that is not provided for by the manufacturer on or using a removable battery pack and removable battery pack for carrying out the method
+320/136 3 12071026 Power source system and management device
+320/136 3 12074433 Electric system and method for energizing the electric system
+320/136 3 12074467 Secondary battery charging system
+320/136 3 12095258 Relay temperature measuring device and method
+320/136 3 12097783 Vehicle power supply system
+320/136 3 12113162 Battery comprising first-type battery cell group and second-type battery cell group which are connected in series, apparatus, and method and device for manufacturing battery
+320/136 3 12119687 Battery pack including plurality of current paths
+320/136 3 12136738 Regenerative electrical power system with state of charge management in view of predicted and/or scheduled stopover auxiliary power requirements
+320/136 3 12136839 Pre-charge circuit and battery system having the same
+320/136 3 12142031 Machine-learned model training for sensor parameter setting optimization
+320/136 3 12155244 High voltage architecture for multi-port charging system
+320/136 3 12159986 Systems and methods for battery thermal management on a vehicle
+320/136 3 12176498 Switch activated battery swell detection
+320/136 3 12181533 Method and device for determining available capacity of battery, management system, and storage medium
+320/136 3 12191690 Portable power case with heat-resistant material
+320/136 3 12227091 Relay device and power supply device for vehicle
+320/136 3 12230987 Power conversion device
+320/136 3 12230989 Battery management apparatus
+320/136 3 12240349 Systems and methods for estimating state of health of an energy storage device
+320/136 4 11429325 Image forming apparatus with improved mechanisms for displaying a state of a rechargeable battery, and control method and storage medium thereof
+320/136 4 11432590 Inhalation component generation device, method for controlling inhalation component generation device, and program
+320/136 4 11437807 Electronic switch
+320/136 4 11437834 Storage battery apparatus with current cutoff control
+320/136 4 11460513 Assessment of cell group health in a battery pack
+320/136 4 11469602 Control circuit module and control method thereof
+320/136 4 11474154 Performing active interrogation of battery packs in situ to obtain precise SOC and SOH estimates
+320/136 4 11476704 Power supply control system
+320/136 4 11490881 Battery assemblies and control methods thereof
+320/136 4 11491843 Rear cabin thermal management systems and methods
+320/136 4 11500438 Electronic apparatus and method for controlling the same
+320/136 4 11502520 Battery protection circuit with isolation device failure detection
+320/136 4 11509150 Methods and apparatus for inhibiting excessive battery discharge
+320/136 4 11521695 Digital bit generators for trim circuits
+320/136 4 11522370 Equalization circuit, a charging device and an energy storage device
+320/136 4 11524592 Mobile discharging device for an energy storage device
+320/136 4 11527799 Regenerative electrical power system with state of charge management in view of predicted and-or scheduled stopover auxiliary power requirements
+320/136 4 11536772 Method and apparatus for correcting state of charge
+320/136 4 11539085 Serviceable flex circuit for battery module
+320/136 4 11539221 Charge-discharge control circuit including cell balancing circuits, cell balance detection circuits, overcharge detection circuits, and a control circuit
+320/136 4 11552362 Battery charging circuit integrated inside battery pack
+320/136 4 11557797 Control of lithium plating of lithium-ion battery during charging
+320/136 4 11569674 Electronic device and method for extending battery life
+320/136 4 11575146 Systems and methods for series battery charging
+320/136 4 11585860 Semiconductor device
+320/136 4 11588340 Electric power station
+320/136 4 11594900 Battery pack having fastening recognition function
+320/136 4 11613215 Apparatus and method for detecting a battery discharging cause for a vehicle
+320/136 4 11632034 Method and system for preselecting switching states for a multi-level converter
+320/136 4 11644513 Real-time AC-impedance inspection using limited-energy on-board AC excitation for battery management system
+320/136 4 11646569 Secondary battery protection circuit, secondary battery protection apparatus and battery pack
+320/136 4 11646590 Electric tool powered by a plurality of battery packs and adapter therefor
+320/136 4 11662389 Tracking state of charge of a non-rechargeable battery using impedance spectroscopy
+320/136 4 11664673 Battery indicator for fully discharged state
+320/136 4 11664798 Power gating circuit
+320/136 4 11675019 Remote battery estimation
+320/136 4 11682868 Connector with overvoltage protection and methods of use for charging an electric aircraft
+320/136 4 11699913 Apparatus for battery balancing and battery pack including same
+320/136 4 11709209 Capacitor lifespan estimation method, lifespan estimation program thereof, information processing device, and capacitor
+320/136 4 11710863 Recovery control method for secondary battery, recovery control system for secondary battery, and vehicle control system
+320/136 4 11721986 Battery pack charging and discharging protection system
+320/136 4 11721995 Battery management system
+320/136 4 11731528 Electric vehicle and display method
+320/136 4 11742533 Fluid-cooled battery system
+320/136 4 11749871 Battery module and battery pack
+320/136 4 11755092 Power saving system of battery charger
+320/136 4 11777407 Power management systems and methods related to a plurality of converters for providing dual integrated multi-mode power management
+320/136 4 11782096 Method and system for improving state of health of rechargeable batteries
+320/136 4 11784359 Thermal runaway detection methods and warning systems
+320/136 4 11802918 Thermal runaway detecting device, battery system, and thermal runaway detecting method of battery system
+324/430 1 11592488 Battery monitoring system
+324/430 1 11616384 Battery charger with constant current control loop
+324/430 1 11629682 Vehicle controlling apparatus
+324/430 1 11733309 Method and system for self-discharge prognostics for vehicle battery cells with an internal short circuit
+324/430 1 11740599 Prime mover and generator regulation based on output signal sensing
+324/430 1 11811256 Device and method for managing batteries of vehicle
+324/430 1 11821958 Systems, methods, and devices for state-of-health estimation in energy storage systems
+324/430 1 11852690 Method and system for estimating degradation of battery for vehicle
+324/430 1 11977101 State detection apparatus
+324/430 1 11977124 Measurement device, measurement method, and storage medium
+324/430 1 12019122 Learning method, state estimation method, and state estimation device for state estimation model of secondary battery
+324/430 1 12055593 Method for parameter estimation in an impedance model of a lithium ion cell
+324/430 1 12066492 Battery and alternator simulator
+324/430 1 12066493 Battery state analysis system and battery state analysis method
+324/430 1 12092696 Simulated battery construction method and simulated battery construction device
+324/430 1 12092697 System and methods for rechargeable battery analysis, monitoring, and diagnostics
+324/430 1 12135358 Non steady state energy cell impedance measurement
+324/430 1 12174257 Device for measuring resistance and internal resistance using resonant oscillation
+324/430 1 12210066 Method and apparatus for detecting defects of rechargeable battery
+324/430 1 12235325 Learning method and open circuit voltage estimation method of open circuit voltage estimation model of secondary battery, and state estimation method of secondary battery
+324/430 1 12266964 Charging-and-discharging apparatus, method for charging a battery and charging-and-discharging system
+324/430 1 12352822 Cell sampling circuit, circuit fault early warning method, and battery management system
+324/430 1 12362582 Systems and methods for harmonic-based battery charging
+324/430 1 12366609 Methods and systems for detecting variations in minor total-impedance contributors in electrochemical cells
+324/430 1 12392842 Battery replacement device, battery state diagnosis server device and method, and battery replacement system comprising same
+324/430 1 12411463 Measurement circuit having frequency domain estimation of device under test (DUT) model parameters
+324/430 1 12422494 Method for controlling battery power interface converter with ultra-wideband EIS measurement function
+324/430 1 12451538 Closed loop thermal control and estimation of a parameter of a battery assembly
+324/430 1 12535529 Method and system for a battery monitoring circuit
+324/430 1 12535531 Impedance measurement device
+324/430 1 12535532 Battery diagnosing apparatus and method
+324/430 1 12540981 Method and apparatus for diagnosing a current sensor in an electrically operated technical device having a device battery
+324/430 1 12556022 Charging method and apparatus, vehicle, and computer-readable storage medium
+324/430 1 12560652 System and Methods for Determining Battery Health
+324/430 1 12566216 Battery apparatus and method for estimating resistance state
+324/430 1 12625193 Droop compensation for device under test spectroscopy
+324/430 1 12646759 Method and apparatus for battery operation and maintenance, and electronic device therewith
+324/430 1 12663475 Method and apparatus for estimating state of charge of lithium iron phosphate battery
+324/430 1 12669458 Welding inspection apparatus for battery modules
+324/430 1 12680519 Engine assembly oil management
+324/430 1 12681103 Electrochemical impedance spectroscopy current measurement system gain control
+324/430 1 12704556 Excitation for spectroscopy
+324/430 1 12730156 Battery condition monitoring system and method for an engine start up system
+324/430 1 12791597 Detecting electrical degradation within a circuit
+324/430 1 12791625 Method for estimating the state of health of an electric or hybrid vehicle battery
+324/430 1 12804254 Electronic apparatus that operates using power supplied from external apparatus and control method thereof
+324/430 1 12808942 Apparatus and method for proactive detection of thermal runaway using BMS with EIS function
+324/430 1 12816977 Method and apparatus for estimating eco-friendly vehicle battery degradation using driving assistance function of a vehicle
+324/430 1 12816981 Detection method and detection device for battery, battery management system, and storage medium
+324/430 1 12825772 Power tool controlling field weakening
+324/430 2 10680294 Method for managing a battery according to its state of health
+324/430 2 10753978 Method for testing all solid state battery, method for producing all solid state battery, and method for producing battery pack
+324/430 2 10753985 Determining electrical contacting between an electrical system and a measuring system
+324/430 2 10759006 Method and apparatus for evaluating an ultrasonic weld junction
+324/430 2 10775440 Methods, apparatuses, and systems for measuring impedance spectrum, power spectrum, or spectral density using frequency component analysis of power converter voltage and current ripples
+324/430 2 10782353 Lithium ion battery residual capacity estimation device
+324/430 2 10797293 Battery pack
+324/430 2 10809133 Measurement set-up for controlling the function of rechargeable batteries
+324/430 2 10809303 Device and method for estimating state of battery
+324/430 2 10847982 Battery control system
+324/430 2 10903669 Control device and method for charging a rechargeable battery
+324/430 2 10921385 System and method for differentiating shorting in a battery
+324/430 2 10948546 Methods and apparatus for battery management
+324/430 2 10955484 Battery state monitoring method and apparatus
+324/430 2 10955486 Method and system for abnormity detection of a rechargeable battery of a terminal device
+324/430 2 10962601 Method and system for determining open connections in a battery pack
+324/430 2 10985413 Method for testing all solid state battery, method for producing all solid state battery, and method for producing battery pack
+324/430 2 11031640 Battery pack, battery monitoring device, and vehicle
+324/430 2 11047916 Battery diagnosis device and battery diagnosis method
+324/430 2 11048835 Processing data to characterize the thermal behavior of a battery
+324/430 2 11073567 Vehicle battery diagnosis method and apparatus
+324/430 2 11085960 Insulation detection method
+324/430 2 11099598 Phase alignment of a controller clock to a field
+324/430 2 11104242 Bus bar resistance identification via AC signal injection and battery control therefrom
+324/430 2 11163008 Terminal device and method and system for monitoring battery safety of terminal device
+324/430 2 11175347 Device and method for diagnosing battery deterioration
+324/430 2 11190036 Power supply device with replaceable batteries and power supply control method
+324/430 2 11193983 Method of estimating deterioration state of secondary battery and secondary battery system
+324/430 2 11214168 Deterioration state computation method and deterioration state computation device
+324/430 2 11221372 Battery performance evaluation device, and battery performance evaluation method
+324/430 2 11262412 Battery monitoring and testing system and methods thereof
+324/430 2 11262414 Device for detecting a deformation of an electrical energy store
+324/430 2 11264651 Method to detect current leakage from a vehicle battery
+324/430 2 11280837 Apparatus and method for detecting battery cell failure due to unknown discharge current
+324/430 2 11280844 Device and method for monitoring a reliability of a cell impedance measurement of a battery cell
+324/430 2 11300628 Method of determining an aging difference of a plurality of battery cells connected in parallel of a battery pack and related battery diagnosing system
+324/430 2 11327139 Measurement device for measuring a current calibration coefficient
+324/430 2 11340277 Abnormality determination device for secondary battery
+324/430 2 11346887 Method and apparatus for calculating SOH of battery power pack, and electric vehicle
+324/430 2 11353512 Low pass filter and filter diagnostics
+324/430 2 11353516 Apparatus and method for calculating SOH of battery pack
+324/430 2 11372054 Device and method for battery impedance measurement
+324/430 2 11372055 Method for determining a resistance parameter value of an electrical energy storage unit, and corresponding device, computer program, machine-readable storage medium and electrical energy storage unit
+324/430 2 11385294 Estimating a battery state from gradients of electrical impedance measurements
+324/430 2 11407328 Vehicle battery diagnosis apparatus, battery diagnosis method thereof, and vehicle including vehicle battery diagnosis apparatus
+324/430 2 11448707 Battery management device, battery system, and battery management method for estimating transition of AC resistance value of secondary battery
+324/430 2 11467218 Battery degradation detection device and battery temperature estimation device
+324/430 2 11502340 Battery analysis via electrochemical impedance spectroscopy apparatus (EISA) measurements
+324/430 2 11541778 Thermal runaway detection and mitigation for electric vehicles
+324/430 2 11573273 Method, apparatus, device and medium for estimating performance parameters of a battery
+airbus-operations-gmbh 1 12822420 Reinforcement for laminated edge sections
+airbus-operations-gmbh 1 12828796 Tire monitoring system
+airbus-operations-gmbh 1 12829252 Aircraft fuselage and method for releasing a fuel tank from inside the aircraft fuselage in case of emergency as well as aircraft
+airbus-operations-gmbh 1 12830444 Pipe connector and method for connecting pipe ends with lines and harnesses inside
+airbus-operations-gmbh 1 12836105 Method of making a weld connection for a fluid line, method of disconnecting it, welded fluid line connection, and mounting tool
+airbus-operations-gmbh 1 12836241 Method and tool system for manufacturing a component from a fiber-reinforced plastic
+airbus-operations-gmbh 1 12836311 Method of exchanging cryptographic parameters in a network of tire monitoring devices
+airbus-operations-gmbh 1 12836687 Aircraft fuselage section, fuselage section and aircraft fuselage
+airbus-operations-gmbh 1 12836688 Flat bulkheads, an aircraft, and a method of producing a flat bulkhead
+airbus-operations-gmbh 1 12836709 Aircraft with a potable water system and installation method
+airbus-operations-gmbh 1 12836710 Aircraft galley with smart countertop
+airbus-operations-gmbh 1 12836715 Heated leading edge structure for an aircraft, associated slat, wing and aircraft
+airbus-operations-gmbh 1 12836736 Fuel tank for an aircraft, fuselage of an aircraft, and aircraft
+airbus-operations-gmbh 1 12837452 Lavatory reusing greywater for flushing a toilet
+airbus-operations-gmbh 1 12837785 Removable closure for a cryogenic tank of an aircraft, cryogenic tank, and aircraft
+airbus-operations-gmbh 1 20260389055 BIPOLAR PLATE FOR A FUEL CELL
+airbus-operations-gmbh 1 20260395695 LOCKING DEVICE FOR AN AIRCRAFT DOOR ON AN OUTER STRUCTURE OF AN AIRCRAFT, AIRCRAFT DOOR, AIRCRAFT, AND METHOD FOR LOCKING AN AIRCRAFT DOOR USING SUCH A LOCKING DEVICE
+airbus-operations-gmbh 1 20260404309 HINGE ASSEMBLY, AS WELL AS STORAGE COMPARTMENT OR MONUMENT FOR INSTALLATION IN AN AIRCRAFT OR SPACECRAFT CABIN
+airbus-operations-gmbh 1 20260404536 Fastening System For Fastening A Supply Channel In An Aircraft Cabin
+airbus-operations-gmbh 1 20260411425 MANUFACTURING METHOD AND KIT OF PARTS FOR MANUFACTURING AN AERO SHAPE ELEMENT FOR AN AIRCRAFT
+airbus-operations-gmbh 10 12502842 Method of permanently joining composite parts made from thermoplastic material, arrangement of composite parts, and aircraft
+airbus-operations-gmbh 10 12504501 Window for an aircraft, aircraft, and method for determining the position at which a laser beam impacts a window
+airbus-operations-gmbh 10 12506163 Fuel cell system with improved separation between coolant media and hydrogen
+airbus-operations-gmbh 10 12508681 Assembly of components to bodies
+airbus-operations-gmbh 10 12509212 Wing for an aircraft and high lift assembly connection method
+airbus-operations-gmbh 10 12509214 Wing for an aircraft
+airbus-operations-gmbh 10 12509220 Aircraft wing with a moveable wing tip
+airbus-operations-gmbh 10 12509865 Water supply and distribution system on-board an aircraft and method for operating such system
+airbus-operations-gmbh 10 12510435 Fluid transport device and method for manufacturing a fluid transport device
+airbus-operations-gmbh 10 12514087 Process for producing flexible OLED screens
+airbus-operations-gmbh 10 12515787 Wing tip device
+airbus-operations-gmbh 10 12516625 Engine protection cover device for airtight sealing an engine of an aircraft or spacecraft
+airbus-operations-gmbh 10 12521868 Apparatuses and processes for working on a part
+airbus-operations-gmbh 10 12534175 Aircraft cabin portion, and aircraft having a fluid collector
+airbus-operations-gmbh 10 12534178 Aircraft cargo door actuation system with first actuator to rotate cargo door to first position and actuator rod to rotate cargo door to second position
+airbus-operations-gmbh 10 12534233 Airfoil profile for an aircraft and aerodynamic surfaces using said airfoil profile
+airbus-operations-gmbh 10 12535061 Pump arrangement for providing a saturated liquid
+airbus-operations-gmbh 10 12535137 Pressure seal coupling device, pressure seal, door of an aircraft, and method for installing a pressure seal
+airbus-operations-gmbh 10 20260002643 FILLING LEVEL MONITORING DEVICE FOR MONITORING THE FILLING LEVEL OF A FLUID CONTAINER, HYDROGEN TANK, AND AIRCRAFT COMPRISING SUCH HYDROGEN TANK
+airbus-operations-gmbh 10 20260008105 METHOD FOR ADDITIVE MANUFACTURING
+airbus-operations-gmbh 2 12767316 Fuselage having an air distribution system
+airbus-operations-gmbh 2 12770098 Inventory management system for managing consumer products on a vehicle
+airbus-operations-gmbh 2 12774081 Protective device for aircraft window units, protective device system for aircraft, aircraft
+airbus-operations-gmbh 2 12774113 Hydraulic system for an aircraft, hydraulic arrangement, aircraft, aircraft arrangement, and method for testing such hydraulic system
+airbus-operations-gmbh 2 12789976 Fairing arrangement for a high-lift mechanism of an aircraft
+airbus-operations-gmbh 2 12791715 System, aircraft cabin and method for monitoring an aircraft cabin
+airbus-operations-gmbh 2 12797943 Positioning and referencing device for clamping parts
+airbus-operations-gmbh 2 12798757 Slat cove filling device for a slat of an aircraft, associated slat, wing, aircraft and method of reconfiguring a wing
+airbus-operations-gmbh 2 12798773 Galley water heating system for heating the water of a water supply system of an aircraft galley and aircraft with such an aircraft galley
+airbus-operations-gmbh 2 12798777 Tiltable lock fitting for cabin equipment
+airbus-operations-gmbh 2 12798793 Method and apparatus for conducting health monitoring during ground operation
+airbus-operations-gmbh 2 12800422 Active leakage detection
+airbus-operations-gmbh 2 12803029 Solid oxide fuel cell stack for an aircraft engine
+airbus-operations-gmbh 2 12807329 Vehicle with a cabin comprising an adaptive rail system
+airbus-operations-gmbh 2 12807330 Assembly of components to bodies
+airbus-operations-gmbh 2 12817803 Filter device and method for communication between a trusted domain and an untrusted domain, and computer system
+airbus-operations-gmbh 2 20260337945 Splash Protection In An Aircraft Toilet
+airbus-operations-gmbh 2 20260346977 LATCHING ASSEMBLY AND ACTUATION UNIT COMPRISING SUCH LATCHING ASSEMBLY
+airbus-operations-gmbh 2 20260384007 AERODYNAMIC CONTROL SURFACE FOR AN AIRCRAFT
+airbus-operations-gmbh 2 20260384016 HIGH-PRESSURE POTABLE WATER SYSTEM FOR AN AIRCRAFT
+airbus-operations-gmbh 3 12729792 Coupling for double-walled tubes
+airbus-operations-gmbh 3 12735169 Fuselage frame
+airbus-operations-gmbh 3 12735192 Tank wall liner, tank and aircraft employing said tank wall liner and associated manufacturing methods
+airbus-operations-gmbh 3 12741734 Vapor seal element, vapor seal assembly and method of manufacturing a vapor seal element
+airbus-operations-gmbh 3 12741737 Vortex generator, associated vortex generating system, aircraft and method of improving aerodynamic performances
+airbus-operations-gmbh 3 12741740 Cabin divider mounting system
+airbus-operations-gmbh 3 12752926 Fairing with air inlet device and stiffener element for an aircraft, method of making same, and aircraft
+airbus-operations-gmbh 3 12752929 Method and apparatus for conducting health monitoring
+airbus-operations-gmbh 3 12759691 Aircraft fuselage
+airbus-operations-gmbh 3 12759708 Lavatory arrangement for an aircraft cabin with enclosed supplemental space partition provided in front of lavatory arrangement
+airbus-operations-gmbh 3 12767315 Aircraft section having a simplified rapid decompression architechture
+airbus-operations-gmbh 3 12767338 Aircraft comprising at least one deflector configured to divert a gas exhaust cone exiting a propulsion assembly away from a trailing edge of a wing
+airbus-operations-gmbh 3 12769280 Computer implemented method for generating thermally improved machine control data for additive manufacturing machines
+airbus-operations-gmbh 3 12769323 Navigation system for navigating an autonomous mobile robot within a production environment
+airbus-operations-gmbh 3 20260295631 METHOD AND SYSTEM FOR PRE-TREATING A SURFACE OF NON-INSTALLED MECHANICAL CONNECTING ELEMENTS, AND AIRCRAFT OR SPACECRAFT
+airbus-operations-gmbh 3 20260296638 ACTUATION UNIT IN AN AIRCRAFT WING, METHOD OF ASSEMBLING AN ACTUATION UNIT, AIRCRAFT WING AND AIRCRAFT
+airbus-operations-gmbh 3 20260296646 Installation Of Passenger Seats
+airbus-operations-gmbh 3 20260298837 METHOD AND DEVICE FOR DETERMINING A LEVEL OF CONTAMINATION OF A SURFACE
+airbus-operations-gmbh 3 20260310034 WINDOW ASSEMBLY FOR SECTIONAL VARIABLE LIGHT TRANSMISSION IN AN AERIAL VEHICLE
+airbus-operations-gmbh 3 20260316934 GALLEY INSTALLATION APPARATUS, AIRCRAFT INTERIOR EQUIPMENT MODULE AND AIRCRAFT
+airbus-operations-gmbh 4 12703479 Wing for an aircraft
+airbus-operations-gmbh 4 12703512 System and method for inspecting a surface of an aircraft or spacecraft
+airbus-operations-gmbh 4 12709110 Printing method for producing a painted support
+airbus-operations-gmbh 4 12709376 Transition for a sidewall to a monument in an aircraft and method of adapting a sidewall
+airbus-operations-gmbh 4 12710072 Wing for an aircraft
+airbus-operations-gmbh 4 12715568 Rod with attachment sockets for a truss structure of a vehicle
+airbus-operations-gmbh 4 12715573 Wing for an aircraft
+airbus-operations-gmbh 4 12715585 Passenger compartment
+airbus-operations-gmbh 4 12715587 Rail system for a cabin of a vehicle
+airbus-operations-gmbh 4 12715604 Aircraft fuel storage system
+airbus-operations-gmbh 4 12722773 Forward fairing, aircraft structure, flap support structure and aircraft
+airbus-operations-gmbh 4 12722783 In-flight entertainment system kit and installation method thereof, passenger seat and aircraft
+airbus-operations-gmbh 4 12729005 Energy conversion arrangement, energy system and aircraft comprising same
+airbus-operations-gmbh 4 12729016 System for scanning or inspecting an aircraft or spacecraft surface
+airbus-operations-gmbh 4 12731972 Adjustable spacer for holding supply lines
+airbus-operations-gmbh 4 20260233482 METHOD FOR PRODUCING A BLANK FOR DEFORMATION INTO A COMPONENT PART, AND BLANK FOR MANUFACTURING A COMPONENT PART
+airbus-operations-gmbh 4 20260250018 Lavatory Arrangement In A Cabin Area Of A Commercial Aircraft
+airbus-operations-gmbh 4 20260253917 ENERGY CONVERSION ARRANGEMENT WITH PRE-HEATING DUCT FOR REACTANT GAS, AS WELL AS ENERGY SYSTEM AND APPARATUS COMPRISING SAME
+airbus-operations-gmbh 4 20260254916 METHOD AND SYSTEM FOR DETERMINING AN OPTIMIZED SET OF INK COLOURS USED TO PRINT A PATTERN ON AN OBJECT
+airbus-operations-gmbh 4 20260257783 AIRCRAFT FUSELAGE
+airbus-operations-gmbh 5 12668373 System for determining the number of passengers in a vehicle, vehicle, and method for determining the number of passengers in a vehicle
+airbus-operations-gmbh 5 12674305 Water supply system for use in an aircraft and a method for preventing freezing of water lines
+airbus-operations-gmbh 5 12674480 Connection system and method for connecting components with tolerance compensation
+airbus-operations-gmbh 5 12679051 Method and arrangement for manufacturing a composite part
+airbus-operations-gmbh 5 12679292 Grommet for feeding a stranded element through an opening, feedthrough arrangement and method for feeding a stranded element through an opening
+airbus-operations-gmbh 5 12679545 Hydrogen accumulation control system for monitoring and controlling leaked hydrogen within an interior space
+airbus-operations-gmbh 5 12691995 Wing for an aircraft and method of connection of a connection assembly
+airbus-operations-gmbh 5 12692007 Evacuation support system, method for supporting an evacuation procedure, and aircraft
+airbus-operations-gmbh 5 12692022 Aircraft cabin dismantling and recycling
+airbus-operations-gmbh 5 12692023 Structure system for installation into a fuselage structure
+airbus-operations-gmbh 5 12695106 Fuel cell system and method for generating inert gas for a fuel cell system
+airbus-operations-gmbh 5 12697677 Friction stir welding method and device, as well as workpiece comprising a butt weld seam
+airbus-operations-gmbh 5 12698075 Multifunctional thermal and acoustic insulation system for an aircraft
+airbus-operations-gmbh 5 12698832 Sealing strip, control surface arrangement, aircraft wing and aircraft
+airbus-operations-gmbh 5 12698932 Thermal control system for thermal sensitive freight transportation and transport container and aircraft having the same
+airbus-operations-gmbh 5 12700318 Guiding an aircraft at an airport
+airbus-operations-gmbh 5 20260175966 LOAD INTRODUCTION SYSTEM
+airbus-operations-gmbh 5 20260184419 Support And Carriage Assemblies For A High Lift Body Arrangement, As Well As Wing And Aircraft Comprising Same
+airbus-operations-gmbh 5 20260208882 OUTER SKIN OF AN AIRCRAFT FUSELAGE OR AIRCRAFT FUSELAGE SECTION AND METHOD FOR MONITORING THE STRUCTURAL INTEGRITY OF THE OUTER SKIN OF AN AIRCRAFT FUSELAGE OR FUSELAGE SECTION
+airbus-operations-gmbh 5 20260216988 SANDWICH ELEMENT, MANUFACTURING METHOD AND CABIN ELEMENT
+airbus-operations-gmbh 6 12637198 Aircraft fuselage
+airbus-operations-gmbh 6 12637218 Adjustable water supply system and aircraft equipped with a water supply system
+airbus-operations-gmbh 6 12637227 Fuselage portion, aircraft, and method
+airbus-operations-gmbh 6 12650032 Latch mechanism for an overhead stowage compartment
+airbus-operations-gmbh 6 12652099 Communication device, communication system, and method for communication
+airbus-operations-gmbh 6 12654369 Method for protecting a profile structural part of an aircraft against mechanical wear and/or mechanical impact
+airbus-operations-gmbh 6 12654840 Movable flow body having a hybrid load introduction rib
+airbus-operations-gmbh 6 12654841 Wing for an aircraft
+airbus-operations-gmbh 6 12654875 Monitoring adaptable segments of an airfoil
+airbus-operations-gmbh 6 12654877 Process for producing a component having a thermoplastic fiber composite and components made by the process
+airbus-operations-gmbh 6 12662235 Load introduction system and method for manufacturing a load introduction system
+airbus-operations-gmbh 6 12662858 Hatch locking device, air- or spacecraft hatch and air- or spacecraft
+airbus-operations-gmbh 6 12665980 Multiplexer, video system, aircraft and method for outputting video data
+airbus-operations-gmbh 6 20260145791 Fire-fighting Tank Arrangement
+airbus-operations-gmbh 6 20260163032 METHOD, CONTROL PROGRAM, COMPUTER-READABLE DATA CARRIER AND CONTROL DEVICE FOR CONTROLLING A FUEL CELL ARRANGEMENT, AS WELL AS FUEL CELL ARRANGEMENT AND VEHICLE COMPRISING SAME
+airbus-operations-gmbh 6 20260167317 PROTECTIVE DEVICE FOR AIRCRAFT WINDOW UNITS, PROTECTIVE DEVICE SYSTEM FOR AIRCRAFT, AIRCRAFT
+airbus-operations-gmbh 6 20260167322 Kinematics Assembly For A High Lift Body, Support Station, High Lift Body Arrangement, As Well As Wing And Aircraft Comprising Same
+airbus-operations-gmbh 6 20260167351 DEVICE FOR EQUIPPING AND FITTING OUT FUSELAGE BARRELS
+airbus-operations-gmbh 6 20260175998 Method For Manufacturing A Stiffened Aerodynamic Structure Component
+airbus-operations-gmbh 6 20260176095 METHOD AND DEVICE FOR PROVIDING STRIP MATERIAL FOR MANUFACTURING COMPONENTS FOR VEHICLES, AS WELL AS CORRESPONDING COMPONENT AND VEHICLE WITH SAME
+airbus-operations-gmbh 7 12583575 Wing for an aircraft
+airbus-operations-gmbh 7 12583587 Movable cargo support having vertically biased wheel members
+airbus-operations-gmbh 7 12583637 Multi-use platform for a mobile robot
+airbus-operations-gmbh 7 12584228 Preparation for pre-treating surfaces by chemically converting oxide layers of titanium or titanium alloys
+airbus-operations-gmbh 7 12584579 Interface system for connecting trolleys
+airbus-operations-gmbh 7 12589855 Window mounting structure for snap and click mounting of a window assembly of an aircraft
+airbus-operations-gmbh 7 12589858 Wing for an aircraft and high lift assembly
+airbus-operations-gmbh 7 12595058 Aircraft galley moveable countertop
+airbus-operations-gmbh 7 12600180 Method of configuring a network of tire monitoring devices
+airbus-operations-gmbh 7 12600455 Aircraft cargo door actuation system with first actuator and second actuator
+airbus-operations-gmbh 7 12611820 Method for joining fiber composite parts by ultrasonic welding
+airbus-operations-gmbh 7 12612152 Wing for an aircraft
+airbus-operations-gmbh 7 12612161 Transforming lavatory door
+airbus-operations-gmbh 7 12612165 Seat rail and a seat mounting system for an aircraft
+airbus-operations-gmbh 7 12615715 Connection interface for connecting a flexible printed circuit board
+airbus-operations-gmbh 7 12618420 Hydraulic actuator and method for operating
+airbus-operations-gmbh 7 12621290 Method for interfacing passenger electronic devices with passenger controllable functions and aircraft cabin network
+airbus-operations-gmbh 7 20260084226 METHOD, CONTROL PROGRAM, COMPUTER-READABLE DATA-CARRIER, CONTROL UNIT AND MILLING DEVICE FOR MILLING A COVER LAYER OF METAL SHEETS
+airbus-operations-gmbh 7 20260103284 AIRCRAFT FUSELAGE, BALLISTIC SHIELD FOR USE ON AN INNER SURFACE OF AN AIRCRAFT FUSELAGE, BALLISTIC SHIELD ASSEMBLY AND AIRCRAFT HAVING A FUSELAGE
+airbus-operations-gmbh 7 20260117499 FAUCET FOR AN AIRCRAFT CABIN
+airbus-operations-gmbh 8 12559223 Floor arrangement in an aircraft
+airbus-operations-gmbh 8 12559256 Method for determining a probability of occurrence of a malfunction creating a performance defect in an aircraft
+airbus-operations-gmbh 8 12559991 Minimalist secondary barrier
+airbus-operations-gmbh 8 12565011 Method for bonding two fiber composite components with each other to form a fiber composite structure
+airbus-operations-gmbh 8 12565301 Coupling device for a connecting rod
+airbus-operations-gmbh 8 12565302 Interior module with a compressible side edge and method of producing an interior module
+airbus-operations-gmbh 8 12565315 Aircraft beverage system
+airbus-operations-gmbh 8 12565329 Liner segment for a frame bay of a fuel tank structure and system for a tank structure, comprising such a liner segment
+airbus-operations-gmbh 8 12565331 Fire detection system and method for monitoring an aircraft compartment and supporting a cockpit crew with taking remedial action in case of a fire alarm
+airbus-operations-gmbh 8 12565332 Method and mounting system for mounting a profile component on an aircraft structural component
+airbus-operations-gmbh 8 12565951 Flange coupling system for connecting pipes in an aircraft
+airbus-operations-gmbh 8 12566425 Method for temporarily closing openings in aircraft parts
+airbus-operations-gmbh 8 12568142 Shared sensor grid and method for sharing sensor grid
+airbus-operations-gmbh 8 12570056 Method for manufacturing a complex composite part using a single-use inflatable mandrel
+airbus-operations-gmbh 8 12570408 Aircraft fuselage and method for releasing a fuel tank from inside the aircraft fuselage in case of emergency as well as aircraft
+airbus-operations-gmbh 8 12575982 Transport of passengers with reduced mobility
+airbus-operations-gmbh 8 12576969 Method for pneumatically draining a water supply system
+airbus-operations-gmbh 8 12576970 Water supply system for an aircraft
+airbus-operations-gmbh 8 12576984 Fuselage for an aircraft or spacecraft, and aircraft or spacecraft
+airbus-operations-gmbh 8 20260062142 WATER CONVEYING SYSTEM, WATER SUPPLY AND DRAINAGE SYSTEM AND AN AIRCRAFT HAVING A WATER SUPPLY AND DRAINAGE SYSTEM
+airbus-operations-gmbh 9 12534184 Wing for an aircraft
+airbus-operations-gmbh 9 12534190 Drive system for a lift control device of an aircraft, aircraft wing and aircraft
+airbus-operations-gmbh 9 12534202 Cover for a transition from a lining to a monument
+airbus-operations-gmbh 9 12534209 Autonomous air conditioning system for aircraft
+airbus-operations-gmbh 9 12534387 Water supply and distribution system on-board an aircraft and method for operating such system with low maintenance effort
+airbus-operations-gmbh 9 12534887 High pressure water supply system and aircraft equipped with such system
+airbus-operations-gmbh 9 12534888 Water supply system with cross-feed link and aircraft having a water supply system
+airbus-operations-gmbh 9 12535096 Threaded fastener for a fastening element, fastening rail for an aircraft cabin, and aircraft provided therewith
+airbus-operations-gmbh 9 12539956 Thermal and acoustic insulation system for an aircraft
+airbus-operations-gmbh 9 12539959 Wing for an aircraft with a slat assembly
+airbus-operations-gmbh 9 12540027 Freight carrier intended to be received in the cargo hold of an aircraft, and system comprising freight carriers and a receiving platform
+airbus-operations-gmbh 9 12544470 Unmanned ground-based hygiene maintenance vehicle and method for improving hygiene conditions
+airbus-operations-gmbh 9 12545394 Wing for an aircraft
+airbus-operations-gmbh 9 12546149 Door unit for a vehicle
+airbus-operations-gmbh 9 12546341 Method and systems for controlling fluid temperature in a hydraulic system of an aircraft powered by an HPP
+airbus-operations-gmbh 9 12548890 Aircraft antenna
+airbus-operations-gmbh 9 12552520 Moveable wing tip actuation system
+airbus-operations-gmbh 9 12553458 Locking arrangement for connecting and interlocking struts at a node within a framework
+airbus-operations-gmbh 9 20260042527 FUSELAGE OF AN AIRCRAFT, METHOD FOR CLOSING AN OPENING OF THE FUSELAGE AND AIRCRAFT HAVING SUCH FUSELAGE
+airbus-operations-gmbh 9 20260048829 FUSELAGE STRUCTURE OF AN AIRCRAFT, METHOD FOR ASSEMBLING A FUSELAGE STRUCTURE AND AIRCRAFT COMPRISING A FUSELAGE STRUCTURE
+prc-desoto-international-inc 1 12384135 Curable film-forming compositions containing lithium silicates as corrosion inhibitors and multilayer coated metal substrates
+prc-desoto-international-inc 1 12486579 Systems and methods for treating a metal substrate
+prc-desoto-international-inc 1 12559593 Dual cure sealants
+prc-desoto-international-inc 1 12577412 Corrosion inhibiting coating compositions
+prc-desoto-international-inc 1 12589407 Applicators for high viscosity materials
+prc-desoto-international-inc 1 12668715 Coating compositions
+prc-desoto-international-inc 1 12692021 Aerospace-grade ink system
+prc-desoto-international-inc 1 12759012 Plungers for sealant dispensing cartridges with collapsible sealant packaging
+prc-desoto-international-inc 1 20250206465 AEROSPACE-GRADE INK SYSTEM
+prc-desoto-international-inc 1 20250230336 IN-MOLD COATING COMPOSITIONS AND USES THEREOF
+prc-desoto-international-inc 1 20250332815 CURABLE FILM-FORMING COMPOSITIONS CONTAINING LITHIUM SILICATES AS CORROSION INHIBITORS AND MULTILAYER COATED METAL SUBSTRATES
+prc-desoto-international-inc 1 20260055512 SYSTEMS AND METHODS FOR TREATING A METAL SUBSTRATE
+prc-desoto-international-inc 1 20260152858 COMPOSITIONS, SYSTEMS AND METHODS FOR TREATING A SUBSTRATE
+prc-desoto-international-inc 1 20260193473 COATING COMPOSITIONS COMPRISING MAGNESIUM OXIDE AND DITHIOCARBAMATE
+prc-desoto-international-inc 1 20260225055 FLOW RESTRICTORS FOR INTRODUCING ACCELERATORS INTO SEALANT MIXING CARTRIDGES
+prc-desoto-international-inc 1 20260234809 COMPOSITIONS COMPRISING MAGNESIUM OXIDE AND RARE EARTH METAL OXIDE
+prc-desoto-international-inc 1 20260275153 COATING COMPOSITIONS
+prc-desoto-international-inc 1 20260297388 SYNTACTIC FOAM COMPOSITIONS
+prc-desoto-international-inc 1 20260326922 AEROSPACE-GRADE INK SYSTEM
+prc-desoto-international-inc 1 20260412017 SELF-STRATIFYING ADHESION PROMOTER FOR ENHANCED INTERCOAT ADHESION
+prc-desoto-international-inc 2 11898054 Actinic radiation-curable urethane/urea-containing aerospace coatings and sealants
+prc-desoto-international-inc 2 11945614 Sealant cartridge air release apparatus and methods
+prc-desoto-international-inc 2 12024645 Chromate free pretreatment primer
+prc-desoto-international-inc 2 12104272 Treated substrates
+prc-desoto-international-inc 2 12221554 Electrodepositable coating composition
+prc-desoto-international-inc 2 20240132752 COMPOSITIONS CONTAINING A FREE RADICAL POLYMERIZATION INITIATOR
+prc-desoto-international-inc 2 20240150586 CORROSION INHIBITING COATINGS COMPRISING MAGNESIUM OXIDE AND AN ALUMINUM OR IRON COMPOUND
+prc-desoto-international-inc 2 20240150587 CORROSION INHIBITING COATINGS COMPRISING ALUMINUM PARTICLES, MAGNESIUM OXIDE AND AN ALUMINUM AND/OR IRON COMPOUND
+prc-desoto-international-inc 2 20240174865 COATING COMPOSITIONS COMPRISING A POLYSULFIDE CORROSION INHIBITOR
+prc-desoto-international-inc 2 20240174867 CORROSION INHIBITING COATING COMPOSITIONS
+prc-desoto-international-inc 2 20240199911 HYBRID DUAL CURE COMPOSITIONS
+prc-desoto-international-inc 2 20240240037 ULTRA-VIOLET RESISTANT COATING COMPOSITION
+prc-desoto-international-inc 2 20240253326 COMPOSITE STRUCTURES COMPRISING METAL SUBSTRATES
+prc-desoto-international-inc 2 20240270985 SYSTEMS AND METHODS FOR COATING MULTI-LAYERED COATED METAL SUBSTRATES
+prc-desoto-international-inc 2 20240301563 AZOLE COMPOUNDS AS CORROSION INHIBITORS
+prc-desoto-international-inc 2 20240384128 LOW VOLATILE ORGANIC CONTENT WATER REDUCIBLE FLUID RESISTANT COATING
+prc-desoto-international-inc 2 20250011604 DAMAGE INDICATING COATING SYSTEM
+prc-desoto-international-inc 2 20250121400 APPLICATORS FOR HIGH VISCOSITY MATERIALS
+prc-desoto-international-inc 2 20250136838 POLYCARBONATE-BASED POLYURETHANE TOPCOATS
+prc-desoto-international-inc 2 20250188287 MULTI-LAYERED COATED METAL SUBSTRATES
+prc-desoto-international-inc 3 11485874 Addition polymer for electrodepositable coating compositions
+prc-desoto-international-inc 3 11505702 Controlled cure rate using polyether-coated synergists
+prc-desoto-international-inc 3 11608458 Adhesion-promoting interlayer compositions containing organic titanates/zirconates and methods of use
+prc-desoto-international-inc 3 11624007 Photocurable adhesion-promoting compositions and methods of use
+prc-desoto-international-inc 3 11655340 Dual cure sealants
+prc-desoto-international-inc 3 11712711 Expandable plunger head assemblies for sealant dispensing guns
+prc-desoto-international-inc 3 11739222 Chromate free pretreatment primer
+prc-desoto-international-inc 3 11760909 Low density aerospace compositions and sealants
+prc-desoto-international-inc 3 11807707 Polyurethane prepolymers incorporating nonlinear short chain diols and/or soft diisocyanates compositions, and uses thereof
+prc-desoto-international-inc 3 20220325129 COATING COMPOSITIONS
+prc-desoto-international-inc 3 20220380904 PERMANGANATE BASED CONVERSION COATING COMPOSITIONS
+prc-desoto-international-inc 3 20230059160 PHOTOCURABLE ADHESION-PROMOTING COMPOSITIONS AND METHODS OF USE
+prc-desoto-international-inc 3 20230074169 SYSTEMS AND METHODS FOR TREATING A METAL SUBSTRATE
+prc-desoto-international-inc 3 20230105535 LOW NUCLEATION TEMPERATURE POLYTHIOETHER PREPOLYMERS AND USES THEREOF
+prc-desoto-international-inc 3 20230173442 MIXING IMPELLERS FOR SEALANT CARTRIDGES
+prc-desoto-international-inc 3 20230173523 MASK AND AIR PRESSURE CONTROL SYSTEMS FOR USE IN COATING DEPOSITION
+prc-desoto-international-inc 3 20230203699 TREATED SUBSTRATES
+prc-desoto-international-inc 3 20230242710 Dual Cure Sealants
+prc-desoto-international-inc 3 20230407103 CHROMATE FREE PRETREATMENT PRIMER
+prc-desoto-international-inc 3 20240017286 PLUNGERS FOR SEALANT DISPENSING CARTRIDGES WITH COLLAPSIBLE SEALANT PACKAGING
+prc-desoto-international-inc 4 11091582 Urethane-modified prepolymers containing pendent alkyl groups, compositions and uses thereof
+prc-desoto-international-inc 4 11098222 Sprayable polythioether coatings and sealants
+prc-desoto-international-inc 4 11111422 Hydraulic fluid and fuel resistant sealants
+prc-desoto-international-inc 4 11173692 Free radical polymerizable adhesion-promoting interlayer compositions and methods of use
+prc-desoto-international-inc 4 11180604 Polyurethane prepolymers incorporating nonlinear short chain diols and/or soft diisocyanates compositions, and uses thereof
+prc-desoto-international-inc 4 11214666 Controlling cure rate with wetted filler
+prc-desoto-international-inc 4 11236201 Sulfur-containing poly(alkenyl) ethers, prepolymers incorporating sulfur-containing poly(alkenyl) ethers, and uses thereof
+prc-desoto-international-inc 4 11274167 Carbamate functional monomers and polymers and use thereof
+prc-desoto-international-inc 4 11313048 Addition polymer for electrodepositable coating compositions
+prc-desoto-international-inc 4 11407919 Curable film-forming compositions demonstrating increased wet-edge time
+prc-desoto-international-inc 4 11408077 Permanganate based conversion coating compositions
+prc-desoto-international-inc 4 11466125 Low nucleation temperature polythioether prepolymers and uses thereof
+prc-desoto-international-inc 4 20210284864 ELECTRODEPOSITABLE COATING COMPOSITION
+prc-desoto-international-inc 4 20210285121 Systems and Methods for Treating a Metal Substrate
+prc-desoto-international-inc 4 20210292597 Curable Film-Forming Compositions Demonstrating Increased Wet-Edge Time
+prc-desoto-international-inc 4 20210346909 Expandable Plunger Head Assemblies for Sealant Dispensing Guns
+prc-desoto-international-inc 4 20220025521 INDICATOR COATINGS FOR METAL SURFACES
+prc-desoto-international-inc 4 20220219844 SEALANT CARTRIDGE AIR RELEASE APPARATUS AND METHODS
+prc-desoto-international-inc 4 D927931 Mixing impeller
+prc-desoto-international-inc 4 D940505 Mixing impeller
+prc-desoto-international-inc 5 10836866 Sulfur-containing polymeric particles and compositions
+prc-desoto-international-inc 5 10843180 Delayed cure micro-encapsulated catalysts
+prc-desoto-international-inc 5 10876211 Compositions for application to a metal substrate
+prc-desoto-international-inc 5 10883016 Actinic radiation-curable urethane/urea-containing aerospace coatings and sealants
+prc-desoto-international-inc 5 10894238 Adhesive and sealant mixers with automatic stroke length adjustment
+prc-desoto-international-inc 5 10947408 Electrodepositable coating composition
+prc-desoto-international-inc 5 11015057 Dual-cure compositions
+prc-desoto-international-inc 5 11015097 Chemically resistant sealant compositions and uses thereof
+prc-desoto-international-inc 5 11066584 Low density aerospace compositions and sealants
+prc-desoto-international-inc 5 20200172777 HYDRAULIC FLUID AND FUEL RESISTANT SEALANTS
+prc-desoto-international-inc 5 20200199300 Dual Cure Sealants
+prc-desoto-international-inc 5 20200224038 CHROMATE FREE PRETREATMENT PRIMER
+prc-desoto-international-inc 5 20200354837 Permanganate Based Conversion Coating Compositions
+prc-desoto-international-inc 5 20200407471 CARBAMATE FUNCTIONAL MONOMERS AND POLYMERS AND USE THEREOF
+prc-desoto-international-inc 5 20200407587 ADDITION POLYMER FOR ELECTRODEPOSITABLE COATING COMPOSITIONS
+prc-desoto-international-inc 5 20200407864 ADDITION POLYMER FOR ELECTRODEPOSITABLE COATING COMPOSITIONS
+prc-desoto-international-inc 5 20210040621 Systems and Methods for Treating a Metal Substrate
+prc-desoto-international-inc 5 20210115293 Coatings for Textured 3D-Printed Substrates
+prc-desoto-international-inc 5 20210187922 FREE RADICAL POLYMERIZABLE ADHESION-PROMOTING INTERLAYER COMPOSITIONS AND METHODS OF USE
+prc-desoto-international-inc 5 20210230457 PHOTOCURABLE ADHESION-PROMOTING COMPOSITIONS AND METHODS OF USE
+prc-desoto-international-inc 6 10273391 Delayed curing catalysts for thiol/epoxy reactions
+prc-desoto-international-inc 6 10280348 Low density aerospace compositions and sealants
+prc-desoto-international-inc 6 10351674 Sulfur-containing polymeric particles and compositions
+prc-desoto-international-inc 6 10370561 Urethane/urea-containing bis(alkenyl) ethers, prepolymers prepared using urethane/urea-containing bis(alkenyl) ethers, and uses thereof
+prc-desoto-international-inc 6 10370765 Corrosion inhibiting sol-gel compositions
+prc-desoto-international-inc 6 10435806 Methods for electrolytically depositing pretreatment compositions
+prc-desoto-international-inc 6 10456806 Luminescent application and removal tools
+prc-desoto-international-inc 6 10577507 Alkaline cleaning compositions for metal substrates
+prc-desoto-international-inc 6 10597360 Prepolymers exhibiting rapid development of physical properties
+prc-desoto-international-inc 6 10597565 Hydraulic fluid and fuel resistant sealants
+prc-desoto-international-inc 6 10619053 Solar reflective coating composition
+prc-desoto-international-inc 6 20190169465 ACTINIC RADIATION-CURABLE URETHANE/UREA-CONTAINING AEROSPACE COATINGS AND SEALANTS
+prc-desoto-international-inc 6 20190169752 Systems and Methods for Treating a Metal Substrate
+prc-desoto-international-inc 6 20190177855 Preparation of Treatment Composition and System and Method of Maintaining a Treatment Bath Formed Therefrom
+prc-desoto-international-inc 6 20190316261 Sealing Composition
+prc-desoto-international-inc 6 20190382532 SULFUR-CONTAINING POLY(ALKENYL) ETHERS, PREPOLYMERS INCORPORATING SULFUR-CONTAINING POLY(ALKENYL) ETHERS, AND USES THEREOF
+prc-desoto-international-inc 6 20190389635 FRONT-LOADING ADHESIVE AND SEALANT RETAINING AND DISPENSING SYSTEMS
+prc-desoto-international-inc 6 20200002566 ELECTRODEPOSITABLE COATING COMPOSITION
+prc-desoto-international-inc 6 20200002831 METHODS FOR ELECTROLYTICALLY DEPOSITING PRETREATMENT COMPOSITIONS
+prc-desoto-international-inc 6 20200002832 METHODS FOR ELECTROLYTICALLY DEPOSITING PRETREATMENT COMPOSITIONS
+prc-desoto-international-inc 7 10011751 Phosphine-catalyzed, michael addition-curable sulfur-containing polymer compositions
+prc-desoto-international-inc 7 10047259 Methods for making cured sealants by actinic radiation and related compositions
+prc-desoto-international-inc 7 10053596 Curable film-forming compositions demonstrating increased wet-edge time
+prc-desoto-international-inc 7 10053606 Non-chromate corrosion inhibiting polythioether sealants
+prc-desoto-international-inc 7 10072176 Flexible non-chromate corrosion inhibitive primer
+prc-desoto-international-inc 7 10233369 Methods for making cured sealants by actinic radiation and related compositions
+prc-desoto-international-inc 7 20170369737 URETHANE/UREA-CONTAINING BIS(ALKENYL) ETHERS, PREPOLYMERS PREPARED USING URETHANE/UREA-CONTAINING BIS(ALKENYL) ETHERS, AND USES THEREOF
+prc-desoto-international-inc 7 20190010370 HYDRAULIC FLUID AND FUEL RESISTANT SEALANTS
+prc-desoto-international-inc 7 9540540 Sulfone-containing polythioethers, compositions thereof, and methods of synthesis
+prc-desoto-international-inc 7 9562000 Amino alcohol treatment for sol-gel conversion coatings, substrates including the same, and methods of making the substrates
+prc-desoto-international-inc 7 9580635 Polyurea compositions and methods of use
+prc-desoto-international-inc 7 9611359 Maleimide-terminated sulfur-containing polymers, compositions thereof, and uses thereof
+prc-desoto-international-inc 7 9650552 Energy curable sealants
+prc-desoto-international-inc 7 9683129 Polythioether sealants with extended working time
+prc-desoto-international-inc 7 9725556 Sulfur-containing polyureas and methods of use
+prc-desoto-international-inc 7 9777139 Reactive antioxidants, antioxidant-containing prepolymers, and compositions thereof
+prc-desoto-international-inc 7 9902799 Urethane-modified prepolymers containing pendent alkyl groups, compositions and uses thereof
+prc-desoto-international-inc 7 9920006 Prepolymers exhibiting rapid development of physical properties
+prc-desoto-international-inc 7 9951252 Moisture-curable fuel-resistant sealant systems
+prc-desoto-international-inc 7 9988487 Blocked 1,8-diazabicyclo[5.4.0]undec-7-ene bicarbonate catalyst for aerospace sealants
+prc-desoto-international-inc 8 9181628 Coating/sealant systems, aqueous resinous dispersions, and methods of electrocoating
+prc-desoto-international-inc 8 9260567 Multifunctional sulfur-containing polymers, compositions thereof and methods of use
+prc-desoto-international-inc 8 9303149 Adhesion promoting adducts containing metal ligands, compositions thereof, and uses thereof
+prc-desoto-international-inc 8 9328274 Michael acceptor-terminated urethane-containing fuel resistant prepolymers and compositions thereof
+prc-desoto-international-inc 8 9334403 Moisture-curable urethane-containing fuel resistant prepolymers and compositions thereof
+prc-desoto-international-inc 8 9347134 Corrosion resistant metallate compositions
+prc-desoto-international-inc 8 9365677 Copolymerizable sulfur-containing adhesion promoters and compositions thereof
+prc-desoto-international-inc 8 9365678 Michael addition curing chemistries for sulfur-containing polymer compositions
+prc-desoto-international-inc 8 9382447 Multifunctional sulfur-containing polymers, compositions thereof and methods of use
+prc-desoto-international-inc 8 9382448 Polythioether sealants with enhanced thermal resistance
+prc-desoto-international-inc 8 9382462 Metal ligand-containing prepolymers, methods of synthesis, and compositions thereof
+prc-desoto-international-inc 8 9388280 Michael addition curing chemistries for sulfur-containing polymer compositions
+prc-desoto-international-inc 8 9394405 Michael addition curing chemistries for sulfur-containing polymer compositions employing bis(sulfonyl)alkanols
+prc-desoto-international-inc 8 9422451 Low density fuel resistant sulfur-containing polymer compositions and uses thereof
+prc-desoto-international-inc 8 9422467 Flexible polyamines, flexible amine-terminated adducts, compositions thereof and methods of use
+prc-desoto-international-inc 8 9447808 Nut plate seal caps
+prc-desoto-international-inc 8 9484123 Conductive sealant compositions
+prc-desoto-international-inc 8 9499668 Controlled release amine-catalyzed, Michael addition-curable sulfur-containing polymer compositions
+prc-desoto-international-inc 8 9518197 Cure-on-demand moisture-curable urethane-containing fuel resistant prepolymers and compositions thereof
+prc-desoto-international-inc 8 9533798 Uses of UV-curable polythioether sealants for sealing fasteners and for smoothing surfaces
+the-boeing-company 1 12836210 Apparatus for stamp forming a workpiece and method associated therewith
+the-boeing-company 1 12836492 Systems and methods for automated in-situ swapping of batteries for electric vehicles
+the-boeing-company 1 12836696 Monitoring system for an aircraft horizontal stabilizer trim actuator secondary load path
+the-boeing-company 1 12836708 Stowable and deployable curtain assembly
+the-boeing-company 1 12836744 Systems and methods for controlling an aircraft using dissimilar air data
+the-boeing-company 1 12836757 Methods and apparatus for tail deployment in air launched effects systems
+the-boeing-company 1 12836784 Linkage assembly supporting a material layer that maintains a constant length across a range of motion
+the-boeing-company 1 12837981 Laser line scanner alignment utilizing reference points and a common direction vector
+the-boeing-company 1 12837984 Visual location of aerial vehicles using dynamic aleatoric uncertainty
+the-boeing-company 1 12838323 Laser sensor system with pattern scanning
+the-boeing-company 1 12838331 Wavelength lidar system
+the-boeing-company 1 12839435 Systems and methods for generating integrated models
+the-boeing-company 1 12839480 Machine learning to predict part consumption using flight demographics
+the-boeing-company 1 20260409875 WHEELCHAIR FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 1 20260410965 METHODS AND SYSTEMS FOR MANUFACTURING COMPOSITE STRUCTURES
+the-boeing-company 1 20260410966 METHODS AND SYSTEMS FOR CONSOLIDATING THERMOPLASTIC COMPOSITE WORKPIECES
+the-boeing-company 1 20260411428 SYSTEM AND METHOD FOR USING AN OVERLAY TO INSPECT A BULB DIAMETER OF AN INSTALLED ONE-SIDED FASTENER IN A STRUCTURE
+the-boeing-company 1 20260411946 HIGH TEMPERATURE CAPABLE SILPHENYLENE SILOXANE ELASTOMERS AND METHODS THEREOF
+the-boeing-company 1 20260412782 TEMPORARY FASTENER SYSTEMS
+the-boeing-company 1 20260412824 SYSTEMS AND METHODS FOR CONNECTING CABLES
+the-boeing-company 10 12767355 Methods of characterizing bondline integrity of structural assemblies, methods of establishing reduced proof pressure differentials for proof testing a structural assembly that includes a bondline, methods of proof testing a structural assembly, and acoustic evaluation systems
+the-boeing-company 10 12768300 Cellular core for aircraft acoustic panel and method of manufacture
+the-boeing-company 10 12768688 Environmental monitoring system and method for real time monitoring of environmental parameters in a structure
+the-boeing-company 10 12770241 Cable wire insertion depth monitoring
+the-boeing-company 10 12770357 Image processing method and image processing apparatus for recognizing target object
+the-boeing-company 10 12770373 Method and system for generating a detector for process monitoring
+the-boeing-company 10 12770521 Mobile ground-marking safety indicia from aircraft and method
+the-boeing-company 10 12774090 Barrier system and method for a cargo compartment of an aircraft
+the-boeing-company 10 12774106 Power system for a flight vehicle
+the-boeing-company 10 12774111 Top-fuselage mounted cryogenic tank
+the-boeing-company 10 12774114 Stacked satellite assemblies and related methods
+the-boeing-company 10 12774986 Systems, methods, and apparatus for determining AC losses in superconductors
+the-boeing-company 10 12775264 Systems and methods for fabricating double-contoured shims
+the-boeing-company 10 12775759 Systems and methods for configuring fire extinguishers within a compartment
+the-boeing-company 10 12776635 Electrical strike dissipation
+the-boeing-company 10 20260327362 ANTIPATHOGENIC POLYMERS
+the-boeing-company 10 20260327385 SYSTEMS AND METHODS FOR CURING POLYMER MATERIALS
+the-boeing-company 10 20260329295 AIRCRAFT EMISSIONS PREDICTION SYSTEM AND METHOD
+the-boeing-company 10 D1155583 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 10 D1155599 Display screen or portion thereof with graphical user interface
+the-boeing-company 11 12759124 Systems, apparatuses, and methods for installing a temporary fastener in an assembly
+the-boeing-company 11 12759712 Aircraft ice accretion detection based on measuring density
+the-boeing-company 11 12759715 Structure for transferring a lateral load of an engine pylon to an aircraft wing
+the-boeing-company 11 12760759 Methods of increasing electromagnetic conduction within a structural joint assembly
+the-boeing-company 11 12762726 RGBD-based neural network and training for pose estimation
+the-boeing-company 11 12762966 Sensing system with multi-sensor fusion
+the-boeing-company 11 12766549 Chemical reactivation method to adhere coatings directly to metal surfaces
+the-boeing-company 11 12766683 Fastener tools and methods
+the-boeing-company 11 12766896 Systems and methods for docking vehicles for towing
+the-boeing-company 11 12766949 Composite tanks for reusable launch vehicles and methods of fabricating thereof
+the-boeing-company 11 12767333 Universal strongback for an internal cabin of a vehicle
+the-boeing-company 11 12768050 Methods for manufacturing cold sprayed powder metallurgy preform
+the-boeing-company 11 12768652 Aircraft flight control using subpixel localization
+the-boeing-company 11 20260316114 APPLICATOR TOOLS, METHODS AND SYSTEMS FOR COATING A BORE
+the-boeing-company 11 20260316406 METHODS AND AUTOMATED SYSTEMS FOR LAYUP AND ANALYSIS OF COMPOSITE MATERIALS DURING FABRICATION OF COMPOSITE WORKPIECES
+the-boeing-company 11 20260316410 METHODS AND AUTOMATED SYSTEMS FOR LAYUP AND ANALYSIS OF COMPOSITE MATERIALS DURING FABRICATION OF COMPOSITE WORKPIECES
+the-boeing-company 11 20260316956 LEADING EDGE PROTECTION SYSTEM AND METHOD FOR COMPOSITE STRUCTURES OF AIR VEHICLES
+the-boeing-company 11 20260318552 AIR PURIFICATION AND MANAGEMENT SYSTEM FOR BUILDINGS AND METHOD
+the-boeing-company 11 20260319478 METHODS AND AUTOMATED SYSTEMS FOR ANALYSIS AND PROCESS CONTROL DURING FABRICATION OF WORKPIECES
+the-boeing-company 11 20260321146 Autonomous Aerial Refueling Receiver (A2R2) Mission State Management
+the-boeing-company 12 12759101 Systems and methods for removing a cap seal from a fastener
+the-boeing-company 12 12759248 Methods for manufacturing hat-stiffened structures
+the-boeing-company 12 12759690 Vehicle cabin sidewall-to-floor coupling assembly and method of assembly
+the-boeing-company 12 12759692 System and method for supporting a leading edge of a wing of an aircraft
+the-boeing-company 12 12759715 Structure for transferring a lateral load of an engine pylon to an aircraft wing
+the-boeing-company 12 12759730 Coordinated end effector attachment of fasteners to aircraft structure
+the-boeing-company 12 12759731 Adjustment apparatus for precision alignment between aircraft components
+the-boeing-company 12 12759860 Pre-warmed potable water system and method for aircraft galley appliance water heater
+the-boeing-company 12 12760195 Phosphor-containing inks for disinfection and improving photostability of synthetic polymers
+the-boeing-company 12 12760209 Sandwich structures including hybrid adhesives and methods thereof
+the-boeing-company 12 12760799 Pneumatic valves, pneumatic apparatuses, and methods for controlling pneumatic flow
+the-boeing-company 12 12761129 Hydraulic dissolved air measurement system and method
+the-boeing-company 12 12761239 Aircraft laser system with a corrective optical device
+the-boeing-company 12 12761292 Systems and methods for automatic magnetic variation detection
+the-boeing-company 12 12762299 Generating a model to satisfy a region constraint using a quadratic objective function
+the-boeing-company 12 12762300 Methods for developing path plans for rollout compaction of composite plies during composite manufacturing
+the-boeing-company 12 12762303 Process for identifying and implementing additive manufacturing evacuation gas flow improvements
+the-boeing-company 12 12762674 Intensity thresholding-based image modification for computer vision
+the-boeing-company 12 12763381 Li-ion battery high voltage distribution system architecture
+the-boeing-company 12 12764292 Blanket transistor array for electrophoretic coatings and methods thereof
+the-boeing-company 13 12752407 Fastener removal tools and methods
+the-boeing-company 13 12752502 Methods of repairing a contoured composite structure and making a repair tool
+the-boeing-company 13 12752904 Hinge mechanisms for a door of a fuselage of an aircraft, doors for a fuselage of an aircraft, aircraft that include the doors, and related methods
+the-boeing-company 13 12752913 System for providing buoyancy for a vehicle on a body of water
+the-boeing-company 13 12752931 Translating barrier for an aircraft
+the-boeing-company 13 12753314 Co-curable and co-cured UV/visible light-resistant lightning strike protection material for composite material assemblies
+the-boeing-company 13 12753786 Fastener for use with ultraviolet light sensitive adhesive
+the-boeing-company 13 12754006 Measuring apparatus for angularly adjustable support tool indexes and related methods
+the-boeing-company 13 12754201 Systems and methods for estimating a speed of a vehicle
+the-boeing-company 13 12755637 Pilot cognitive inference system and method
+the-boeing-company 13 12757299 Induced eddy current heating apparatuses and associated methods
+the-boeing-company 13 12762844 Method and system for generating a detector for process monitoring
+the-boeing-company 13 12762961 Method of generating convective weather avoidance strategy for terminal flight
+the-boeing-company 13 12763511 Cable connector assembly
+the-boeing-company 13 20260296645 LAVATORY SYSTEM FOR AN INTERNAL CABIN OF A VEHICLE
+the-boeing-company 13 20260298792 APPARATUS AND METHOD FOR DETECTION OF CONTAMINANTS WITHIN FLUID-FILLED INERTIAL SENSORS
+the-boeing-company 13 20260307268 APPARATUSES, SYSTEMS, AND METHODS FOR PROCESSING A WORKPIECE
+the-boeing-company 13 20260311600 TRAJECTORY-BASED OPERATIONS FLIGHT PLAN SUBMISSION SYSTEMS AND METHODS
+the-boeing-company 13 20260311603 METHODS AND SYSTEMS FOR PREVENTING WRONG SURFACE EVENTS
+the-boeing-company 13 20260311620 MULTI-LAYERED ELECTRICAL DISPLAY ASSEMBLIES
+the-boeing-company 14 12746593 Radial forging for the manufacture of ball screw actuator shafts
+the-boeing-company 14 12746731 Composite forming
+the-boeing-company 14 12746739 Smooth surface hybrid composites
+the-boeing-company 14 12747030 Support pin assembly, support system, and method for the same
+the-boeing-company 14 12747036 Methods and apparatus for multi-axis precision manipulation
+the-boeing-company 14 12747075 Systems and methods for indicating tampering of a container
+the-boeing-company 14 12748078 Carbon nanotube acoustic lens for underwater high intensity acoustic delivery
+the-boeing-company 14 12748899 Electromagnetic effects analysis on a structural section of an aircraft
+the-boeing-company 14 12748968 Method for training aircraft control agent
+the-boeing-company 14 12749172 Visual systems and statistical methods for non-destructively evaluating component parts
+the-boeing-company 14 12749239 Computing contour map using topological cases and classifier cases
+the-boeing-company 14 12749291 Techniques for image segmentation using object detection
+the-boeing-company 14 12749294 AI based defect detection for non-destructive inspection
+the-boeing-company 14 12749408 Light signal digital enhancement for widening pool of potential pilots
+the-boeing-company 14 12751093 Use of a low bandgap absorber region in a laser power converter
+the-boeing-company 14 20260294705 TRANSFER SYSTEM FOR A LAVATORY WITHIN AN INTERNAL CABIN OF A VEHICLE
+the-boeing-company 14 20260295974 SMOOTH SURFACE HYBRID COMPOSITES
+the-boeing-company 14 20260296676 SYSTEMS AND METHODS FOR REMOTELY INSPECTING AIRCRAFT
+the-boeing-company 14 20260299766 SYSTEMS AND METHODS FOR CONTROLLING A GRAPHICAL USER INTERFACE OF A VEHICLE MANAGEMENT SYSTEM
+the-boeing-company 14 20260304965 SOLAR CELL DESIGN FOR IMPROVED PERFORMANCE AT LOW TEMPERATURE
+the-boeing-company 15 12734771 Systems and methods for locally curing composite structures
+the-boeing-company 15 12741386 Electroadhesive pads, electroadhesive end effectors, and methods of producing the same
+the-boeing-company 15 12741459 Multi-ply lamination system
+the-boeing-company 15 12741754 Systems and methods for testing flight control surface actuators of aerial refueling booms
+the-boeing-company 15 12742078 Surface treatment for aluminum alloys
+the-boeing-company 15 12742646 Global cooling via aircraft
+the-boeing-company 15 12742700 Method and apparatus for testing vent caps
+the-boeing-company 15 12742711 Systems and methods for material testing and material testpieces
+the-boeing-company 15 12742726 Beam profiler certification and calibration
+the-boeing-company 15 12743102 Aircraft flight path noise reduction
+the-boeing-company 15 12743563 Systems and methods for multi-conditional battery configuration
+the-boeing-company 15 12747016 Hybrid thermoset and thermoplastic composite airplane wings employing thermoplastic co-bonding
+the-boeing-company 15 12749034 Machine learning to predict part consumption using flight demographics
+the-boeing-company 15 20260273871 METHODS AND SYSTEMS FOR REINFORCING ADDITIVELY MANUFACTURED STRUCTURES AND FIBER-REINFORCED ADDITIVELY MANUFACTURED STRUCTURES
+the-boeing-company 15 20260274418 CONVERTIBLE LAVATORY SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF A VEHICLE
+the-boeing-company 15 20260275116 ADHESION PROMOTER FOR COMPOSITES AND METHODS THEREOF
+the-boeing-company 15 20260276043 TRANSMISSION ASSEMBLIES WITH OVERRUNNING CLUTCH AND ASSOCIATED SYSTEMS AND METHODS
+the-boeing-company 15 20260276499 DEVICES AND METHODS FOR ANALYSIS OF MECHANICAL AND THERMAL LOADING OF STRUCTURES, AND METHODS FOR IMPROVING DESIGN PROCESSES FOR COMPONENTS OF SUCH STRUCTURES
+the-boeing-company 15 20260277421 SYSTEM AND METHOD FOR PERFORMING A CHEMICAL SUSTAINABILITY ASSESSMENT
+the-boeing-company 15 20260293325 POWER ROUTING MODULE WITH A SWITCHING MATRIX FOR A SOLAR CELL ARRAY
+the-boeing-company 16 12734760 Methods and systems for modeling apertures for additive manufacturing
+the-boeing-company 16 12734764 Method and apparatus for bonding stringers to a fuselage skin
+the-boeing-company 16 12734768 Composite pressure hull and methods of forming
+the-boeing-company 16 12734769 Curing tool assemblies, methods and systems for composite manufacturing
+the-boeing-company 16 12735131 Apparatus and methods for assembling structures
+the-boeing-company 16 12735173 Apparatuses and methods for flight control surfaces
+the-boeing-company 16 12735179 Fan apparatus with lift fan and louvered cover
+the-boeing-company 16 12735193 Systems and methods for determining a phase of flight of an aircraft
+the-boeing-company 16 12735196 Air mobility system
+the-boeing-company 16 12736095 Transmission assemblies with overrunning clutch and associated systems and methods
+the-boeing-company 16 12736678 Metrology supported tomography system and methods of use
+the-boeing-company 16 12736947 Operator assist tool cart
+the-boeing-company 16 12736963 Repair of structures using unmanned aerial vehicles
+the-boeing-company 16 12737597 Methods and apparatus to identify, classify, and edit artificial spikes in cruise guide indicator signal data
+the-boeing-company 16 20260263650 SPRAY MECHANISM FOR SANITIZING AN AIRCRAFT
+the-boeing-company 16 20260264352 LIGNIN-BASED ELECTRICALLY CONDUCTIVE LAYER FOR STRUCTURAL HEALTH MONITORING AND SELF-REPAIR OF BONDED JOINTS
+the-boeing-company 16 20260264838 ROTARY ACTUATOR-LOCKABLE HINGE DEVICE
+the-boeing-company 16 20260264882 SYSTEM AND METHOD FOR CONDITIONAL PREDICTIVE MAINTENANCE USING SURROGATE MODELING
+the-boeing-company 16 20260264883 SYSTEMS AND METHODS FOR PREDICTIVE MAINTENANCE USING FEDERATED SURROGATE MODELS AND LARGE LANGUAGE MODELS
+the-boeing-company 16 20260269105 WIRE HARNESS ASSEMBLY SYSTEMS AND METHODS
+the-boeing-company 17 12728439 Applicator head for coating application and associated system and method
+the-boeing-company 17 12728458 System and method for additively manufacturing an object
+the-boeing-company 17 12728511 Grommet installation tool
+the-boeing-company 17 12729010 Systems and methods for calculating refueling tanker boom 3D position for aerial refueling
+the-boeing-company 17 12729013 Height adjustment devices, systems including the same, and methods for creating vertical clearance between wings of adjacent aircraft
+the-boeing-company 17 12729021 Aeronautical obstacle knowledge network
+the-boeing-company 17 12729022 Vertical air vehicle takeoff and landing stabilization apparatuses, systems, and methods
+the-boeing-company 17 12729917 Movable heat pipe heat sink device configured to move into and out of contact with an apparatus
+the-boeing-company 17 12730045 Sustained load fixture and methods of placing a specimen in tension
+the-boeing-company 17 12730125 Wheel speed transducer test adapter
+the-boeing-company 17 12731377 Generating training data set for image classification machine learning model
+the-boeing-company 17 12731945 Access control assembly, system, and method for controlling access to a plug end of a power plug assembly
+the-boeing-company 17 12732285 Combined radio altimeter and doppler radar with surface-mountable antenna array and loop-back calibration
+the-boeing-company 17 12732401 Digital pulse-position noise shift keying to communicate information
+the-boeing-company 17 20260257797 SYSTEM AND METHOD FOR RESTRAINING A GALLEY CART WITHIN AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 17 20260257812 HIGH-CAPACITY DYNAMIC VERTIPORT
+the-boeing-company 17 20260259189 SYSTEM AND METHOD FOR TESTING A PAINTED SURFACE OF A STRUCTURE
+the-boeing-company 17 D1146761 Stowage bin for an internal cabin of a vehicle
+the-boeing-company 17 D1147023 Display screen or portion thereof with graphical user interface
+the-boeing-company 17 D1147024 Display screen or portion thereof with graphical user interface
+the-boeing-company 18 12722768 Nose-tip assembly for hypersonic and high-speed vehicles
+the-boeing-company 18 12722782 Payload lift apparatus for vehicles
+the-boeing-company 18 12722792 Engine nacelle inlet having a roughened turbulator surface
+the-boeing-company 18 12723381 Water leak detection systems and methods for an internal cabin of a vehicle
+the-boeing-company 18 12723630 No-back brake having a limited authority damper
+the-boeing-company 18 12723950 Lightning swept stroke simulator devices and methods
+the-boeing-company 18 12723980 Microspot reflectometer
+the-boeing-company 18 12725528 Selecting altitude changing phase routes for aircraft
+the-boeing-company 18 12725529 Automated runway incursion alert
+the-boeing-company 18 12726272 Laser scanning for spatial acquisition of a satellite receiver
+the-boeing-company 18 12726412 Primary orchestrator for continuous integration system
+the-boeing-company 18 20260249561 PORTABLE CONDUCTION WELDING APPARATUS, SYSTEM, AND METHOD FOR CONDUCTION WELDING OF THERMOPLASTIC COMPOSITE PARTS
+the-boeing-company 18 20260249585 SYSTEMS AND METHODS FOR FORMING A COMPOSITE LAYERED ASSEMBLY INCLUDING A NON-WOVEN CARBON FIBER MATERIAL
+the-boeing-company 18 20260249996 SYSTEMS AND METHODS FOR CONTROLLING A WASTE FLAP LEADING INTO A WASTE CONTAINER WITHIN A LAVATORY OF AN AIRCRAFT
+the-boeing-company 18 20260250516 ADHESION PROMOTER COMPOSITIONS CONTAINING BORON AND METHODS THEREOF
+the-boeing-company 18 20260252072 SYSTEMS AND METHODS FOR DETECTING AND CLASSIFYING DEFECTS OF TOOLS
+the-boeing-company 18 20260253501 INTEGRATED SYSTEM-WIDE CONTINGENCY MANAGEMENT SYSTEM
+the-boeing-company 18 20260257798 SYSTEM AND METHOD FOR PROVIDING EFFICIENTLY CONDITIONED AIR TO AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 18 20260259573 UNCREWED VEHICLE AUTONOMY MODE MANAGEMENT
+the-boeing-company 18 20260259943 SYSTEMS AND METHODS FOR AUTOMATICALLY HYPERLINKING TECHNICAL DOCUMENTATION FOR WORK INSTRUCTIONS
+the-boeing-company 19 12709395 System and method for securing a seat assembly to seat tracks within an internal cabin of a vehicle
+the-boeing-company 19 12713713 Space solar cell array with custom voltage
+the-boeing-company 19 12715181 Scrolls that vacuum secure objects to complex surfaces
+the-boeing-company 19 12715391 Methods and apparatus for verifying cabin and flight deck security
+the-boeing-company 19 12715602 Configuration for a LH2 fuel cell aircraft with distributed systems
+the-boeing-company 19 12715618 Systems, apparatus, and methods for momentum management for a spacecraft
+the-boeing-company 19 12716394 Method of nacelle air heat exchanger integration for a hydrogen fueled fuel cell powered aircraft
+the-boeing-company 19 12716503 Sealing assembly having a primary and a secondary seal
+the-boeing-company 19 12717985 Relevance propagation of information in model analysis
+the-boeing-company 19 12718089 Mitigating effects of damage to neural networks
+the-boeing-company 19 12718118 Model-based functional hazard assessment (FHA)
+the-boeing-company 19 12718396 Aviation document target area extraction system and method
+the-boeing-company 19 12719536 Hosted payload operations with secured independent communications utilizing a multi-frequency host in-band ground antenna
+the-boeing-company 19 20260241578 ROBOT-ASSISTED TOOL SYSTEMS AND METHODS
+the-boeing-company 19 20260243572 AERIAL VEHICLE TRACKING USING DYNAMIC ALEATORIC UNCERTAINTY
+the-boeing-company 19 20260245773 WIRE AUTOMATION SYSTEMS, JIG BOARDS FOR WIRE AUTOMATION SYSTEMS, AND METHODS FOR ASSEMBLING ELECTRICAL RACEWAYS
+the-boeing-company 19 20260246246 HOLDERS, SYSTEMS, AND METHODS FOR ASSEMBLING BUNDLES
+the-boeing-company 19 20260249562 ADHESIVE APPLICATION SYSTEMS AND METHODS FOR USE WITH ADHESIVES
+the-boeing-company 19 20260251282 SYSTEMS AND METHODS FOR ILLUMINATING A SURFACE
+the-boeing-company 19 20260251402 METHOD OF MAKING AND A METHOD OF USING A THERMAL TRANSFER BLANKET SYSTEM
+the-boeing-company 2 12828710 Portable conduction welding apparatus, system, and method for conduction welding of thermoplastic composite parts
+the-boeing-company 2 12829258 Approach monitor system for an aircraft
+the-boeing-company 2 12830697 Systems and methods for sensing level of liquid within a container
+the-boeing-company 2 12830714 Multi-spectral reference for multi-sensor calibration
+the-boeing-company 2 12830812 Methods and apparatus for moisture characterization
+the-boeing-company 2 12832343 High accuracy global co-calibration of arrayed area scanning cameras under relative motion
+the-boeing-company 2 12833066 Combined radio altimeter and doppler radar with surface-mountable antenna array
+the-boeing-company 2 12833482 Position and motion modulation to communicate information
+the-boeing-company 2 12838020 Thermally isolated sensor mount for cryogenic or high temperature applications
+the-boeing-company 2 12840379 Radio frequency reflector, antenna system, and method for manufacturing a radio frequency reflector
+the-boeing-company 2 20260393933 METHOD FOR MANUFACTURING LOW-COST ADDITIVELY MANUFACTURED COMPONENTS
+the-boeing-company 2 20260393994 SYSTEMS AND METHODS FOR TIGHTENING THREADED FASTENERS
+the-boeing-company 2 20260397310 SYSTEMS AND METHODS FOR EVALUATING LARGE LANGUAGE MODELS
+the-boeing-company 2 20260398010 MAINTENANCE SYSTEM AND METHOD
+the-boeing-company 2 20260398515 SYSTEMS AND METHODS FOR MONITORING COMMUNICATIONS TO IMPROVE SITUATIONAL AWARENESS FOR PILOTS OF AIRCRAFT
+the-boeing-company 2 20260398521 SENSING SYSTEM WITH MULTI-SENSOR FUSION
+the-boeing-company 2 20260402959 COMPOSITE MANUFACTURING METHODS AND SYSTEMS
+the-boeing-company 2 20260403358 MULTI-LAYERED SEATBACK TRAY TABLE ASSEMBLY AND METHOD FOR PROVIDING THE SAME
+the-boeing-company 2 20260403399 REPAIR OF STRUCTURES USING UNMANNED AERIAL VEHICLES
+the-boeing-company 2 20260406665 OPERATOR FIELD OF VIEW DISPLAY
+the-boeing-company 20 12708683 Surface disinfection with PRdoped inorganic phosphors
+the-boeing-company 20 12708972 System and method for post-cure processing of a composite workpiece
+the-boeing-company 20 12709384 Systems and methods for monitoring a gear retract braking load alleviation system
+the-boeing-company 20 12709392 Stowage bin assemblies having electronic front panels
+the-boeing-company 20 12709396 Air diffuser and construction method thereof
+the-boeing-company 20 12709413 Apparatus and methods for installation of optical solar reflectors
+the-boeing-company 20 12709493 Pick-and-place system and method
+the-boeing-company 20 12709792 Metal matrix composite tape fabrication, braiding, and consolidation to form metal matrix composite parts
+the-boeing-company 20 12709940 Door assembly with an engagement mechanism
+the-boeing-company 20 12710140 Cryogenic tank support system
+the-boeing-company 20 12710193 Self-muffling acoustic duct assembly for noise attenuation in a vehicle and method of using the same
+the-boeing-company 20 12710310 Nanowire avalanche photodetector
+the-boeing-company 20 12710400 Delay line and method for ultrasonic inspection of a workpiece
+the-boeing-company 20 12710472 Diagnostic device
+the-boeing-company 20 12711591 Automatic cable wire insertion verification
+the-boeing-company 20 12711716 Augmented reality system and method
+the-boeing-company 20 12712223 Battery temperature regulation system
+the-boeing-company 20 12713713 Space solar cell array with custom voltage
+the-boeing-company 20 20260233261 SYSTEM AND METHOD FOR CLEANING WORKPIECES USING MULTIPHASIC LIQUIDS
+the-boeing-company 20 20260233842 CONVERTIBLE OVERHEAD CREW REST SYSTEM FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 21 12702723 Ultraviolet light sanitizing systems and methods
+the-boeing-company 21 12703028 Debris collection assembly
+the-boeing-company 21 12703103 System and method for controlling operation of a robot
+the-boeing-company 21 12703127 Method and apparatus for uniform UV curing of resin parts having irregular surfaces
+the-boeing-company 21 12703159 Forming systems and methods for forming an elongate charge of composite material
+the-boeing-company 21 12703464 Methods and apparatus for relative guidance of watercraft
+the-boeing-company 21 12703475 System for attaching heat generating equipment to an exterior of an aircraft
+the-boeing-company 21 12703476 Methods and systems for airfoil prognostics using physics-informed machine learning
+the-boeing-company 21 12703486 Venting systems and methods for an internal cabin of an aircraft
+the-boeing-company 21 12703801 Corrosion inhibition coatings with thiirane crosslinkers and methods thereof
+the-boeing-company 21 12704178 Molded seal boots, sealed structures, and methods for sealing
+the-boeing-company 21 12704352 Aircraft weapons pod including rail launcher
+the-boeing-company 21 12704446 Power circulating test systems and methods for wear testing
+the-boeing-company 21 12704494 System and method for inspecting components fabricated using a powder metallurgy process
+the-boeing-company 21 12704839 Predictive modeling of aircraft dynamics
+the-boeing-company 21 12704847 Systems and methods for determining emergency escape paths for aircraft
+the-boeing-company 21 12705722 Real time inconsistency detection during composite material manufacturing
+the-boeing-company 21 12705993 Nonuniform laser beam scan based flight path clearing system
+the-boeing-company 21 12706377 Systems, apparatus, and methods for calibration of satellite communication antennas
+the-boeing-company 21 20260233862 SYSTEMS AND METHODS FOR COMBINED CONTROL MOMENT GYROSCOPE AND THRUSTER CONTROL
+the-boeing-company 22 12697790 Processing of composites with partial plies
+the-boeing-company 22 12698078 Flight control system with haptic feedback and associated systems and methods
+the-boeing-company 22 12698086 Aircraft with overwing engine position
+the-boeing-company 22 12698092 System and method for breakaway during air-to-air refueling
+the-boeing-company 22 12698095 Systems and methods for estimating a fuel level for a flight of an aircraft
+the-boeing-company 22 12698098 Systems and methods for inspecting aircraft
+the-boeing-company 22 12698406 Compositions and methods for deposition of ultrathin nanoparticle films
+the-boeing-company 22 12698745 Blocker door equipped with large cavity acoustic structure
+the-boeing-company 22 12699039 Flexural corrosion machine advance model
+the-boeing-company 22 12699056 Unconsolidated composite material component verification via non-contact chemical sensing
+the-boeing-company 22 12699185 Laser vehicle speed detection system
+the-boeing-company 22 12699819 Methods and system for determining fiber placement start locations for manufacturing a laminated composite component
+the-boeing-company 22 12700102 Method and system for ply boundary detection
+the-boeing-company 22 12700323 Real-time generation of unique identifiers for flight objects
+the-boeing-company 22 12700324 System and method for monitoring aircraft movements while aground
+the-boeing-company 22 12700677 Wideband directional monopole antenna
+the-boeing-company 22 20260225711 LANDING GEAR ASSEMBLIES, ROTORCRAFT AND ROTORCRAFT METHODS
+the-boeing-company 22 20260228039 ALERTING SYSTEM FOR HIGHLY AUTOMATED m:N AERIAL VEHICLE OPERATIONS
+the-boeing-company 22 D1139370 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 22 D1139372 Display screen or portion thereof with graphical user interface
+the-boeing-company 23 12691610 Reusable expandable media with flexible skin for composite manufacturing and methods thereof
+the-boeing-company 23 12691632 Systems and methods for applying a tactile textured substrate to a surface of a structure
+the-boeing-company 23 12691918 Coupling systems and methods for carts
+the-boeing-company 23 12691993 Insulation blanket assemblies and methods
+the-boeing-company 23 12692006 Ice protection coating and bonding methods thereof
+the-boeing-company 23 12692014 Aircraft compartment overheat indicator, system, and method
+the-boeing-company 23 12692025 Simulator box for aircraft oxygen system and associated system and method
+the-boeing-company 23 12692960 Mitigation of vibration in pipe systems
+the-boeing-company 23 12693110 Non-contact automated measurement for interface gaps
+the-boeing-company 23 12694795 Systems and methods for confirming identity and location of an aircraft within an airspace
+the-boeing-company 23 12695991 Automated foreign object debris detection system using generative AI
+the-boeing-company 23 12696550 Power routing module with a switching matrix for a solar cell array
+the-boeing-company 23 12697734 Image-based guidance for robotic wire pickup
+the-boeing-company 23 12698655 Door latch with worm gear
+the-boeing-company 23 12700315 Aircraft modular data collection platform
+the-boeing-company 23 12700320 Runway incursion detection
+the-boeing-company 23 12700681 Accelerated satellite acquisition scheme
+the-boeing-company 23 20260217069 SYSTEMS AND METHODS FOR COUPLING A PART-CONVEYING CART TO A POWERED VEHICLE
+the-boeing-company 23 20260218843 HOLDING SYSTEM AND METHOD FOR A BUCKET CONFIGURED TO RECEIVE EPOXY FROM AN ADHESIVE METER MIX MACHINE
+the-boeing-company 23 20260223464 PREFABRICATED CONDUCTORS ON A SUBSTRATE TO FACILITATE CORNER CONNECTIONS FOR A SOLAR CELL ARRAY
+the-boeing-company 24 12686031 Applicator tools, methods and systems for coating a bore
+the-boeing-company 24 12686181 Induction welding of composite structures
+the-boeing-company 24 12686486 Panel assembly for converting passenger aircraft to cargo aircraft
+the-boeing-company 24 12686755 Cure promoter compositions and methods for the same
+the-boeing-company 24 12687156 Accumulator for prevention of hydraulic pump cavitation
+the-boeing-company 24 12687344 Pumped two-phase cooling of aircraft electronics
+the-boeing-company 24 12688951 Retaining fixtures and systems for making wire harnesses
+the-boeing-company 24 12691497 Methods of precisely regulating a process gas flow through a process chamber of an additive manufacturing system and additive manufacturing systems that perform the methods
+the-boeing-company 24 12691506 Rotating cutting tool with a heat pipe
+the-boeing-company 24 12691644 Apparatuses, tacking sticks, and systems for tacking workpieces in composite manufacturing and methods associated therewith
+the-boeing-company 24 12691991 Structural shape mode influencers
+the-boeing-company 24 12692004 Interchangeable air distribution coupling interface for an internal cabin of a vehicle
+the-boeing-company 24 12692013 Systems and methods for assessing fatigue of pilot of aircraft
+the-boeing-company 24 12692015 Visual perception augmentation system
+the-boeing-company 24 12692884 Fastener systems and methods for joining multiple substrates of workpiece
+the-boeing-company 24 20260208403 SYSTEMS AND METHODS FOR PROCESSING MATERIALS USING EXPANDABLE TOOLING
+the-boeing-company 24 20260208451 PORTABLE FABRICATION SYSTEMS AND METHODS USING EXPANDABLE TOOLING
+the-boeing-company 24 20260210420 FRICTION DAMPERS AND FRICTION DAMPING METHODS
+the-boeing-company 24 20260210811 DETERMINING THE CONDITION OF MOVING PARTS OF AIRCRAFT
+the-boeing-company 24 20260212767 SYSTEM AND METHOD FOR IDENTIFYING OBSTACLES IN RELATION TO AN AIRCRAFT
+the-boeing-company 25 12678100 Patient monitoring patch
+the-boeing-company 25 12679050 Vacuum bag sealing system
+the-boeing-company 25 12679981 Adhesion promoter compositions to eliminate substrate preparation and methods for the same
+the-boeing-company 25 12680828 Methods and apparatus for navigation with point mass filters
+the-boeing-company 25 12681178 Optical dual frequency shift laser vehicle speed detection system
+the-boeing-company 25 12682324 Intelligent service request submittal system
+the-boeing-company 25 12686182 Multifunctional pressure pads for induction welding
+the-boeing-company 25 12686485 Composite fuselage barrel with improved EME protection and method of making thereof
+the-boeing-company 25 12686510 Repair of structures using unmanned aerial vehicles
+the-boeing-company 25 12686602 Systems and methods for detecting individuals on or witihin a lift platform of a lift system
+the-boeing-company 25 12687136 Systems and methods for cooling an inner wall of a thrust reverser of an engine of an aircraft
+the-boeing-company 25 12687505 Radiographic inspection of mechanical fasteners
+the-boeing-company 25 12687524 Systems and methods for assessing operational integrity of ultrasonic transducers
+the-boeing-company 25 12687583 Multi-module battery system testing
+the-boeing-company 25 12689134 Ultra-wideband sierpinski antenna assembly
+the-boeing-company 25 12689193 Methods and apparatus for routing wires of pre-assembled wire harness on form board
+the-boeing-company 25 12689194 Raceway assembly for cables
+the-boeing-company 25 20260204983 SYSTEMS AND METHODS FOR HARVESTING ENERGY FROM A FLUSH CYCLE OF A TOILET
+the-boeing-company 25 D1135936 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 25 D1135940 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 26 12673372 Transpirational cooling panel
+the-boeing-company 26 12675114 Methods and apparatus for subterranean marker guidance
+the-boeing-company 26 12675620 Method and system for determining ply-by-ply damage in a composite structure
+the-boeing-company 26 12675909 Aerial refueling systems and methods
+the-boeing-company 26 12676069 Leg type entry on flight management system
+the-boeing-company 26 12676075 Automated runway occupied alert
+the-boeing-company 26 12676080 Master data model for aviation training
+the-boeing-company 26 12676680 Digital amplitude noise shift keying to communicate information
+the-boeing-company 26 12676867 Secure classical optical communication using quantum techniques
+the-boeing-company 26 12678965 Robotic wire insertion using connector segmentation
+the-boeing-company 26 12679038 System and method for assessing the ability to remove loose powder from an additively manufacturable article
+the-boeing-company 26 12680623 Check valve having a state indication system
+the-boeing-company 26 12681120 Beacon-based approach guidance system
+the-boeing-company 26 12681482 Adaptive detect and avoid system with integrity monitoring
+the-boeing-company 26 12682383 Auto create a space reservation for a customer configuration layout
+the-boeing-company 26 12683675 Airborne satellite connectivity system
+the-boeing-company 26 12684877 Solar cell structures for improved current generation and collection
+the-boeing-company 26 D1132840 Stowage bin
+the-boeing-company 26 D1132841 Stowage bin
+the-boeing-company 26 RE50945 Utility fixture for creating a distributed utility network
+the-boeing-company 27 12668038 Sphere-based structural core layer and method for use in aircraft
+the-boeing-company 27 12668371 Aerospace turbomachine adaptive machine learning controls with health monitoring capability
+the-boeing-company 27 12668372 Systems, methods, and apparatus for monitoring life vests on aircraft
+the-boeing-company 27 12669085 Non-recuperated supercritical carbon-dioxide Brayton cycle heating for liquid natural gas-powered engines
+the-boeing-company 27 12669308 Target tracking apparatus and associated systems methods
+the-boeing-company 27 12669444 System and method of inspecting a surface
+the-boeing-company 27 12669556 Diagnostic apparatus
+the-boeing-company 27 12670403 Classifier with outlier detection algorithm
+the-boeing-company 27 12670580 Systems, apparatuses, and methods for inspecting inner surfaces of holes using pixel-intensity analysis
+the-boeing-company 27 12670796 Systems and methods for providing information within an aircraft communications addressing and reporting system (ACARS) message to a communication device
+the-boeing-company 27 12671340 DC-to-DC converters and methods for determining outputs of the same
+the-boeing-company 27 12671393 Circuits and apparatus for delivering a constant-current pulse with stability compensation into low impedance pyrotechnic loads
+the-boeing-company 27 12673763 Fastening system for aircraft structures
+the-boeing-company 27 12676074 Methods and systems for preventing wrong surface events
+the-boeing-company 27 12676422 Antenna assembly with adjustable gain lens
+the-boeing-company 27 20260177259 AIRFLOW SYSTEM FOR A BUILDING AND METHOD OF USING THE SAME TO PROVIDE CONTAMINATION MITIGATION FOR OCCUPANTS OF THE BUILDING
+the-boeing-company 27 20260177326 PANELS WITH INTEGRAL THERMAL CONTROL AND METHODS
+the-boeing-company 27 20260177849 DIMMABLE WINDOW SYSTEMS FOR AN AIRCRAFT
+the-boeing-company 27 20260180865 DETERMINATION OF ONE OR MORE MAXIMAL CLIQUES IN AN UPDATED CONNECTIVITY GRAPH
+the-boeing-company 27 20260184886 THERMOPLASTIC COMPOSITION, CONSOLIDATED LAMINATE STRUCTURE, AND METHOD FOR MANUFACTURING THEREOF
+the-boeing-company 28 12656400 Battery real-time internal short circuit detection
+the-boeing-company 28 12657448 Neuromorphic architectures, actuators, and related methods
+the-boeing-company 28 12661829 Transverse tensioning system and method for continuous compression molding of a stack of plies
+the-boeing-company 28 12661855 Blade stringer forming methods and tooling
+the-boeing-company 28 12661880 Methods for manufacturing resin-infused parts having integral protective coatings
+the-boeing-company 28 12661904 Fluid reservoir and associated fluid circulation system and method
+the-boeing-company 28 12662095 Aircraft, method, and computer readable medium for controlling brake action of an aircraft
+the-boeing-company 28 12662231 Integrated stringer panel and method of making thereof
+the-boeing-company 28 12662253 Boom guidance system for automated air-to-air refueling
+the-boeing-company 28 12662257 Space vehicle comprising cooling system
+the-boeing-company 28 12662741 Hydrogen generator
+the-boeing-company 28 12663028 Pneumatic system flow balancing architecture and method
+the-boeing-company 28 12664902 Optimizing flights of a fleet of aircraft using a reinforcement learning model
+the-boeing-company 28 20260170965 SYSTEMS AND METHODS FOR DETERMINNG A FLIGHT PLAN FOR AN AIRCRAFT
+the-boeing-company 28 20260175287 MICROFORGE SYSTEM AND METHOD
+the-boeing-company 28 20260175319 FIBER LASER MACHINE TOOLS, MANUFACTURING SYSTEMS AND METHODS FOR MODIFYING WALLS OF CELLS IN HONEYCOMB CORE STRUCTURES
+the-boeing-company 28 20260175334 SYSTEMS AND METHODS FOR REMOVING A CAP SEAL FROM A FASTENER
+the-boeing-company 28 20260175963 SYSTEM AND METHOD FOR SUPPORTING A LEADING EDGE OF A WING OF AN AIRCRAFT
+the-boeing-company 28 20260177269 AIRFLOW SYSTEM FOR A BUILDING AND METHOD OF USING THE SAME TO PROVIDE CONTAMINATION MITIGATION FOR OCCUPANTS OF THE BUILDING
+the-boeing-company 28 20260177849 DIMMABLE WINDOW SYSTEMS FOR AN AIRCRAFT
+the-boeing-company 29 12654247 Systems and methods for joining metal matrix composite materials
+the-boeing-company 29 12654334 Fastener installation assembly, an end-effector tool, and a method
+the-boeing-company 29 12654407 Automated fiber placement system configured to lay down a plurality of widths of composite tapes
+the-boeing-company 29 12654408 System and method for seal validation in a composite part manufacturing process
+the-boeing-company 29 12654836 Closeout seal for aircraft cabin assembly and method
+the-boeing-company 29 12654845 No-back brake for a flight control actuation system and method
+the-boeing-company 29 12654846 Vortex generators, aircraft systems including the same, and related methods
+the-boeing-company 29 12654860 Barrier system and method for a flight deck of an aircraft
+the-boeing-company 29 12655248 Epoxy resin
+the-boeing-company 29 12655303 Adhesion promoter for composites and methods thereof
+the-boeing-company 29 12656159 Aircraft fuel quantity indication system and method
+the-boeing-company 29 12656169 Hydroacoustic wave detection via an underwater cable
+the-boeing-company 29 12656194 System and method for identifying optimal locations for strain gage placement on a structure
+the-boeing-company 29 12656499 Lidar object detection system
+the-boeing-company 29 12656766 Monitoring manufacturing flows across product lifecycle phases
+the-boeing-company 29 12656775 Predictive modeling of aircraft dynamics
+the-boeing-company 29 20260158749 COMPOSITE FUSELAGE FRAMES AND METHODS OF FABRICATING FRAME FILLERS AND COMPOSITE FUSELAGE FRAMES FOR AIRCRAFT
+the-boeing-company 29 20260159983 MONITORING OF CHROMIUM (VI)-FREE ANODIZED SEALING PROCESSES AND METHODS THEREOF
+the-boeing-company 29 20260162779 METHODS FOR MONITORING FABRICATION OF WORKPIECES, ANALYTICAL COMPUTING DEVICES AND METHODS FOR TRAINING NEURAL NETWORKS TO ANALYZE ROBOT-ASSISTED DRILLING OPERATIONS
+the-boeing-company 29 D1130278 Cargo container
+the-boeing-company 3 12822302 Mobile tool-support apparatus
+the-boeing-company 3 12822712 Aircraft window moisture mitigation
+the-boeing-company 3 12822728 Door for a vehicle cabin
+the-boeing-company 3 12822734 Machine and process to reduce mass flow loss in supersonic flow
+the-boeing-company 3 12822738 Heads-up display systems and methods
+the-boeing-company 3 12822740 Barrier door with stowage frame
+the-boeing-company 3 12822745 Aeroelastic adjustment using flutter vector strain energy
+the-boeing-company 3 12822755 Air vehicle control to avoid collision against objects on ground upon potential failure
+the-boeing-company 3 12823514 Systems and methods for illuminating a surface
+the-boeing-company 3 12823750 Testing a bond between two components
+the-boeing-company 3 12825021 Satellite model generation system
+the-boeing-company 3 12825179 Systems and methods for autonomous vehicle contingency planning with three-dimensional volumes
+the-boeing-company 3 12825645 Diamond-based high-stability optical devices for precision frequency and time generation
+the-boeing-company 3 12825689 Methods and systems for enhancing battery configuration and performance
+the-boeing-company 3 12825738 Locking assembly for a propeller rotor of an aircraft, a rotor assembly for the aircraft, and a method
+the-boeing-company 3 12825902 Motion modulation to communicate information
+the-boeing-company 3 20260385128 SYSTEMS AND METHODS FOR PREVENTING UNDESIRABLE OPENING OF AN EMERGENCY EXIT DOOR OF AN AIRCRAFT
+the-boeing-company 3 20260385304 MECHANICAL ENERGY STARTER OF AN AIRCRAFT AND METHOD FOR PROVIDING THE SAME
+the-boeing-company 3 20260385929 AUTOMATED METAL ALLOY ANALYSIS USING HAND-HELD APPARATUS
+the-boeing-company 3 20260388718 AUTOMATED METAL ALLOY ANALYSIS
+the-boeing-company 30 12649010 Systems and methods for sanitization of individuals with ultraviolet light
+the-boeing-company 30 12649168 Methods for forming liquid management patterns on a surface of a structure of a vehicle
+the-boeing-company 30 12649248 Apparatus and methods to reduce impact of robot collision and/or avoid robot collision
+the-boeing-company 30 12649274 Pick and place end effector configured to form a kink
+the-boeing-company 30 12649289 Thermoplastic braiding for the manufacture of composite articles
+the-boeing-company 30 12650040 Door latch apparatus and associated system and method
+the-boeing-company 30 12650099 Locking system for a thrust reverser of an aircraft
+the-boeing-company 30 12650202 Passive pressure stabilization systems for aircraft
+the-boeing-company 30 12650362 Wind tunnel turbulent airflow laser sensor system
+the-boeing-company 30 12650521 Composite PRN code to achieve higher effective chip rate for lower time-of-arrival error
+the-boeing-company 30 12650620 High efficiency electro-optic modulator
+the-boeing-company 30 12650678 Systems and methods for distributed hierarchical control in multi-agent adversarial environments
+the-boeing-company 30 12651461 Intermittent video detection system
+the-boeing-company 30 12651488 Efficient feature reduction for component fault prediction
+the-boeing-company 30 12651755 Battery management systems and methods
+the-boeing-company 30 20260151985 Methods for Manufacturing Composite Structures with Carbon-Reinforced Composites and Glass-Reinforced Composites
+the-boeing-company 30 20260159252 SYSTEMS AND METHODS FOR TESTING FLIGHT CONTROL SURFACE ACTUATORS OF AERIAL REFUELING BOOMS
+the-boeing-company 30 20260159633 EPOXY AND URETHANE COMPOSITIONS BASED ON CONTROLLABLE EXTENSION OF FLEXIBLE OLIGOMERIC DIOLS AND METHODS THEREOF
+the-boeing-company 30 20260160635 WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 30 20260163667 SECURE COMMUNICATIONS THROUGH FRIEND-AWARE INTELLIGENT JAMMING IN CONTESTED ENVIRONMENTS
+the-boeing-company 31 12643142 Ergonomic riveting tool system
+the-boeing-company 31 12643203 Vacuum support system and apparatus
+the-boeing-company 31 12643251 Electrostatic vertical ply storage
+the-boeing-company 31 12643653 Mechanical programming system and method for controlling the orientation of a door
+the-boeing-company 31 12643660 System and method for restraining a galley cart within an internal cabin of an aircraft
+the-boeing-company 31 12643678 Hoist tool for rollover management of a structure and associated system and method
+the-boeing-company 31 12644477 Actuator
+the-boeing-company 31 12644758 Cable wire insertion verification
+the-boeing-company 31 12644783 Devices and methods for analysis of mechanical and thermal loading of structures, and methods for improving design processes for components of such structures
+the-boeing-company 31 12644960 Systems, methods, and apparatus for denoising signals
+the-boeing-company 31 12645849 Remaining useful life predictions using digital-twin simulation model
+the-boeing-company 31 12646252 Image-based validation of a target object relative to a 3D control model
+the-boeing-company 31 20260145414 SYSTEMS AND METHODS FOR BONDING MATERIALS USING EXPANDABLE TOOLING
+the-boeing-company 31 20260145445 SUPPORT SYSTEM AND METHOD FOR A RADIO FREQUENCY IDENTIFICATION DEVICE (RFID) PRINTER
+the-boeing-company 31 20260145779 MULTI-SLOT OPEN SECTION SLAT TRACK CONFIGURATION
+the-boeing-company 31 20260146975 SYSTEMS AND METHODS FOR NON-DESTRUCTIVELY INSPECTING COMPONENTS
+the-boeing-company 31 20260151278 PASSENGER TRANSPORT SYSTEM FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 31 20260151868 REMNANT EXTRACTION TOOLS, ROBOTIC MANUFACTURING SYSTEMS AND METHODS FOR EXTRACTING REMNANTS DURING DRILLING OPERATIONS AT ROBOTIC MANUFACTURING SYSTEMS
+the-boeing-company 31 20260153403 SYSTEM AND METHOD FOR FORMING AN ARTIFICIAL ICE LAYER CONFIGURED TO COUPLE TO A SURFACE OF AN AIRCRAFT FOR A WIND TUNNEL TEST
+the-boeing-company 31 20260154995 WEB-BASED DISTRIBUTED MISSION PLANNING AND MEDIA MANAGEMENT SYSTEM AND METHOD
+the-boeing-company 32 12636390 Spray mechanism for sanitizing an aircraft
+the-boeing-company 32 12636728 Friction stir welding tool and welding method
+the-boeing-company 32 12637233 Meteorological equipment to support flight operations of vertical takeoff and landing aircraft
+the-boeing-company 32 12638405 X-ray line scan for foreign object debris detection
+the-boeing-company 32 20260144399 COFFEE MAKING SYSTEM AND METHOD
+the-boeing-company 32 20260145393 POLYMER MATRIX COMPOSITE JOINTS, SYSTEMS AND METHODS FOR PROCESSING POLYMER MATRIX COMPOSITE JOINTS
+the-boeing-company 32 20260145397 METHODS FOR MANUFACTURING NON-CRIMP FABRIC AND COMPOSITE STRUCTURES COMPRISING NON-CRIMP FABRIC WITH BINDER, AND PREFORM COMPRISING NON-CRIMP FABRIC WITH BINDER
+the-boeing-company 32 20260146459 SYSTEM AND METHOD FOR SUPPORTING AN INDIVIDUAL DURING MANUAL LABOR OPERATIONS
+the-boeing-company 32 20260146688 CONDUIT SYSTEMS AND METHODS
+the-boeing-company 32 20260146916 ENGINE ACCESSORY CONTROL SYSTEM AND METHOD FOR MITIGATING ERRONEOUS ACCESSORY DISCONNECT WITH SPEED SHIFT
+the-boeing-company 32 20260147029 SYSTEM AND METHOD FOR DETERMINING AN OPTIMIZED DESIGN FOR A MULTI-LAYER RADOME
+the-boeing-company 32 20260147137 SYSTEMS AND METHODS FOR DETERMINING WEATHER CONDITIONS WITHIN AN AIRSPACE
+the-boeing-company 32 20260147808 MULTI-AGENT ARTIFICIAL INTELLIGENCE SYSTEM FOR TECHNICAL PUBLICATION AND MAINTENANCE HISTORY RETRIEVAL
+the-boeing-company 32 20260147809 SAFE AND ASSURED CONVERSATIONAL ARTIFICIAL INTELLIGENCE SYSTEM BASED ON MULTI-AGENT LARGE LANGUAGE MODELS
+the-boeing-company 32 20260148039 AEROSPACE NAVIGATION DATA HARMONIZATION SYSTEMS AND METHODS
+the-boeing-company 32 20260148642 RUNWAY CONFIGURATION PREDICTION SYSTEM AND METHOD
+the-boeing-company 32 20260148644 SYSTEMS AND METHODS FOR PROVIDING TRAFFIC INFORMATION TO AN AIRCRAFT AT AN AIRPORT
+the-boeing-company 32 20260148734 HANDS-FREE COMMUNICATION SYSTEMS AND METHODS FOR AN AIRCRAFT
+the-boeing-company 32 20260149188 RADIO FREQUENCY REFLECTOR, ANTENNA SYSTEM, AND METHOD FOR MANUFACTURING A RADIO FREQUENCY REFLECTOR
+the-boeing-company 32 20260149249 WIRE-RETAINING CLIP SYSTEM AND METHOD
+the-boeing-company 33 12629433 Ultraviolet sanitizing pacing systems and methods
+the-boeing-company 33 12629435 Sanitizing system
+the-boeing-company 33 12629436 Portable wand systems and methods of using the same to indicate and verify surface treatment applications
+the-boeing-company 33 12629773 Laser module end effector for robotic device
+the-boeing-company 33 12629827 Rapid change mechanism for complex end effectors
+the-boeing-company 33 12629899 Electrostatic tacking membrane assembly
+the-boeing-company 33 12630301 Systems and methods for confirming flight calculations for an aircraft
+the-boeing-company 33 12630303 Multi-part hinge line location tool
+the-boeing-company 33 12630308 Additively manufactured aerospace panels and methods
+the-boeing-company 33 12631403 Method of making and a method of using a thermal transfer blanket system
+the-boeing-company 33 12633170 Method and system for automated detection and interpretation of anomalies
+the-boeing-company 33 12633846 Multilayer electrostatic pad
+the-boeing-company 33 12637196 Systems and methods for protecting surfaces of components within an internal cabin of a vehicle
+the-boeing-company 33 12637214 Container suspension and release system
+the-boeing-company 33 12637230 Engine proximity alert system and associated method
+the-boeing-company 33 12637231 Sliding barrier system for an aircraft
+the-boeing-company 33 12638350 Systems and methods for identifying mis-aligned holes in structural components
+the-boeing-company 33 12639969 Methods and systems for testing an optical character recognition model
+the-boeing-company 33 12641121 Electronic decoy apparatus and associated methods
+the-boeing-company 33 20260131900 VARIABLE COMPRESSION AIR INTAKES FOR AIRCRAFT PROPULSION SYSTEMS AND METHODS FOR VARYING COMPRESSION OF AN AIR INTAKE
+the-boeing-company 34 12618710 Oscillating heat pipe based energy beam profiler and calorimeter
+the-boeing-company 34 12623276 Fastener storage
+the-boeing-company 34 12623377 Systems and methods for curing composite structures
+the-boeing-company 34 12623412 Forming end effector and methods of use
+the-boeing-company 34 12623425 Method and apparatus for making a gap filler having a variable cross-section
+the-boeing-company 34 12623431 Foam sheet core for composite sandwich structures and method of making the same
+the-boeing-company 34 12623449 Composite backing layer peel starter
+the-boeing-company 34 12623771 System and method for operating an aircraft in a required time of arrival mode
+the-boeing-company 34 12623773 Tunable blade assembly, a blade assembly, and a method of controlling vibration
+the-boeing-company 34 12623793 Machine-learning-based flight data parameter estimation
+the-boeing-company 34 12625114 Methods for associating test data for part under test with end item coordinate system and systems associated therewith
+the-boeing-company 34 12625173 Methods and apparatus for in-situ measurement of mutual inductance between embedded interconnects
+the-boeing-company 34 12626030 Temporal based multiconfiguration dataset system
+the-boeing-company 34 12626180 Computing device, method and computer program product for generating training data for a machine learning system
+the-boeing-company 34 12626602 Forecasting using real-time flight leg data
+the-boeing-company 34 12626604 Real-time aircraft flight delay prediction
+the-boeing-company 34 12627124 Wire bundle forming apparatus
+the-boeing-company 34 20260127046 AERONAUTICAL INFORMATION SERVICES DATA STANDARDIZATION SYSTEMS AND METHODS
+the-boeing-company 34 20260131387 SYSTEMS AND METHODS FOR DETERMINING BORE CHARACTERISTICS OF A HOLE
+the-boeing-company 34 20260132659 SYSTEMS AND METHODS FOR PREVENTING UNDESIRABLE OPENING OF AN EMERGENCY EXIT DOOR OF AN AIRCRAFT
+the-boeing-company 35 12611825 Composite repair
+the-boeing-company 35 12611844 Thermoplastic joining films and methods for joining thermoplastic and thermoset composite materials
+the-boeing-company 35 12612965 Methods and apparatus to passively lubricate a worm gear assembly
+the-boeing-company 35 12614400 Computer-implemented automatic annotation of a LiDAR point cloud
+the-boeing-company 35 12616762 Ultraviolet device and methods of using the same
+the-boeing-company 35 12617522 Systems and methods of aircraft lift control
+the-boeing-company 35 12617532 Dual purpose lavatory barrier
+the-boeing-company 35 12617537 Hybrid turbofan and solid oxide fuel cell propulsion system and related methods
+the-boeing-company 35 12617554 Systems and methods for combined control moment gyroscope and thruster control
+the-boeing-company 35 12617677 Process and apparatus for producing renewable fuels
+the-boeing-company 35 12617898 Compositions and coatings for UV-VIS and IR transparent thin films
+the-boeing-company 35 12618429 Eccentric bolt for attaching mission pod to aircraft
+the-boeing-company 35 12618644 Aircraft weapons pod including rail launcher
+the-boeing-company 35 12618676 Aerial vehicle tracking using dynamic aleatoric uncertainty
+the-boeing-company 35 12620799 Circuit-based resettable switch controllers
+the-boeing-company 35 12621286 Microservice applications with decentralized authorization enforcement in cloud platforms with multiple authentication ingress modes
+the-boeing-company 35 20260120578 INTELLIGENT ALTITUDE AND VELOCITY SMOOTHING FOR AIRCRAFT PATHS AND TERRAIN-FOLLOWING ALTITUDE PROFILE GENERATION FOR ROUTE PLANNING
+the-boeing-company 35 D1123965 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 35 D1125011 Evacuation slide for an aircraft
+the-boeing-company 35 D1125262 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 36 12605759 Autoloading rivet installer with debris collection
+the-boeing-company 36 12605908 Systems and methods for forming composite workpieces
+the-boeing-company 36 12606295 Aircraft wings and systems and methods for driving a slat of an aircraft wing
+the-boeing-company 36 12606317 Anomaly detection and fault isolation for vehicle sub-systems
+the-boeing-company 36 12609203 Method, apparatus, and system for identifying the health status of a person
+the-boeing-company 36 12610625 Group-IV solar cell structure using group-IV heterostructures
+the-boeing-company 36 12611384 Antimicrobial nanoworms
+the-boeing-company 36 12611823 In-tool compaction for composite structures
+the-boeing-company 36 12611824 Method for preforming a workpiece, composite manufacturing method and system associated therewith
+the-boeing-company 36 12612150 Pyrotechnic devices and firing mechanisms for aircraft canopy jettison
+the-boeing-company 36 12612177 Real-time error monitor of receiver aircraft based on machine learning keypoint solutions for automated aerial refueling
+the-boeing-company 36 12612783 Lavatory with movable partition wall
+the-boeing-company 36 12614074 Method and system for predicting fuel consumption for a flight of an aircraft
+the-boeing-company 36 12614468 Unmanned aerial vehicle entry into a geofenced area
+the-boeing-company 36 12615709 Multi-embedded circuit board
+the-boeing-company 36 12615851 Prefabricated conductors on a substrate to facilitate corner connections for a solar cell array
+the-boeing-company 36 20260107937 ANTIPATHOGENIC NANOSTRUCTURES
+the-boeing-company 36 20260109450 TAIL-ROTOR VIBRATION DAMPENER SYSTEM
+the-boeing-company 36 20260113421 PROJECTORS, AIRCRAFT PROJECTION SYSTEMS, AND METHODS FOR PROJECTING IMAGES
+the-boeing-company 36 D1122949 Display screen or portion thereof with animated graphical user interface
+the-boeing-company 4 12806865 Systems and methods for demolding additively manufactured components
+the-boeing-company 4 12806866 Composite radius fillers, assemblies including composite radius fillers, and systems and methods of forming the same
+the-boeing-company 4 12808796 System and method for measuring bidirectional reflectance distribution function
+the-boeing-company 4 12811309 Confocal antenna system
+the-boeing-company 4 12811687 Honeycomb-like laser beam scan pattern
+the-boeing-company 4 12812983 Multifunctional composite panels and methods for the same
+the-boeing-company 4 12814332 Systems and methods for suppressing fire in an enclosed component within a vehicle
+the-boeing-company 4 12814579 Fully-automated generation of fixed-angle addendums for use with sheet forming manufacturing
+the-boeing-company 4 12814753 Ultrasonic cutting blades and systems and methods for cutting workpieces
+the-boeing-company 4 12814812 Establishing electronics in composite parts by locating electronics on lay-up mandrels
+the-boeing-company 4 12815314 Barrier center latch with delayed over-ride feature
+the-boeing-company 4 12815328 Airflow mix manifold
+the-boeing-company 4 12815333 Device to secure an engine cowling to an aircraft engine
+the-boeing-company 4 12815339 Deformable 3D model and optimization for 6DOF pose estimation of intra-model receiver variations for aerial refueling
+the-boeing-company 4 12816443 Compact bevel gear split torque gearbox
+the-boeing-company 4 12819344 Low cost electronically scanning antenna array architecture
+the-boeing-company 4 12819465 System and method for controlling a high-voltage battery system
+the-boeing-company 4 20260373521 MOBILE FIRE SUPPRESSION SYSTEM FOR AIRCRAFT AND METHOD OF USE
+the-boeing-company 4 20260374014 SYSTEMS AND METHODS FOR SELECTIVELY HEATING INDIVIDUAL TOWS OF A COURSE
+the-boeing-company 4 20260375542 HINGE ASSEMBLY AND METHOD OF USING THE SAME
+the-boeing-company 5 12806658 Systems and methods for cleaning ceramic matrix from a compaction roller
+the-boeing-company 5 12806826 Thermoplastic over-molding systems and methods
+the-boeing-company 5 12806861 Additive manufacturing system and method using robotic arms
+the-boeing-company 5 12806871 Trimming and scrap removal system for composite structures
+the-boeing-company 5 12807778 Hierarchical buoyant materials
+the-boeing-company 5 12808018 Titanium-based alloy compositions, additively manufactured components that include the compositions, additive manufacturing systems that utilize the compositions, and methods of additively manufacturing additively manufactured components
+the-boeing-company 5 12808329 Transmission systems to selectively transfer power of a turbine engine
+the-boeing-company 5 12809344 Methods and systems for selecting and pre-feeding fasteners into automated drilling machines
+the-boeing-company 5 12810035 Structural inconsistency detection using distance data
+the-boeing-company 5 12810036 Method and system for estimating structural damage to a bonded joint
+the-boeing-company 5 12810469 Thermal image-based pose tracking to mate connectors of vehicles
+the-boeing-company 5 12810531 Computing system for aligning 3D scan datasets
+the-boeing-company 5 12810605 Hybrid drone enabled communications system for underwater platforms
+the-boeing-company 5 12810666 Deployable data recorder systems for aircraft
+the-boeing-company 5 12810734 Process and machine to move resources
+the-boeing-company 5 12810737 Method and apparatus for managing missions of a vehicle
+the-boeing-company 5 12810742 Method and system of propagated airspace risk level encoding of ground attributes
+the-boeing-company 5 12811013 Ergonomic assessment tool
+the-boeing-company 5 12811690 Position modulation to communicate information
+the-boeing-company 5 20260366981 SYSTEM AND METHOD FOR EVALUATING AND QUANTIFYING POROSITY OF COMPONENTS
+the-boeing-company 6 12789265 Drilling apparatus
+the-boeing-company 6 12789301 Automated fastener system having automated washer installation
+the-boeing-company 6 12789393 Nut plate grippers and related methods
+the-boeing-company 6 12789416 Punch forming a composite charge
+the-boeing-company 6 12789973 Drain mast
+the-boeing-company 6 12789996 Retractable bin contoured class divider
+the-boeing-company 6 12790019 System and method for evacuating and preventing penetration of smoke from a cargo compartment to occupied compartments of an aircraft
+the-boeing-company 6 12793235 Motion-based target tracking
+the-boeing-company 6 12798172 Resistive film heater, composite material processing apparatus and method, and thermoforming system and method
+the-boeing-company 6 12798754 Cut-out processes for moving-line structure assembly
+the-boeing-company 6 12798785 Aircraft air speed management
+the-boeing-company 6 12800765 Aircraft system configured to augment LIDAR-based aircraft air data measurements
+the-boeing-company 6 12801798 Duct modeling using an improved duct definition interface
+the-boeing-company 6 12802241 System and method for continual localization of scanner using non-destructive inspection data
+the-boeing-company 6 20260356492 SYSTEM AND METHOD FOR INTEGRATED FLIGHT TEST DISPLAY
+the-boeing-company 6 20260365305 SYSTEM AND METHOD FOR RESTRAINING A GALLEY CART WITHIN AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 6 20260365306 BARRIER FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 6 20260365307 BARRIERS FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 6 20260368690 PRODUCT ALLOCATION SYSTEMS AND METHODS USING ALLOCATION SIMULATION MODELING
+the-boeing-company 6 20260369173 SYSTEMS AND METHODS FOR DETERMINING LANDING REQUIREMENTS FOR LANDING AN AIRCRAFT SYSTEM
+the-boeing-company 7 12788646 Wheelchair for an internal cabin of an aircraft
+the-boeing-company 7 12789269 Reverse countersink cutting assemblies, reverse countersinking assemblies and methods for reverse countersinking a through hole in a workpiece
+the-boeing-company 7 12789270 Backside countersinking inserted cutter
+the-boeing-company 7 12789393 Nut plate grippers and related methods
+the-boeing-company 7 12789422 System and method for forming a panel for an internal cabin of a vehicle
+the-boeing-company 7 12789476 Polymer matrix composite joints, systems and methods for processing polymer matrix composite joints
+the-boeing-company 7 12789479 Composite stringer packages and systems and methods for constructing composite stringer packages
+the-boeing-company 7 12789971 Thermoplastic tension join architecture for joining fuselage sections
+the-boeing-company 7 12789975 Co-curable composite material containing UV/visible light-resistant film layer containing epoxy resin-based unsupported film layer with differential cure characteristic for aircraft composite material and method
+the-boeing-company 7 12790005 De-icing communication systems and methods for an aircraft
+the-boeing-company 7 12790040 Methods and apparatus for onboard camera calibration
+the-boeing-company 7 12791149 Vessels with concave elements and systems including the same
+the-boeing-company 7 12791398 Thermal detection assemblies and methods
+the-boeing-company 7 12791578 Systems and methods for detecting an angle of an airflow
+the-boeing-company 7 12791597 Detecting electrical degradation within a circuit
+the-boeing-company 7 12792430 Message synchronization system and method with user partition access
+the-boeing-company 7 12792790 System and method of generating an infill geometry for an additively manufacturable sandwich panel
+the-boeing-company 7 12794282 Electric propulsion system
+the-boeing-company 7 12794562 Optical data transmission through aircraft window
+the-boeing-company 7 12796325 Thermoelectric power system
+the-boeing-company 8 12779696 Normalizing nosepiece assembly for an end effector
+the-boeing-company 8 12780433 Engine mount fitting
+the-boeing-company 8 12780615 Systems and methods for handling a workpiece and methods for modifying lifts
+the-boeing-company 8 12782199 Systems, apparatuses, and methods for evaluating burn tests
+the-boeing-company 8 12783897 Method of training a neural network for predictive tasks and associated apparatus and system
+the-boeing-company 8 12783919 Machine learning for predictive in-flight alerts
+the-boeing-company 8 12784269 System and method for establishing the position of a tool relative to a structure
+the-boeing-company 8 12784403 Spectral image relationship extraction
+the-boeing-company 8 12785282 Dual-polarized ultra-wideband tapered slot antenna array with integrated feed
+the-boeing-company 8 12785380 Dual-input bus architecture
+the-boeing-company 8 12789977 Control surface and method of making the same
+the-boeing-company 8 12789978 Aircraft wing configured to reduce aerodynamic noise generated by leading-edge slats during high-lift operations
+the-boeing-company 8 12790018 Over-pressure protection system for an aircraft inline in the an oxygen-depleted air distribution system
+the-boeing-company 8 12791445 Onboard aircraft weight and balance detection system
+the-boeing-company 8 12793025 Maintenance system and method
+the-boeing-company 8 12793337 Method of extrinsic parameter optimization used in image-based pose estimation and associated apparatus and system
+the-boeing-company 8 12793557 Dynamic selection of an aeronautical data provider
+the-boeing-company 8 20260345007 COMBINATION OF DYNAMIC AND STATIC FORCES IN EVALUATION OF ERGONOMICS RISK FACTORS FOR TENDON INJURY
+the-boeing-company 8 20260353820 SPACE SOLAR CELL ARRAY WITH CUSTOM VOLTAGE
+the-boeing-company 8 D1156425 Display screen, or portion thereof, with animated graphical user interface
+the-boeing-company 9 12773584 Apparatus and method for passivating a flammable powder
+the-boeing-company 9 12774082 Snap-on support assembly and method
+the-boeing-company 9 12774977 Systems and methods for detecting and removing residue from low current electrical contacts
+the-boeing-company 9 12776128 Image processing system for determining satellite configuration and properties
+the-boeing-company 9 12780398 Panels for aircraft fuselages, aircraft assemblies, and methods for panels and aircraft assemblies
+the-boeing-company 9 12780442 Aerial refueling systems and methods
+the-boeing-company 9 12780447 Systems and apparatus for providing ground support services to aircrafts
+the-boeing-company 9 12780622 Hoist tool and associated system and method
+the-boeing-company 9 12781401 Braided composite products comprising thermoplastic material
+the-boeing-company 9 12782500 Combined radio altimeter and doppler radar with surface-mountable antenna array
+the-boeing-company 9 12783910 Cross-domain ontology model visualization system with world metaphor orthography
+the-boeing-company 9 12784601 Inbound traffic alert
+the-boeing-company 9 12784604 Conflict detection and avoidance for a robot with right-of-way rule compliant maneuver selection
+the-boeing-company 9 12785301 Electrical contact system
+the-boeing-company 9 12785680 Depletion mode integrated circuit with a logic circuit that utilizes an input level shifter and an n-channel push-pull output configuration
+the-boeing-company 9 20260335980 SYSTEM AND METHOD FOR ADDITIVELY MANUFACTURING AN OBJECT
+the-boeing-company 9 20260336788 CAM DRIVEN LATCH PIN WITH BACKUP LOCK
+the-boeing-company 9 20260337441 POLYMERIC SCHIFF BASE WITH KETONIC RESINS
+the-boeing-company 9 20260338631 WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT
+the-boeing-company 9 20260343380 NETWORK TOPOLOGY CONTROL TO AVOID RADIO FREQUENCY INDISCRETIONS

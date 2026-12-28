@@ -1,0 +1,222 @@
+{
+  "12559593": {
+    "title": "Dual cure sealants",
+    "url": "https://patents.justia.com/patent/12559593",
+    "claim": "1. A composition comprising: a polythiol, wherein the polythiol comprises a thiol-terminated polythioether prepolymer; a bis(alkenyl) ether monomer; a hydroxyl-functional vinyl ether monomer; a hydrogen donor; from 0.001 wt % to 3 wt % of a metal complex; and from 0.01 wt % to 4 wt % of an organic peroxide; wherein wt % is based on the total weight of the composition.",
+    "figure": "FIG. 1 shows a reaction scheme for a UV-initiated free radical reaction between a thiol and a alkenyl.",
+    "related": "20230242710",
+    "cited": "11655340",
+    "owner": "PRC-DeSoto International, Inc.",
+    "date": "Feb 24, 2026"
+  },
+  "10843180": {
+    "title": "Delayed cure micro-encapsulated catalysts",
+    "url": "https://patents.justia.com/patent/10843180",
+    "claim": "1. An encapsulated catalyst comprising a polyurea shell encapsulating a core, wherein, the polyurea shell comprises a reaction product of reactants comprising: isophorone diisocyanate; hexamethylene diisocyanate; and diethylenetriamine; wherein an equivalents ratio of the isophorone diisocyanate to the hexamethylene diisocyanate is from 10:90 to 90:10; and the core comprises: a catalyst, wherein the catalyst comprises an amine catalyst; and a plasticizer, wherein the catalyst diffuses from the polyurea shell at temperatures from 20\u00b0 C. to 25\u00b0 C.",
+    "figure": "FIGS. 1A and 1B show scanning electronic microscope (SEM) images of examples of 25HDI/75IPDI and 75HDI/25IPDI microcapsules provided by the present disclosure, respectively.",
+    "related": "20200101451",
+    "cited": "3517082",
+    "owner": "PRC-DeSoto International, Inc.",
+    "date": "Nov 24, 2020"
+  },
+  "12770241": {
+    "title": "Cable wire insertion depth monitoring",
+    "url": "https://patents.justia.com/patent/12770241",
+    "claim": "1. A method for cable wire insertion monitoring, the method comprising: receiving, from a camera system, an inspection image of a connector housing held in a housing retainer of a housing inspection system; detecting insertion of a cable wire into a corresponding cable cavity of the connector housing via an insertion monitoring machine vision system, wherein the corresponding cable cavity extends from an insertion face of the connector housing to an observation face of the connector housing, and wherein the cable wire is inserted into the corresponding cable cavity through the insertion face; estimating an insertion depth of the cable wire into the corresponding cable cavity based at least in part on the inspection image, wherein the inspection image depicts the observation face of the connector housing, and wherein the insertion depth is estimated based at least in part on detecting a portion of the cable wire visible within the inspection image depicting the observation face; and outputting an indication of the insertion depth of the cable wire.",
+    "figure": "FIG. 1 schematically depicts an example cable connector, including a cable housing into which a plurality of cable wires is inserted.",
+    "related": "20250329004",
+    "cited": "10288410",
+    "owner": "The Boeing Company",
+    "date": "Oct 20, 2026"
+  },
+  "12711591": {
+    "title": "Automatic cable wire insertion verification",
+    "url": "https://patents.justia.com/patent/12711591",
+    "claim": "1. A method for cable wire insertion verification, the method comprising: receiving, from a camera system, an inspection image of a connector housing held in a housing retainer of a housing inspection system; via a connector recognition machine vision system, classifying the connector housing as a recognized connector housing type based, at least in part, on a comparison between the inspection image of the connector housing and a template image corresponding to the recognized connector housing type; capturing a pre-insertion image of the connector housing prior to a cable insertion step in which a cable wire is inserted into a cable cavity of one or more cable cavities of the connector housing; capturing a post-insertion image of the connector housing after the cable insertion step; and automatically verifying whether a correct cable wire is inserted into the cable cavity according to the recognized connector housing type and an image subtraction result generated based on the pre-insertion image and the post-insertion image.",
+    "figure": "FIG. 1 schematically depicts an example cable connector, including a cable housing into which a plurality of cable wires is inserted.",
+    "related": "20250259286",
+    "cited": "10288410",
+    "owner": "The Boeing Company",
+    "date": "Aug 18, 2026"
+  },
+  "12679050": {
+    "title": "Vacuum bag sealing system",
+    "url": "https://patents.justia.com/patent/12679050",
+    "claim": "1. A vacuum bag sealing system comprising: a bagging sheet comprising a sealing surface; a first interlocking strip connected to the sealing surface of the bagging sheet; a material coupled to a portion of the sealing surface of the bagging sheet, the material defining an inner most surface; a second interlocking strip coupled to the inner most surface, the second interlocking strip forming a continuous bladder perimeter inside the material; a bladder configured to provide compression to a composite material during curing; and a bladder interlocking strip connected to an outer surface of the bladder and surrounding a circumference of the bladder, the bladder interlocking strip and the second interlocking strip configured to join the bagging sheet and the bladder along an entirety of the circumference of the bladder to seal the bagging sheet against the bladder.",
+    "figure": "FIG. 1 is an illustration of an aircraft in accordance with an illustrative embodiment; FIG.",
+    "related": "20240416598",
+    "cited": "9833981",
+    "owner": "The Boeing Company",
+    "date": "Jul 14, 2026"
+  },
+  "12715181": {
+    "title": "Scrolls that vacuum secure objects to complex surfaces",
+    "url": "https://patents.justia.com/patent/12715181",
+    "claim": "1. An apparatus for compacting an object onto a rigid tool, the apparatus comprising: multiple spindles; and a scroll of material, wherein a respective portion of the scroll of material is stored on each respective spindle of the multiple spindles, wherein each respective portion of the scroll of material is deployed from each respective spindle for placement onto the object on the rigid tool as each of the spindles moves apart from one other, wherein the scroll of material comprises a permeable layer and an impermeable membrane, wherein the impermeable membrane overlays the permeable layer when the scroll of material is stored on each respective spindle of the multiple spindles, and wherein the impermeable membrane extends beyond a perimeter of the permeable layer.",
+    "figure": "FIG. 1 illustrates a scroll deployment system in an illustrative embodiment.",
+    "related": "20240308158",
+    "cited": "4541886",
+    "owner": "The Boeing Company",
+    "date": "Aug 25, 2026"
+  },
+  "12703028": {
+    "title": "Debris collection assembly",
+    "url": "https://patents.justia.com/patent/12703028",
+    "claim": "1. A debris collection assembly comprising: a jig including a housing, a flange, a front wall and a back wall opposite the front wall, the flange protruding from the front wall beyond one or more edges of the housing, the front wall defining an aperture therethrough, the back wall defining an adapter opening that aligns with the aperture in the front wall, wherein the jig includes a vacuum port configured to attach to a vacuum tube, the jig defining an interior cavity that fluidly connects the aperture, the adapter opening, and the vacuum port; a first adapter insert removably loaded through the adapter opening into the interior cavity, the first adapter insert one of (i) defining an orifice that is sized to receive a drill bit or (ii) defining a cylindrical channel that is sized to receive a drill bushing that defines the orifice, the orifice oriented to allow the drill bit to extend through the aperture in the front wall to drill into a work piece, wherein negative pressure at the vacuum port draws airflow through the interior cavity and captures debris generated from drilling; and a clamp that is discrete from the jig, the clamp including a first portion configured to be coupled to the work piece via one or more fasteners and a second portion configured to contact a back surface of the flange to secure the jig in place on the work piece.",
+    "figure": "FIG. 1 illustrates a debris collection assembly according to an embodiment.",
+    "related": "20260000255",
+    "cited": "2349156",
+    "owner": "The Boeing Company",
+    "date": "Aug 11, 2026"
+  },
+  "12605759": {
+    "title": "Autoloading rivet installer with debris collection",
+    "url": "https://patents.justia.com/patent/12605759",
+    "claim": "1. An autoloading rivet installation device, comprising: a hand-held rivet gun; an automatic loader configured to load rivets into an end of the rivet gun using a first linear actuator having a shaft oriented parallel to a longitudinal plane of the rivet gun, wherein the automatic loader comprises an arm coupled to the shaft of the first linear actuator, and a magnet is coupled to the arm, and wherein the arm extends orthogonal to the shaft and is configured to rotate about an axis of rotation defined by the shaft; and a second linear actuator coupled to the rivet gun and having an orientation orthogonal to the first linear actuator, wherein the second linear actuator is configured to translate the magnet between a plurality of positions toward and away from the longitudinal plane to capture ferromagnetic debris.",
+    "figure": "FIG. 1 is a schematic diagram of an illustrative autoloading rivet installation device of the present disclosure.",
+    "related": "20250144701",
+    "cited": "4059981",
+    "owner": "The Boeing Company",
+    "date": "Apr 21, 2026"
+  },
+  "12723381": {
+    "title": "Water leak detection systems and methods for an internal cabin of a vehicle",
+    "url": "https://patents.justia.com/patent/12723381",
+    "claim": "1. A leak detection system for an internal cabin of a vehicle, the leak detection system comprising: a sensing device configured to detect one or both of water flow or water pressure within a water delivery conduit that is configured to deliver water to one or more water-drawing components within one or more areas of the internal cabin, wherein the sensing device is configured to detect one or both of the water flow or the water pressure into the one or more water-drawing components; and a control unit in communication with the sensing device, wherein the control unit is configured to: monitor one or both of the water flow or the water pressure as detected by the sensing device, determine total area flow rate (TAFR), total maximum area flow rate (TAFRmax) possible leakage flow rate (PLFR), total possible leakage quantity (TPLQ), maximum allowable leakage quantity (MALQ), minimum measurable flow rate (MMFR), and active accumulated flow quantity (AAFQ), and determine a presence of a leak in relation to the one or more water-drawing components based on one or both of the water flow or the water pressure.",
+    "figure": "FIG. 1 illustrates a schematic block diagram of a leak detection system within an internal cabin of a vehicle, according to example of the present disclosure.",
+    "related": "20250052042",
+    "cited": "5971011",
+    "owner": "The Boeing Company",
+    "date": "Sep 1, 2026"
+  },
+  "20260338631": {
+    "title": "WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT",
+    "url": "https://patents.justia.com/patent/20260338631",
+    "claim": "1. A water leak detection system comprising: one or more sensing devices configured to detect flow of water from a water supply system into an area; one or more shut-off valves configured to be moved between an open position in which the water flows into the area, and a closed position in which the water is prevented from flowing into the area; and a control unit in communication with the one or more sensing devices and the one or more shut-off valves, wherein the control unit is configured to: determine if the water has flowed uninterrupted into the area for a first threshold time, maintain the one or more shut-off valves in the open position if the water has not flowed uninterrupted into the area for the first threshold time, and operate the one or more shut-off valves to move into the closed position in response to detecting that the water has flowed uninterrupted into the area for the first threshold time.",
+    "figure": "FIG. 1 illustrates a schematic block diagram of a water leak detection system within an internal cabin of a vehicle, according to example of the present disclosure.",
+    "related": "",
+    "cited": "",
+    "owner": "THE BOEING COMPANY",
+    "date": "Oct 29, 2026"
+  },
+  "12775264": {
+    "title": "Systems and methods for fabricating double-contoured shims",
+    "url": "https://patents.justia.com/patent/12775264",
+    "claim": "1. A system for fabricating a double-contoured shim, the system comprising: a computer that: receives measurement data for a first mating-surface of a first component and a second mating-surface of a second component; aligns the measurement data; determines dimensions of a space between the first mating-surface and the second mating-surface based on aligned measurement data; generates a shim model representing the space; generates a virtual plane positioned within the space such that the virtual plane divides the space into a first portion and a second portion; generates a first shim model that substantially fills the first portion of the space by generating a first group of vectors extending from the virtual plane toward the first mating-surface normal to the virtual plane; and generates a second shim model that substantially fills the second portion of the space by generating a second group of vectors extending from the virtual plane toward the second mating-surface normal to the virtual plane; and a manufacturing system that: fabricates a first shim that is based on the first shim model and that comprises a first contoured shim-surface that is complementary to a first mating-surface area of the first mating-surface and a first planar shim-surface that is opposite the first contoured shim-surface; and fabricates a second shim that is based on the second shim model and that comprises a second contoured shim-surface that is complementary to a second mating-surface area of the second mating-surface and a second planar shim-surface that is opposite the second contoured shim-surface.",
+    "figure": "FIG. 1 is a schematic illustration of a portion of a structure in an assembled condition that includes a first component coupled to second component; FIG.",
+    "related": "20240385588",
+    "cited": "6618505",
+    "owner": "The Boeing Company",
+    "date": "Oct 27, 2026"
+  },
+  "12754006": {
+    "title": "Measuring apparatus for angularly adjustable support tool indexes and related methods",
+    "url": "https://patents.justia.com/patent/12754006",
+    "claim": "1. A measuring apparatus for measuring an angularly adjustable indexing component, the measuring apparatus comprising: a support fixture having a datum flange, wherein an indexing face of the angularly adjustable indexing component is axially adjustable relative to the datum flange, and wherein the datum flange comprises at least a first hole and second hole extending therethrough; and at least one displacement indicator, wherein a portion of the at least one displacement indicator is configured to be positioned to extend through the first hole of the datum flange such that the at least one displacement indicator is at least substantially parallel to a nominal centerline of the indexing face, wherein the at least one displacement indicator is configured to engage a surface of a part that is clamped against the indexing face when the at least one displacement indicator extends through the first hole in the datum flange, such that the at least one displacement indicator is configured to measure a first pivotal displacement of the part relative to a nominal position of the part, wherein the portion of the at least one displacement indicator is further configured to be positioned to extend through the second hole of the datum flange such that the at least one displacement indicator is at least substantially parallel to the nominal centerline of the indexing face, wherein the at least one displacement indicator is configured to engage the surface of the part that is clamped against the indexing face when the at least one displacement indicator extends through the second hole in the datum flange, such that the at least one displacement indicator is configured to measure a second pivotal displacement of the part relative to the nominal position of the part, and wherein the measured first and second pivotal displacements enable determination of an axial orientation of the indexing face relative to the nominal position of the part.",
+    "figure": "FIG. 1 is a cross-sectional view of an example of a support tool index according to the present disclosure, with the support tool index shown clamped to a part.",
+    "related": "20250362121",
+    "cited": "5604974",
+    "owner": "The Boeing Company",
+    "date": "Oct 6, 2026"
+  },
+  "12670580": {
+    "title": "Systems, apparatuses, and methods for inspecting inner surfaces of holes using pixel-intensity analysis",
+    "url": "https://patents.justia.com/patent/12670580",
+    "claim": "1. An inspection system comprising: a scanner configured to scan an inner surface of a hole and to generate a plurality of images, wherein each one of the images represents one of a plurality of sections of the inner surface, and wherein at least a portion of the scanner is configured to be inserted into the hole; and a processor coupled to the scanner to receive the plurality of images, wherein the processor is programmed to: determine a reflection angle of the scanner based on a known curvature of the inner surface; combine the plurality of images to form an image that represents the inner surface of the hole; determine pixel-intensity values of pixels of the image, wherein the pixel-intensity values represent optical reflectivity of the inner surface; compensate for variations in the optical reflectivity of the inner surface due to a curvature of the inner surface by: comparing the pixel-intensity values represented in the image to a reference-intensity value; and upscaling or downscaling one or more of the pixel-intensity values represented in the image based on the reference-intensity value and the reflection angle of the scanner and the inner surface of the hole to generate compensated pixel-intensity values; and evaluate the inner surface to distinguish between coated surface area and uncoated surface area based on the compensated pixel-intensity values of the image by comparing the compensated pixel-intensity values to a threshold-intensity value, wherein the compensated pixel-intensity values represent the optical reflectivity of the inner surface compensated for variations due to the curvature.",
+    "figure": "FIG. 1 is a schematic, elevation view of an example of a scanner positioned in a hole in an object; FIG.",
+    "related": "20240420308",
+    "cited": "9292726",
+    "owner": "The Boeing Company",
+    "date": "Jun 30, 2026"
+  },
+  "12789269": {
+    "title": "Reverse countersink cutting assemblies, reverse countersinking assemblies and methods for reverse countersinking a through hole in a workpiece",
+    "url": "https://patents.justia.com/patent/12789269",
+    "claim": "1. A reverse countersink cutting assembly, comprising: a countersink cutting head defining a longitudinal axis extending from a cutter distal end through a cutter proximal end, the countersink cutting head comprising a cutter distal portion, a cutting portion and a cutter proximal portion axially spaced along the longitudinal axis, the cutting portion defining a countersink cutting range; a depth stop sleeve comprising a central cavity that coaxially receives the cutter proximal portion of the countersink cutting head and further comprising one or more projections that extend coaxially along the longitudinal axis to a predetermined point within the countersink cutting range to define a depth of cut for the reverse countersink cutting assembly; and a fastener that retains the depth stop sleeve on the countersink cutting head, wherein the fastener comprises a threaded portion for threaded engagement with the countersink cutting head.",
+    "figure": "FIG. 1 is a cross-sectional view of an example of a reverse countersink cutting assembly; FIG.",
+    "related": "20250108444",
+    "cited": "2308447",
+    "owner": "The Boeing Company",
+    "date": "Nov 10, 2026"
+  },
+  "12762300": {
+    "title": "Methods for developing path plans for rollout compaction of composite plies during composite manufacturing",
+    "url": "https://patents.justia.com/patent/12762300",
+    "claim": "1. A method for developing a path plan for rollout compaction of a composite ply during composite manufacturing, comprising: selecting a working path plan data file from a working path plan repository, the working path plan data file defining the path plan for a compaction roller to compact a ceramic matrix composite ply on a layup tool or on a prior placed ply on the layup tool; running a path adaptation application program to access compaction history data files in a compaction history repository relating to the working path plan data file and to identify at least one inconsistency in the compaction history data files that is not resolved in the working path plan data file; and generating at least one path adaptation for the working path plan data file based on the at least one inconsistency that is not resolved to form an adapted path plan data file defining an adapted path plan that includes the at least one path adaptation.",
+    "figure": "FIG. 1 is a flow diagram of an example of a method for developing a path plan for rollout compaction of a composite ply during composite manufacturing; FIG.",
+    "related": "20250170755",
+    "cited": "11130329",
+    "owner": "The Boeing Company",
+    "date": "Oct 13, 2026"
+  },
+  "12611823": {
+    "title": "In-tool compaction for composite structures",
+    "url": "https://patents.justia.com/patent/12611823",
+    "claim": "1. An in-tool system for compacting an out-of-plane feature of a composite structure, comprising: a cavity formed in a tool, the cavity comprising an angled surface; a stiffener preform comprising an out-of-plane feature, the out-of-plane feature comprising a compaction surface; an insert comprising a first face complementary to the angled surface and a second face complementary to the compaction surface, the first face opposite the second face; a second insert, the second insert comprising a third face complementary to a second angled surface of the cavity and a fourth face complementary to a second compaction surface of the out-of-plane feature, the second insert continuously spaced from the insert on opposite sides of the out-of-plane feature; and a preform holding fixture having a cross section complementary to the angled surface of the cavity and the first face of the insert, the preform holding fixture in contact with and configured to constrain the insert, the second insert, and the stiffener preform; wherein the preform holding fixture, the stiffener preform, the insert, and the second insert form a stiffener preform assembly, the stiffener preform assembly configured to be transported to and inserted into the cavity as a whole.",
+    "figure": "FIG. 1 is an illustration of a block diagram of a manufacturing environment in accordance with an illustrative example; FIG.",
+    "related": "20240190087",
+    "cited": "4721593",
+    "owner": "The Boeing Company",
+    "date": "Apr 28, 2026"
+  },
+  "12687505": {
+    "title": "Radiographic inspection of mechanical fasteners",
+    "url": "https://patents.justia.com/patent/12687505",
+    "claim": "1. A system for automated inspection of an installed fastener, the system comprising: a radiographic generator operable for directing beams of electromagnetic radiation toward a workpiece having the installed fastener; a radiographic image sensor configured to collect a radiographic image of the workpiece and the installed fastener; and a computer device in communication with the radiographic image sensor, wherein the computer device is configured to process the radiographic image via one or more trained characterization models trained on radiographic images of defected and non-defected fasteners to thereby localize the installed fastener within the radiographic image, identify a presence or absence of an internal defect in the installed fastener, characterize a quality of the installed fastener based on the presence or absence of the internal material defect, and generate an inspection report indicative of the quality of the fastener, the inspection report including an annotated radiographic image identifying a location of the internal material defect within the installed fastener.",
+    "figure": "FIG. 1 is a flow diagram illustrating an automated fastener inspection process in accordance with the disclosure.",
+    "related": "20260002894",
+    "cited": "20180186475",
+    "owner": "The Boeing Company",
+    "date": "Jul 21, 2026"
+  },
+  "20260411428": {
+    "title": "SYSTEM AND METHOD FOR USING AN OVERLAY TO INSPECT A BULB DIAMETER OF AN INSTALLED ONE-SIDED FASTENER IN A STRUCTURE",
+    "url": "https://patents.justia.com/patent/20260411428",
+    "claim": "1. A system for using an overlay to inspect a bulb diameter of an installed one-sided fastener in a structure, the system comprising: the structure having a front side and a back side, and a plurality of holes formed through the structure; the installed one-sided fastener installed through one of the plurality of holes in proximity to an open hole of the plurality of holes, the installed one-sided fastener having a fastener body protruding from the back side of the structure, and the installed one-sided fastener having a nut portion and a fastener bulb with the bulb diameter; an optical imaging system comprising: a probe having a probe tip coupled to a probe rod, the probe tip inserted into the open hole; and at least one camera coupled to the probe, the at least one camera comprising at least one light element, a lens opening, and at least one camera sensor; image data captured and generated with the at least one camera, the image data comprising an image of the installed one-sided fastener against the back side of the structure captured from a position beyond the back side of the structure; and a post image processing system to process the image data, the post image processing system comprising: a distance data input comprising a distance between a fastener center of the installed one-sided fastener and the at least one camera inserted through the open hole and capturing the image; a fastener centerline data input comprising a calculated fastener centerline of the installed one-sided fastener; and the overlay determined using the distance data input and the fastener centerline data input, the overlay comprising minimum bulb diameter reference lines projected onto the image of the installed one-sided fastener, wherein the image of the fastener bulb having the overlay is inspected, via an inspection, to determine if the bulb diameter of the fastener bulb meets a bulb diameter predetermined requirement.",
+    "figure": "FIGS. 2 B, 6 A , the fastener bulb 30 has outermost edges 31 , such as a first outermost edge 31 a and a second outermost edge 31 b .",
+    "related": "",
+    "cited": "",
+    "owner": "The Boeing Company",
+    "date": "Dec 24, 2026"
+  },
+  "12759101": {
+    "title": "Systems and methods for removing a cap seal from a fastener",
+    "url": "https://patents.justia.com/patent/12759101",
+    "claim": "1. A system for removing a cap seal from a fastener, the system comprising: a seal remover including fingers outwardly extending from a base, wherein the fingers are deflectable and configured to frictionally engage the cap seal, wherein the fingers include one or more first fingers and one or more second fingers, wherein the one or more first fingers are sized, shaped, or configured differently than the one or more second fingers, wherein passages are defined between the fingers, wherein the seal remover is configured to be coupled to a distal end of an operative portion of a tool, wherein the tool is configured to be operated to rotate the seal remover in relation to the cap seal so that the fingers remove the cap seal from the fastener, and wherein removed portions of the cap seal are discharged through and out of the passages.",
+    "figure": "FIG. 1 illustrates a block diagram of a system for removing a cap seal from a fastener, according to an example of the present disclosure.",
+    "related": "20260175334",
+    "cited": "3837244",
+    "owner": "The Boeing Company",
+    "date": "Oct 13, 2026"
+  },
+  "12752407": {
+    "title": "Fastener removal tools and methods",
+    "url": "https://patents.justia.com/patent/12752407",
+    "claim": "1. A tool comprising: a first lever comprising a first handle and a first jaw; a second lever pivotally coupled to the first lever at a pivot joint and comprising a second handle and a second jaw, wherein: the pivot joint has a pivot axis that resides in a first virtual pivot plane and a second virtual pivot plane that is perpendicular to the first virtual pivot plane; the first lever and the second lever are configured for pivoting to move the first jaw and the second jaw between an open position and a closed position; the first jaw comprises: a first arm extending along a first longitudinal axis that is parallel to the second virtual pivot plane and comprising a first arm base connected to the first lever and a first arm end opposite the first arm base along the first longitudinal axis, wherein, along a first virtual arm plane that is perpendicular to the second virtual pivot plane, the first arm base is wider than the first arm end; and a first prong extending from the first arm end along a first virtual prong plane that is at least approximately perpendicular to the first longitudinal axis of the first arm, wherein the first prong is wedge-shaped, in cross section when viewed in a direction parallel to the first virtual prong plane, tapers inwardly along the first virtual prong plane from a larger dimension at a first prong base to a to a smaller dimension at a first prong tip, and has a shape of a trapezoid with the first base being arcuate, when viewed along the first longitudinal axis; and the second jaw comprises: a second arm extending along a second longitudinal axis that is parallel to the second virtual pivot plane and comprising a second arm base and a second arm end opposite the second arm base along the second longitudinal axis; and a second prong extending from the second arm end along a second virtual prong plane that is at least approximately perpendicular to the second longitudinal axis of the second arm, wherein the second prong is wedge-shaped, in cross section when viewed in a direction parallel to the second virtual prong plane, tapers inwardly along the second virtual prong plane from a larger dimension at a second prong base to smaller dimension at a second prong tip, and comprises an arcuate recess along the second virtual prong plane extending from the second tip toward the second base.",
+    "figure": "FIG. 1 is a schematic block diagram of an example of a tool for removing a fastener; FIG.",
+    "related": "20260001203",
+    "cited": "404811",
+    "owner": "The Boeing Company",
+    "date": "Oct 6, 2026"
+  },
+  "11967842": {
+    "title": "Smart battery disconnect and protection architecture for airborne high-power modular multi-string battery pack",
+    "url": "https://patents.justia.com/patent/11967842",
+    "claim": "1. A battery system comprising: positive and negative busbars; a battery pack comprising a first battery string that includes first and second half-strings; a first string contactor connected to the positive busbar and to the first half-string; a first mid-point disconnect circuit connected to the first and second half-strings; a first mid-point current sensor configured to measure current flowing through the first mid-point disconnect circuit; and a first smart mid-point disconnect unit configured to open the first mid-point disconnect circuit following receipt of an output from the first mid-point current sensor indicating over-current flowing through the first mid-point disconnect circuit, wherein the first smart mid-point disconnect unit is further configured to open the first string contactor after opening the first mid-point disconnect circuit.",
+    "figure": "FIG. 1 is a diagram representing an aerospace electric propulsion system architecture with a single propulsor in accordance with one embodiment.",
+    "related": "20220115878",
+    "cited": "8760094",
+    "owner": "The Boeing Company",
+    "date": "Apr 23, 2024"
+  },
+  "12681105": {
+    "title": "Monitoring self-discharge in operating battery cells",
+    "url": "https://patents.justia.com/patent/12681105",
+    "claim": "1. A battery system, comprising: a battery comprising a plurality of battery cells, each cell of the plurality of battery cells having a resistor across the respective cell; and a computing system operably connected to the plurality of battery cells, the computing system comprising: memory storing computer program instructions for monitoring self-discharge in the battery cells, and at least one processor configured to execute the computer program instructions, wherein the computer program instructions are configured to cause the at least one processor to: detect cell voltages for the plurality of battery cells over time, run the detected cell voltages through a neural network to detect cell-to-cell charge voltage imbalances between the plurality of battery cells while the plurality of battery cells are at peak charge voltages over a time window, and control resistances across the plurality of battery cells to maintain voltage balance between the plurality of battery cells based on output from the neural network by turning respective resistors of the plurality of battery cells on and off based on a difference between a peak voltage of a respective cell and peak voltages of other battery cells of the plurality of battery cells.",
+    "figure": "FIG. 1 illustrates a Long Short-Term Memory (LSTM) neural network unit.",
+    "related": "20240204538",
+    "cited": "20160099587",
+    "owner": "THE AEROSPACE CORPORATION",
+    "date": "Jul 14, 2026"
+  }
+}
