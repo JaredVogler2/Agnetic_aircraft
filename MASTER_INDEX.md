@@ -1,0 +1,455 @@
+# Research catalog
+
+[Dashboard](dashboard/index.html) · [787 focus](00_Executive_Summary/787.md) · [Rankings](09_Financial_Analysis/README.md)
+
+- [BRF-0787](dashboard/index.html#BRF-0787) 787 Dreamliner • program assessment
+- [CMP-0001](dashboard/index.html#CMP-0001) Twin lag bridge • feature comparison
+- [CMP-0002](dashboard/index.html#CMP-0002) Rebound fork • feature comparison
+- [CMP-0003](dashboard/index.html#CMP-0003) Guard ladder • feature comparison
+- [CMP-0004](dashboard/index.html#CMP-0004) Flow proof shoe • feature comparison
+- [CMP-0005](dashboard/index.html#CMP-0005) Paired wick saddle • feature comparison
+- [CMP-0006](dashboard/index.html#CMP-0006) Load loop bridge • feature comparison
+- [CMP-0007](dashboard/index.html#CMP-0007) Reversing air mandrel • feature comparison
+- [CMP-0008](dashboard/index.html#CMP-0008) Split tread witness • feature comparison
+- [CMP-0009](dashboard/index.html#CMP-0009) Return work collar • feature comparison
+- [CMP-0010](dashboard/index.html#CMP-0010) Peel drum guard • feature comparison
+- [CMP-0011](dashboard/index.html#CMP-0011) Custody debit tag • feature comparison
+- [DEC-0001](dashboard/index.html#DEC-0001) Research decision 0001
+- [DEC-0002](dashboard/index.html#DEC-0002) Research decision 0002
+- [DEC-0003](dashboard/index.html#DEC-0003) Research decision 0003
+- [DEC-0004](dashboard/index.html#DEC-0004) Research decision 0004
+- [DEC-0005](dashboard/index.html#DEC-0005) Research decision 0005
+- [DEC-0006](dashboard/index.html#DEC-0006) Research decision 0006
+- [DEV-0001](dashboard/index.html#DEV-0001) Twin lag bridge • technical review
+- [DEV-0002](dashboard/index.html#DEV-0002) Rebound fork • technical review
+- [DEV-0003](dashboard/index.html#DEV-0003) Guard ladder • technical review
+- [DEV-0004](dashboard/index.html#DEV-0004) Flow proof shoe • technical review
+- [DEV-0005](dashboard/index.html#DEV-0005) Paired wick saddle • technical review
+- [DEV-0006](dashboard/index.html#DEV-0006) Load loop bridge • technical review
+- [DEV-0007](dashboard/index.html#DEV-0007) Reversing air mandrel • technical review
+- [DEV-0008](dashboard/index.html#DEV-0008) Split tread witness • technical review
+- [DEV-0009](dashboard/index.html#DEV-0009) Return work collar • technical review
+- [DEV-0010](dashboard/index.html#DEV-0010) Peel drum guard • technical review
+- [DEV-0011](dashboard/index.html#DEV-0011) Custody debit tag • technical review
+- [DEV-0012](dashboard/index.html#DEV-0012) Captive vacancy board • technical review
+- [DEV-0013](dashboard/index.html#DEV-0013) Balance shadow tray • technical review
+- [DEV-0014](dashboard/index.html#DEV-0014) Gradient witness rail • technical review
+- [DEV-0015](dashboard/index.html#DEV-0015) Crevice clock • technical review
+- [DEV-0016](dashboard/index.html#DEV-0016) Thermal fingerprint blanket • technical review
+- [DEV-0017](dashboard/index.html#DEV-0017) Dose peel ladder • technical review
+- [DEV-0018](dashboard/index.html#DEV-0018) Core proxy spool • technical review
+- [DEV-0019](dashboard/index.html#DEV-0019) Wear fuse braid • technical review
+- [DEV-0020](dashboard/index.html#DEV-0020) Event latch comb • technical review
+- [DEV-0021](dashboard/index.html#DEV-0021) Conformal mask shoe • technical review
+- [DEV-0022](dashboard/index.html#DEV-0022) Closure ruler • technical review
+- [DEV-0023](dashboard/index.html#DEV-0023) Kit reserve exchange • technical review
+- [DEV-0024](dashboard/index.html#DEV-0024) Trim rail yoke • technical review
+- [DEV-0025](dashboard/index.html#DEV-0025) Boundary chase array • technical review
+- [EXP-0001](dashboard/index.html#EXP-0001) Twin lag bridge • falsification
+- [EXP-0002](dashboard/index.html#EXP-0002) Rebound fork • falsification
+- [EXP-0003](dashboard/index.html#EXP-0003) Guard ladder • falsification
+- [EXP-0004](dashboard/index.html#EXP-0004) Flow proof shoe • falsification
+- [EXP-0005](dashboard/index.html#EXP-0005) Paired wick saddle • falsification
+- [EXP-0006](dashboard/index.html#EXP-0006) Load loop bridge • falsification
+- [EXP-0007](dashboard/index.html#EXP-0007) Reversing air mandrel • falsification
+- [EXP-0008](dashboard/index.html#EXP-0008) Split tread witness • falsification
+- [EXP-0009](dashboard/index.html#EXP-0009) Return work collar • falsification
+- [EXP-0010](dashboard/index.html#EXP-0010) Peel drum guard • falsification
+- [EXP-0011](dashboard/index.html#EXP-0011) Custody debit tag • falsification
+- [EXP-0012](dashboard/index.html#EXP-0012) Captive vacancy board • falsification
+- [EXP-0013](dashboard/index.html#EXP-0013) Balance shadow tray • falsification
+- [EXP-0014](dashboard/index.html#EXP-0014) Gradient witness rail • falsification
+- [EXP-0015](dashboard/index.html#EXP-0015) Crevice clock • falsification
+- [EXP-0016](dashboard/index.html#EXP-0016) Thermal fingerprint blanket • falsification
+- [EXP-0017](dashboard/index.html#EXP-0017) Dose peel ladder • falsification
+- [EXP-0018](dashboard/index.html#EXP-0018) Core proxy spool • falsification
+- [EXP-0019](dashboard/index.html#EXP-0019) Wear fuse braid • falsification
+- [EXP-0020](dashboard/index.html#EXP-0020) Event latch comb • falsification
+- [EXP-0021](dashboard/index.html#EXP-0021) Conformal mask shoe • falsification
+- [EXP-0022](dashboard/index.html#EXP-0022) Closure ruler • falsification
+- [EXP-0023](dashboard/index.html#EXP-0023) Kit reserve exchange • falsification
+- [EXP-0024](dashboard/index.html#EXP-0024) Trim rail yoke • falsification
+- [EXP-0025](dashboard/index.html#EXP-0025) Boundary chase array • falsification
+- [FML-0001](dashboard/index.html#FML-0001) Sealant handling delay • failure mode
+- [FML-0002](dashboard/index.html#FML-0002) Connector seating escapes • failure mode
+- [FML-0003](dashboard/index.html#FML-0003) Bag perimeter leaks • failure mode
+- [FML-0004](dashboard/index.html#FML-0004) Hidden drilling debris • failure mode
+- [FML-0005](dashboard/index.html#FML-0005) Cabin plumbing leaks • failure mode
+- [FML-0006](dashboard/index.html#FML-0006) Shim fit iteration • failure mode
+- [FML-0007](dashboard/index.html#FML-0007) Bore inspection variability • failure mode
+- [FML-0008](dashboard/index.html#FML-0008) Ply compaction bridges • failure mode
+- [FML-0009](dashboard/index.html#FML-0009) Blind fastener verification • failure mode
+- [FML-0010](dashboard/index.html#FML-0010) Cap seal removal damage • failure mode
+- [FML-0011](dashboard/index.html#FML-0011) Battery reserve loss • failure mode
+- [FML-0012](dashboard/index.html#FML-0012) Unrecorded removals • failure mode
+- [FML-0013](dashboard/index.html#FML-0013) Tool accountability • failure mode
+- [FML-0014](dashboard/index.html#FML-0014) Bond contamination • failure mode
+- [FML-0015](dashboard/index.html#FML-0015) Storage corrosion • failure mode
+- [FML-0016](dashboard/index.html#FML-0016) Repair heat gradients • failure mode
+- [FML-0017](dashboard/index.html#FML-0017) Temporary protection residue • failure mode
+- [FML-0018](dashboard/index.html#FML-0018) Cold chain uncertainty • failure mode
+- [FML-0019](dashboard/index.html#FML-0019) Harness chafe • failure mode
+- [FML-0020](dashboard/index.html#FML-0020) Intermittent continuity • failure mode
+- [FML-0021](dashboard/index.html#FML-0021) Paint masking labor • failure mode
+- [FML-0022](dashboard/index.html#FML-0022) Inspection registration • failure mode
+- [FML-0023](dashboard/index.html#FML-0023) Supplier kit shortages • failure mode
+- [FML-0024](dashboard/index.html#FML-0024) Panel handling strain • failure mode
+- [FML-0025](dashboard/index.html#FML-0025) Composite repair mapping • failure mode
+- [HYP-0001](dashboard/index.html#HYP-0001) Twin lag bridge • hypothesis
+- [HYP-0002](dashboard/index.html#HYP-0002) Rebound fork • hypothesis
+- [HYP-0003](dashboard/index.html#HYP-0003) Guard ladder • hypothesis
+- [HYP-0004](dashboard/index.html#HYP-0004) Flow proof shoe • hypothesis
+- [HYP-0005](dashboard/index.html#HYP-0005) Paired wick saddle • hypothesis
+- [HYP-0006](dashboard/index.html#HYP-0006) Load loop bridge • hypothesis
+- [HYP-0007](dashboard/index.html#HYP-0007) Reversing air mandrel • hypothesis
+- [HYP-0008](dashboard/index.html#HYP-0008) Split tread witness • hypothesis
+- [HYP-0009](dashboard/index.html#HYP-0009) Return work collar • hypothesis
+- [HYP-0010](dashboard/index.html#HYP-0010) Peel drum guard • hypothesis
+- [HYP-0011](dashboard/index.html#HYP-0011) Custody debit tag • hypothesis
+- [HYP-0012](dashboard/index.html#HYP-0012) Captive vacancy board • hypothesis
+- [HYP-0013](dashboard/index.html#HYP-0013) Balance shadow tray • hypothesis
+- [HYP-0014](dashboard/index.html#HYP-0014) Gradient witness rail • hypothesis
+- [HYP-0015](dashboard/index.html#HYP-0015) Crevice clock • hypothesis
+- [HYP-0016](dashboard/index.html#HYP-0016) Thermal fingerprint blanket • hypothesis
+- [HYP-0017](dashboard/index.html#HYP-0017) Dose peel ladder • hypothesis
+- [HYP-0018](dashboard/index.html#HYP-0018) Core proxy spool • hypothesis
+- [HYP-0019](dashboard/index.html#HYP-0019) Wear fuse braid • hypothesis
+- [HYP-0020](dashboard/index.html#HYP-0020) Event latch comb • hypothesis
+- [HYP-0021](dashboard/index.html#HYP-0021) Conformal mask shoe • hypothesis
+- [HYP-0022](dashboard/index.html#HYP-0022) Closure ruler • hypothesis
+- [HYP-0023](dashboard/index.html#HYP-0023) Kit reserve exchange • hypothesis
+- [HYP-0024](dashboard/index.html#HYP-0024) Trim rail yoke • hypothesis
+- [HYP-0025](dashboard/index.html#HYP-0025) Boundary chase array • hypothesis
+- [INV-0001](dashboard/index.html#INV-0001) Twin lag bridge
+- [INV-0002](dashboard/index.html#INV-0002) Snap mix lip
+- [INV-0003](dashboard/index.html#INV-0003) Dry perimeter gasket
+- [INV-0004](dashboard/index.html#INV-0004) Phase buffer comb
+- [INV-0005](dashboard/index.html#INV-0005) Rebound fork
+- [INV-0006](dashboard/index.html#INV-0006) Glow path comb
+- [INV-0007](dashboard/index.html#INV-0007) Echo crimp collar
+- [INV-0008](dashboard/index.html#INV-0008) Keyed routing loom
+- [INV-0009](dashboard/index.html#INV-0009) Guard ladder
+- [INV-0010](dashboard/index.html#INV-0010) Whistle rail
+- [INV-0011](dashboard/index.html#INV-0011) Fold memory tape
+- [INV-0012](dashboard/index.html#INV-0012) Rolling membrane lid
+- [INV-0013](dashboard/index.html#INV-0013) Flow proof shoe
+- [INV-0014](dashboard/index.html#INV-0014) Indexed catch ribbon
+- [INV-0015](dashboard/index.html#INV-0015) Reversible flute sleeve
+- [INV-0016](dashboard/index.html#INV-0016) Optical scattering gate
+- [INV-0017](dashboard/index.html#INV-0017) Paired wick saddle
+- [INV-0018](dashboard/index.html#INV-0018) Pulse map valve
+- [INV-0019](dashboard/index.html#INV-0019) Swell latch cup
+- [INV-0020](dashboard/index.html#INV-0020) Dry line test hood
+- [INV-0021](dashboard/index.html#INV-0021) Load loop bridge
+- [INV-0022](dashboard/index.html#INV-0022) Optical wedge ruler
+- [INV-0023](dashboard/index.html#INV-0023) Peel stack cassette
+- [INV-0024](dashboard/index.html#INV-0024) Compliant datum rib
+- [INV-0025](dashboard/index.html#INV-0025) Reversing air mandrel
+- [INV-0026](dashboard/index.html#INV-0026) Replica spindle
+- [INV-0027](dashboard/index.html#INV-0027) Edge shadow cap
+- [INV-0028](dashboard/index.html#INV-0028) Torque scriber substitute
+- [INV-0029](dashboard/index.html#INV-0029) Split tread witness
+- [INV-0030](dashboard/index.html#INV-0030) Tension fan
+- [INV-0031](dashboard/index.html#INV-0031) Soft die wave
+- [INV-0032](dashboard/index.html#INV-0032) Printed shear grid
+- [INV-0033](dashboard/index.html#INV-0033) Return work collar
+- [INV-0034](dashboard/index.html#INV-0034) Mirror bead wand
+- [INV-0035](dashboard/index.html#INV-0035) Resonant tail gauge
+- [INV-0036](dashboard/index.html#INV-0036) Expandable witness bore
+- [INV-0037](dashboard/index.html#INV-0037) Peel drum guard
+- [INV-0038](dashboard/index.html#INV-0038) Cooling cuff
+- [INV-0039](dashboard/index.html#INV-0039) Sonic debond ring
+- [INV-0040](dashboard/index.html#INV-0040) Cast pull socket
+- [INV-0041](dashboard/index.html#INV-0041) Custody debit tag
+- [INV-0042](dashboard/index.html#INV-0042) Bench sentinel
+- [INV-0043](dashboard/index.html#INV-0043) Service cart escrow
+- [INV-0044](dashboard/index.html#INV-0044) Redox buffer module
+- [INV-0045](dashboard/index.html#INV-0045) Captive vacancy board
+- [INV-0046](dashboard/index.html#INV-0046) Break pattern ring
+- [INV-0047](dashboard/index.html#INV-0047) Sequence camera mat
+- [INV-0048](dashboard/index.html#INV-0048) Twin signature wrench dock
+- [INV-0049](dashboard/index.html#INV-0049) Balance shadow tray
+- [INV-0050](dashboard/index.html#INV-0050) Resonant drawer
+- [INV-0051](dashboard/index.html#INV-0051) Optical tether line
+- [INV-0052](dashboard/index.html#INV-0052) Captive bit carousel
+- [INV-0053](dashboard/index.html#INV-0053) Gradient witness rail
+- [INV-0054](dashboard/index.html#INV-0054) Plasma dose ribbon
+- [INV-0055](dashboard/index.html#INV-0055) Vacuum transfer stamp
+- [INV-0056](dashboard/index.html#INV-0056) Peel enclosure
+- [INV-0057](dashboard/index.html#INV-0057) Crevice clock
+- [INV-0058](dashboard/index.html#INV-0058) Dew shutter
+- [INV-0059](dashboard/index.html#INV-0059) Ion sponge seam
+- [INV-0060](dashboard/index.html#INV-0060) Radiative canopy switch
+- [INV-0061](dashboard/index.html#INV-0061) Thermal fingerprint blanket
+- [INV-0062](dashboard/index.html#INV-0062) Heat pipe hoop
+- [INV-0063](dashboard/index.html#INV-0063) Lossy mesh susceptor
+- [INV-0064](dashboard/index.html#INV-0064) Curie clamp array
+- [INV-0065](dashboard/index.html#INV-0065) Dose peel ladder
+- [INV-0066](dashboard/index.html#INV-0066) Static wrap pocket
+- [INV-0067](dashboard/index.html#INV-0067) Water triggered release liner
+- [INV-0068](dashboard/index.html#INV-0068) Vacuum quilt cover
+- [INV-0069](dashboard/index.html#INV-0069) Core proxy spool
+- [INV-0070](dashboard/index.html#INV-0070) Expiry auction
+- [INV-0071](dashboard/index.html#INV-0071) Latent heat end caps
+- [INV-0072](dashboard/index.html#INV-0072) Dielectric thaw clamp
+- [INV-0073](dashboard/index.html#INV-0073) Wear fuse braid
+- [INV-0074](dashboard/index.html#INV-0074) Floating saddle
+- [INV-0075](dashboard/index.html#INV-0075) Optical strain lace
+- [INV-0076](dashboard/index.html#INV-0076) Geodesic clip jig
+- [INV-0077](dashboard/index.html#INV-0077) Event latch comb
+- [INV-0078](dashboard/index.html#INV-0078) Coded mirror plugs
+- [INV-0079](dashboard/index.html#INV-0079) Thermoelastic fault stage
+- [INV-0080](dashboard/index.html#INV-0080) Sparse flex planner
+- [INV-0081](dashboard/index.html#INV-0081) Conformal mask shoe
+- [INV-0082](dashboard/index.html#INV-0082) Gel plotter
+- [INV-0083](dashboard/index.html#INV-0083) Air curtain stencil
+- [INV-0084](dashboard/index.html#INV-0084) Capillary moat tape
+- [INV-0085](dashboard/index.html#INV-0085) Closure ruler
+- [INV-0086](dashboard/index.html#INV-0086) Echo landmarks
+- [INV-0087](dashboard/index.html#INV-0087) Tension tripod
+- [INV-0088](dashboard/index.html#INV-0088) Polar texture map
+- [INV-0089](dashboard/index.html#INV-0089) Kit reserve exchange
+- [INV-0090](dashboard/index.html#INV-0090) Nested return bins
+- [INV-0091](dashboard/index.html#INV-0091) Substitution graph stencil
+- [INV-0092](dashboard/index.html#INV-0092) Supplier pulse card
+- [INV-0093](dashboard/index.html#INV-0093) Trim rail yoke
+- [INV-0094](dashboard/index.html#INV-0094) Gravity return cradle
+- [INV-0095](dashboard/index.html#INV-0095) Vacuum grip mosaic
+- [INV-0096](dashboard/index.html#INV-0096) Passive alignment petals
+- [INV-0097](dashboard/index.html#INV-0097) Boundary chase array
+- [INV-0098](dashboard/index.html#INV-0098) Thermal phase stamp
+- [INV-0099](dashboard/index.html#INV-0099) Shearography bladder
+- [INV-0100](dashboard/index.html#INV-0100) Scattering tile
+- [OPP-0001](dashboard/index.html#OPP-0001) Shipyard Joints
+- [OPP-0002](dashboard/index.html#OPP-0002) Automotive Loom Shops
+- [OPP-0003](dashboard/index.html#OPP-0003) Wind Blade Tooling
+- [OPP-0004](dashboard/index.html#OPP-0004) Machine Shops
+- [OPP-0005](dashboard/index.html#OPP-0005) Appliance Commissioning
+- [OPP-0006](dashboard/index.html#OPP-0006) Rail Car Assembly
+- [OPP-0007](dashboard/index.html#OPP-0007) Hydraulic Cylinders
+- [OPP-0008](dashboard/index.html#OPP-0008) Tape Converting
+- [OPP-0009](dashboard/index.html#OPP-0009) Truck Body Assembly
+- [OPP-0010](dashboard/index.html#OPP-0010) Marine Overhaul
+- [OPP-0011](dashboard/index.html#OPP-0011) Industrial Standby Stock
+- [OPP-0012](dashboard/index.html#OPP-0012) Rail Depot
+- [OPP-0013](dashboard/index.html#OPP-0013) Mobile Repair
+- [OPP-0014](dashboard/index.html#OPP-0014) Electronics Bonding
+- [OPP-0015](dashboard/index.html#OPP-0015) Marine Storage
+- [OPP-0016](dashboard/index.html#OPP-0016) Blade Repair
+- [OPP-0017](dashboard/index.html#OPP-0017) Vehicle Transport
+- [OPP-0018](dashboard/index.html#OPP-0018) Cold Chain Distribution
+- [OPP-0019](dashboard/index.html#OPP-0019) Ground Vehicles
+- [OPP-0020](dashboard/index.html#OPP-0020) Test Equipment
+- [OPP-0021](dashboard/index.html#OPP-0021) Boat Finishing
+- [OPP-0022](dashboard/index.html#OPP-0022) Civil Ndi
+- [OPP-0023](dashboard/index.html#OPP-0023) Hospital Supplies
+- [OPP-0024](dashboard/index.html#OPP-0024) Glass Handling
+- [OPP-0025](dashboard/index.html#OPP-0025) Wind Blade Service
+- [PAT-US10080475](dashboard/index.html#PAT-US10080475) Indicators of cleaning effectiveness of vacuum cleaners and systems to facilitate comparisons of cleaning effectiveness of vacuum cleaners
+- [PAT-US10288410](dashboard/index.html#PAT-US10288410) U.S. Patent for Method and system for identifying wire contact insertion holes of a connector
+- [PAT-US10314988](dashboard/index.html#PAT-US10314988) Gas flow indicator
+- [PAT-US10662584](dashboard/index.html#PAT-US10662584) Method, system and a computer program product for condition monitoring of a continuous element moving in a fiber web or paper finishing machine
+- [PAT-US10775162](dashboard/index.html#PAT-US10775162) Pneumatic plug gauge and measuring system
+- [PAT-US10843180](dashboard/index.html#PAT-US10843180) Delayed cure micro-encapsulated catalysts
+- [PAT-US11130329](dashboard/index.html#PAT-US11130329) U.S. Patent for Apparatus and method for peeling a liner away from a substrate
+- [PAT-US11241730](dashboard/index.html#PAT-US11241730) Portable test instrument for rivet nut setting tool
+- [PAT-US11264651](dashboard/index.html#PAT-US11264651) Method to detect current leakage from a vehicle battery
+- [PAT-US11655340](dashboard/index.html#PAT-US11655340) Dual cure sealants
+- [PAT-US11828730](dashboard/index.html#PAT-US11828730) Vacuum bag having integral ultrasonic transducers
+- [PAT-US11967842](dashboard/index.html#PAT-US11967842) Smart battery disconnect and protection architecture for airborne high-power modular multi-string battery pack
+- [PAT-US12559593](dashboard/index.html#PAT-US12559593) Dual cure sealants
+- [PAT-US12605759](dashboard/index.html#PAT-US12605759) Autoloading rivet installer with debris collection
+- [PAT-US12611823](dashboard/index.html#PAT-US12611823) In-tool compaction for composite structures
+- [PAT-US12623449](dashboard/index.html#PAT-US12623449) Composite backing layer peel starter
+- [PAT-US12631403](dashboard/index.html#PAT-US12631403) Method of making and a method of using a thermal transfer blanket system
+- [PAT-US12638405](dashboard/index.html#PAT-US12638405) X-ray line scan for foreign object debris detection
+- [PAT-US12670580](dashboard/index.html#PAT-US12670580) Systems, apparatuses, and methods for inspecting inner surfaces of holes using pixel-intensity analysis
+- [PAT-US12679050](dashboard/index.html#PAT-US12679050) Vacuum bag sealing system
+- [PAT-US12681105](dashboard/index.html#PAT-US12681105) Monitoring self-discharge in operating battery cells
+- [PAT-US12687505](dashboard/index.html#PAT-US12687505) Radiographic inspection of mechanical fasteners
+- [PAT-US12695991](dashboard/index.html#PAT-US12695991) Automated foreign object debris detection system using generative AI
+- [PAT-US12703028](dashboard/index.html#PAT-US12703028) Debris collection assembly
+- [PAT-US12711591](dashboard/index.html#PAT-US12711591) Automatic cable wire insertion verification
+- [PAT-US12715181](dashboard/index.html#PAT-US12715181) Scrolls that vacuum secure objects to complex surfaces
+- [PAT-US12723381](dashboard/index.html#PAT-US12723381) Water leak detection systems and methods for an internal cabin of a vehicle
+- [PAT-US12752407](dashboard/index.html#PAT-US12752407) Fastener removal tools and methods
+- [PAT-US12754006](dashboard/index.html#PAT-US12754006) Measuring apparatus for angularly adjustable support tool indexes and related methods
+- [PAT-US12759101](dashboard/index.html#PAT-US12759101) Systems and methods for removing a cap seal from a fastener
+- [PAT-US12762300](dashboard/index.html#PAT-US12762300) Methods for developing path plans for rollout compaction of composite plies during composite manufacturing
+- [PAT-US12770241](dashboard/index.html#PAT-US12770241) Cable wire insertion depth monitoring
+- [PAT-US12775264](dashboard/index.html#PAT-US12775264) Systems and methods for fabricating double-contoured shims
+- [PAT-US12789269](dashboard/index.html#PAT-US12789269) Reverse countersink cutting assemblies, reverse countersinking assemblies and methods for reverse countersinking a through hole in a workpiece
+- [PAT-US12800422](dashboard/index.html#PAT-US12800422) Active leakage detection
+- [PAT-US12836241](dashboard/index.html#PAT-US12836241) Method and tool system for manufacturing a component from a fiber-reinforced plastic
+- [PAT-US20110157576](dashboard/index.html#PAT-US20110157576) FLUID GAUGE WITH MULTIPLE REFERENCE GAPS
+- [PAT-US20160099587](dashboard/index.html#PAT-US20160099587) U.S. Patent Application for METHOD FOR CELL BALANCING FOR A PLURALITY OF BATTERY CELLS, AND BATTERY SYSTEM FOR PERFORMING SUCH A METHOD Pate
+- [PAT-US20180186475](dashboard/index.html#PAT-US20180186475) U.S. Patent Application for SYSTEM AND METHOD FOR REFURBISHING AIRCRAFT STRUCTURES Patent
+- [PAT-US20260225055](dashboard/index.html#PAT-US20260225055) FLOW RESTRICTORS FOR INTRODUCING ACCELERATORS INTO SEALANT MIXING CARTRIDGES
+- [PAT-US20260338631](dashboard/index.html#PAT-US20260338631) WATER LEAK DETECTION SYSTEMS AND METHODS FOR AN INTERNAL CABIN OF AN AIRCRAFT
+- [PAT-US20260411428](dashboard/index.html#PAT-US20260411428) SYSTEM AND METHOD FOR USING AN OVERLAY TO INSPECT A BULB DIAMETER OF AN INSTALLED ONE-SIDED FASTENER IN A STRUCTURE
+- [PAT-US4059981](dashboard/index.html#PAT-US4059981) U.S. Patent for Blind riveting tools
+- [PAT-US4541886](dashboard/index.html#PAT-US4541886) U.S. Patent for Automatic tape laying apparatus
+- [PAT-US4721593](dashboard/index.html#PAT-US4721593) U.S. Patent for Process for molding and curing a composite skin-stiffeners assembly
+- [PAT-US5604974](dashboard/index.html#PAT-US5604974) U.S. Patent for Apparatus for positioning a wing panel for riveting
+- [PAT-US5971011](dashboard/index.html#PAT-US5971011) U.S. Patent for Water shut-off valve and leak detection system
+- [PAT-US6618505](dashboard/index.html#PAT-US6618505) U.S. Patent for Method, apparatus and computer program product for determining shim shape
+- [PAT-US8650731](dashboard/index.html#PAT-US8650731) Rivet tool capable of measuring size of blind rivet
+- [PAT-US8760094](dashboard/index.html#PAT-US8760094) U.S. Patent for Power system protection
+- [PAT-US9292726](dashboard/index.html#PAT-US9292726) U.S. Patent for System and method for imaging evidence deposited on curved surfaces
+- [PAT-US9833981](dashboard/index.html#PAT-US9833981) U.S. Patent for Vacuum bag sealing system and method for composite parts
+- [PRB-0001](dashboard/index.html#PRB-0001) Sealant handling delay
+- [PRB-0002](dashboard/index.html#PRB-0002) Connector seating escapes
+- [PRB-0003](dashboard/index.html#PRB-0003) Bag perimeter leaks
+- [PRB-0004](dashboard/index.html#PRB-0004) Hidden drilling debris
+- [PRB-0005](dashboard/index.html#PRB-0005) Cabin plumbing leaks
+- [PRB-0006](dashboard/index.html#PRB-0006) Shim fit iteration
+- [PRB-0007](dashboard/index.html#PRB-0007) Bore inspection variability
+- [PRB-0008](dashboard/index.html#PRB-0008) Ply compaction bridges
+- [PRB-0009](dashboard/index.html#PRB-0009) Blind fastener verification
+- [PRB-0010](dashboard/index.html#PRB-0010) Cap seal removal damage
+- [PRB-0011](dashboard/index.html#PRB-0011) Battery reserve loss
+- [PRB-0012](dashboard/index.html#PRB-0012) Unrecorded removals
+- [PRB-0013](dashboard/index.html#PRB-0013) Tool accountability
+- [PRB-0014](dashboard/index.html#PRB-0014) Bond contamination
+- [PRB-0015](dashboard/index.html#PRB-0015) Storage corrosion
+- [PRB-0016](dashboard/index.html#PRB-0016) Repair heat gradients
+- [PRB-0017](dashboard/index.html#PRB-0017) Temporary protection residue
+- [PRB-0018](dashboard/index.html#PRB-0018) Cold chain uncertainty
+- [PRB-0019](dashboard/index.html#PRB-0019) Harness chafe
+- [PRB-0020](dashboard/index.html#PRB-0020) Intermittent continuity
+- [PRB-0021](dashboard/index.html#PRB-0021) Paint masking labor
+- [PRB-0022](dashboard/index.html#PRB-0022) Inspection registration
+- [PRB-0023](dashboard/index.html#PRB-0023) Supplier kit shortages
+- [PRB-0024](dashboard/index.html#PRB-0024) Panel handling strain
+- [PRB-0025](dashboard/index.html#PRB-0025) Composite repair mapping
+- [QUE-0001](dashboard/index.html#QUE-0001) Twin lag bridge • next decision
+- [QUE-0002](dashboard/index.html#QUE-0002) Rebound fork • next decision
+- [QUE-0003](dashboard/index.html#QUE-0003) Guard ladder • next decision
+- [QUE-0004](dashboard/index.html#QUE-0004) Flow proof shoe • next decision
+- [QUE-0005](dashboard/index.html#QUE-0005) Paired wick saddle • next decision
+- [QUE-0006](dashboard/index.html#QUE-0006) Load loop bridge • next decision
+- [QUE-0007](dashboard/index.html#QUE-0007) Reversing air mandrel • next decision
+- [QUE-0008](dashboard/index.html#QUE-0008) Split tread witness • next decision
+- [QUE-0009](dashboard/index.html#QUE-0009) Return work collar • next decision
+- [QUE-0010](dashboard/index.html#QUE-0010) Peel drum guard • next decision
+- [QUE-0011](dashboard/index.html#QUE-0011) Custody debit tag • next decision
+- [QUE-0012](dashboard/index.html#QUE-0012) Captive vacancy board • next decision
+- [QUE-0013](dashboard/index.html#QUE-0013) Balance shadow tray • next decision
+- [QUE-0014](dashboard/index.html#QUE-0014) Gradient witness rail • next decision
+- [QUE-0015](dashboard/index.html#QUE-0015) Crevice clock • next decision
+- [QUE-0016](dashboard/index.html#QUE-0016) Thermal fingerprint blanket • next decision
+- [QUE-0017](dashboard/index.html#QUE-0017) Dose peel ladder • next decision
+- [QUE-0018](dashboard/index.html#QUE-0018) Core proxy spool • next decision
+- [QUE-0019](dashboard/index.html#QUE-0019) Wear fuse braid • next decision
+- [QUE-0020](dashboard/index.html#QUE-0020) Event latch comb • next decision
+- [QUE-0021](dashboard/index.html#QUE-0021) Conformal mask shoe • next decision
+- [QUE-0022](dashboard/index.html#QUE-0022) Closure ruler • next decision
+- [QUE-0023](dashboard/index.html#QUE-0023) Kit reserve exchange • next decision
+- [QUE-0024](dashboard/index.html#QUE-0024) Trim rail yoke • next decision
+- [QUE-0025](dashboard/index.html#QUE-0025) Boundary chase array • next decision
+- [REJ-0001](dashboard/index.html#REJ-0001) Single loop clearance
+- [REJ-0002](dashboard/index.html#REJ-0002) Ledger replacing timer
+- [REJ-0003](dashboard/index.html#REJ-0003) Tack-free release
+- [REJ-0004](dashboard/index.html#REJ-0004) Two jet taper monopoly
+- [REJ-0005](dashboard/index.html#REJ-0005) Static vacuum proof
+- [REV-0002](dashboard/index.html#REV-0002) Connector seating escapes • red team
+- [REV-0003](dashboard/index.html#REV-0003) Bag perimeter leaks • red team
+- [REV-0004](dashboard/index.html#REV-0004) Hidden drilling debris • red team
+- [REV-0006](dashboard/index.html#REV-0006) Shim fit iteration • red team
+- [REV-0010](dashboard/index.html#REV-0010) Cap seal removal damage • red team
+- [REV-ASM](dashboard/index.html#REV-ASM) 787 assembly • a falsification study for the gap bridge
+- [REV-SEA](dashboard/index.html#REV-SEA) SEA-001 · Faster sealant handling on Dreamliner-like assemblies
+- [REV-TEC](dashboard/index.html#REV-TEC) TEC-001 · Can a removable probe distinguish hidden conductor directions?
+- [RTE-0001](dashboard/index.html#RTE-0001) Sealant handling delay • polymer processing
+- [RTE-0002](dashboard/index.html#RTE-0002) Connector seating escapes • medical catheter tooling
+- [RTE-0003](dashboard/index.html#RTE-0003) Bag perimeter leaks • vacuum packaging
+- [RTE-0004](dashboard/index.html#RTE-0004) Hidden drilling debris • mine ventilation
+- [RTE-0005](dashboard/index.html#RTE-0005) Cabin plumbing leaks • paper diagnostics
+- [RTE-0006](dashboard/index.html#RTE-0006) Shim fit iteration • precision fixturing
+- [RTE-0007](dashboard/index.html#RTE-0007) Bore inspection variability • pneumatic metrology
+- [RTE-0008](dashboard/index.html#RTE-0008) Ply compaction bridges • web handling
+- [RTE-0009](dashboard/index.html#RTE-0009) Blind fastener verification • press fitting
+- [RTE-0010](dashboard/index.html#RTE-0010) Cap seal removal damage • surgical guards
+- [RTE-0011](dashboard/index.html#RTE-0011) Battery reserve loss • energy storage
+- [RTE-0012](dashboard/index.html#RTE-0012) Unrecorded removals • lockout practice
+- [RTE-0013](dashboard/index.html#RTE-0013) Tool accountability • retail weighing
+- [RTE-0014](dashboard/index.html#RTE-0014) Bond contamination • semiconductor cleaning
+- [RTE-0015](dashboard/index.html#RTE-0015) Storage corrosion • marine corrosion
+- [RTE-0016](dashboard/index.html#RTE-0016) Repair heat gradients • electronics cooling
+- [RTE-0017](dashboard/index.html#RTE-0017) Temporary protection residue • consumer films
+- [RTE-0018](dashboard/index.html#RTE-0018) Cold chain uncertainty • food logistics
+- [RTE-0019](dashboard/index.html#RTE-0019) Harness chafe • tribology
+- [RTE-0020](dashboard/index.html#RTE-0020) Intermittent continuity • network measurement
+- [RTE-0021](dashboard/index.html#RTE-0021) Paint masking labor • additive tooling
+- [RTE-0022](dashboard/index.html#RTE-0022) Inspection registration • robot localization
+- [RTE-0023](dashboard/index.html#RTE-0023) Supplier kit shortages • operations research
+- [RTE-0024](dashboard/index.html#RTE-0024) Panel handling strain • assistive mechanics
+- [RTE-0025](dashboard/index.html#RTE-0025) Composite repair mapping • acoustic imaging
+- [SCI-0001](dashboard/index.html#SCI-0001) Heat transfer and activated kinetics
+- [SCI-0002](dashboard/index.html#SCI-0002) Differential displacement and elastic recoil
+- [SCI-0003](dashboard/index.html#SCI-0003) Pneumatic conductance and compressible storage
+- [SCI-0004](dashboard/index.html#SCI-0004) Pressure loss and momentum transport
+- [SCI-0005](dashboard/index.html#SCI-0005) Capillarity and evaporation
+- [SCI-0006](dashboard/index.html#SCI-0006) Elastic compliance and hysteresis
+- [SCI-0007](dashboard/index.html#SCI-0007) Restricted gas flow and clearance
+- [SCI-0008](dashboard/index.html#SCI-0008) Differential rolling and slip
+- [SCI-0009](dashboard/index.html#SCI-0009) Mechanical work and compliance
+- [SCI-0010](dashboard/index.html#SCI-0010) Fracture energy and bending stops
+- [SCI-0011](dashboard/index.html#SCI-0011) Charge balance and irreversible degradation
+- [SCI-0012](dashboard/index.html#SCI-0012) Mechanical state retention
+- [SCI-0013](dashboard/index.html#SCI-0013) Moment equilibrium
+- [SCI-0014](dashboard/index.html#SCI-0014) Surface energy and wetting
+- [SCI-0015](dashboard/index.html#SCI-0015) Galvanic current and time of wetness
+- [SCI-0016](dashboard/index.html#SCI-0016) Conduction and thermal resistance
+- [SCI-0017](dashboard/index.html#SCI-0017) Photochemistry and peel mechanics
+- [SCI-0018](dashboard/index.html#SCI-0018) Thermal diffusion and reaction dose
+- [SCI-0019](dashboard/index.html#SCI-0019) Frictional work
+- [SCI-0020](dashboard/index.html#SCI-0020) Transient capture and propagation
+- [SCI-0021](dashboard/index.html#SCI-0021) Conformity and edge pressure
+- [SCI-0022](dashboard/index.html#SCI-0022) Geometric observability
+- [SCI-0023](dashboard/index.html#SCI-0023) Complementarity and bottleneck blocking
+- [SCI-0024](dashboard/index.html#SCI-0024) Static moment balance
+- [SCI-0025](dashboard/index.html#SCI-0025) Wave scattering and spatial sampling
+- [SIM-0001](dashboard/index.html#SIM-0001) Sealant handling delay • stress test
+- [SIM-0006](dashboard/index.html#SIM-0006) Shim fit iteration • stress test
+- [SIM-0011](dashboard/index.html#SIM-0011) Battery reserve loss • stress test
+- [SRC-0001](dashboard/index.html#SRC-0001) NTSB AIR-14/01
+- [SRC-0002](dashboard/index.html#SRC-0002) FAA AD 2013-08-12
+- [SRC-0003](dashboard/index.html#SRC-0003) Concorde RG 5-0324 G
+- [SRC-0004](dashboard/index.html#SRC-0004) Aircraft Spruce RG24-15 listing
+- [SRC-0005](dashboard/index.html#SRC-0005) FAA AC 20-184
+- [SRC-0006](dashboard/index.html#SRC-0006) Scientific Reports • overdischarge internal shorts
+- [SRC-0007](dashboard/index.html#SRC-0007) Scientific Reports • copper deposition
+- [SRC-0008](dashboard/index.html#SRC-0008) Advanced Materials • spent LFP
+- [SRC-0009](dashboard/index.html#SRC-0009) 14 CFR 25.1353
+- [SRC-0010](dashboard/index.html#SRC-0010) Boeing 2022 Form 10-K
+- [SRC-0011](dashboard/index.html#SRC-0011) Boeing 2025 Form 10-K
+- [SRC-0012](dashboard/index.html#SRC-0012) Salehpour Senate testimony
+- [SRC-0013](dashboard/index.html#SRC-0013) NTSB AIR-25-04
+- [SRC-0014](dashboard/index.html#SRC-0014) FAA AC 20-107B with change 1
+- [SRC-0015](dashboard/index.html#SRC-0015) NASA portable bonding oven
+- [SRC-0016](dashboard/index.html#SRC-0016) NASA double vacuum bag
+- [SRC-0017](dashboard/index.html#SRC-0017) NASA reusable bag seal
+- [SRC-0018](dashboard/index.html#SRC-0018) Vacuum bag leak detection for resin infusion
+- [SRC-0019](dashboard/index.html#SRC-0019) GM clamp shimming optimization
+- [SRC-0020](dashboard/index.html#SRC-0020) Single step shimming solution for automated aircraft assembly
+- [SRC-0021](dashboard/index.html#SRC-0021) Insertion force quality consistency investigation of electrical connector
+- [SRC-0022](dashboard/index.html#SRC-0022) Fujifilm Prescale
+- [SRC-0023](dashboard/index.html#SRC-0023) FAA AD 2025-23-05
+- [SRC-0024](dashboard/index.html#SRC-0024) FAA AD 2025-09-12
+- [SRC-0025](dashboard/index.html#SRC-0025) FAA AD 2026-22-05
+- [X-0001-0009](dashboard/index.html#X-0001-0009) Twin lag bridge × Guard ladder
+- [X-0001-0021](dashboard/index.html#X-0001-0021) Twin lag bridge × Load loop bridge
+- [X-0005-0009](dashboard/index.html#X-0005-0009) Rebound fork × Guard ladder
+- [X-0005-0025](dashboard/index.html#X-0005-0025) Rebound fork × Reversing air mandrel
+- [X-0009-0013](dashboard/index.html#X-0009-0013) Guard ladder × Flow proof shoe
+- [X-0009-0017](dashboard/index.html#X-0009-0017) Guard ladder × Paired wick saddle
+- [X-0009-0021](dashboard/index.html#X-0009-0021) Guard ladder × Load loop bridge
+- [X-0009-0033](dashboard/index.html#X-0009-0033) Guard ladder × Return work collar
+- [X-0013-0017](dashboard/index.html#X-0013-0017) Flow proof shoe × Paired wick saddle
+- [X-0013-0025](dashboard/index.html#X-0013-0025) Flow proof shoe × Reversing air mandrel
+- [X-0013-0037](dashboard/index.html#X-0013-0037) Flow proof shoe × Peel drum guard
+- [X-0017-0025](dashboard/index.html#X-0017-0025) Paired wick saddle × Reversing air mandrel
+- [X-0021-0025](dashboard/index.html#X-0021-0025) Load loop bridge × Reversing air mandrel
+- [X-0021-0029](dashboard/index.html#X-0021-0029) Load loop bridge × Split tread witness
+- [X-0021-0049](dashboard/index.html#X-0021-0049) Load loop bridge × Balance shadow tray

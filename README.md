@@ -1,6 +1,6 @@
 # Airframe research library
 
-**Private working copy • pre-experimental • no release authority.** The upstream repository was public at intake. Keep all derivatives offline or in verified private storage. No public push, hosting, submissions or third-party contact.
+**Public research record • pre-experimental • no release authority.** The owner explicitly authorized publication of this campaign despite the patent disclosure risk. Treat all published material as public. Future unpublished inventions remain subject to the confidentiality instructions in Goal.md.
 
 Start with [decisions](00_Executive_Summary/README.md), [catalog](MASTER_INDEX.md), [status](RESEARCH_STATUS.md) and [continuation instructions](AGENTS.md). The original brief is [Goal.md](Goal.md).
 
